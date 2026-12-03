@@ -7,16 +7,23 @@ const range = (p: [number, number]) => `${Math.round(p[0])}–${Math.round(p[1])
 const hitClass = (p: [number, number]) => (p[0] >= 100 ? 'cheat-ok' : p[1] >= 100 ? '' : 'muted');
 const threatClass = (p: [number, number]) => (p[0] >= 100 ? 'warn' : p[1] >= 100 ? '' : 'muted');
 
-// Standard Doubles rules worth having in front of you mid-game.
-const RULES = [
-  'Tailwind doubles your side’s Speed for 4 turns, counting the turn it is used.',
-  'Trick Room lasts 5 turns, counting the turn it is used. Using it again ends it early.',
-  'Grassy Terrain lasts 5 turns: grounded Pokémon heal 1/16 each turn, Grassy Glide gets +1 priority, and Earthquake does half damage to grounded targets.',
-  'Fake Out works only on a Pokémon’s first turn after it comes in. Switching out and back in makes it work again.',
-  'Choice Scarf locks Krookodile into its first move until it switches out. Switching also gives a second Intimidate.',
-  'Only one Mega Evolution per battle: keep it for Metagross.',
-  'Psychic Terrain blocks priority moves (Fake Out, Grassy Glide) against grounded targets.',
-];
+// Standard Doubles rules worth having in front of you mid-game, picked for the team on the sheet.
+function rules(team: Sheet['team']): string[] {
+  const holds = (re: RegExp) => team.filter(t => re.test(t.item));
+  const has = (ability: string) => team.some(t => t.ability === ability);
+  const mega = team.find(t => t.forme !== t.species);
+  const r = ['Tailwind doubles your side’s Speed for 4 turns, counting the turn it is used.',
+    'Trick Room lasts 5 turns, counting the turn it is used. Using it again ends it early.'];
+  if (has('Prankster')) r.push('Prankster gives status moves +1 priority, but a status move aimed at a Dark type fails (Tailwind still works). Fake Out (+3) moves before a Prankster Tailwind.');
+  if (has('Grassy Surge')) r.push('Grassy Terrain lasts 5 turns: grounded Pokémon heal 1/16 each turn, Grassy Glide gets +1 priority, and Earthquake does half damage to grounded targets.');
+  r.push('Fake Out works only on a Pokémon’s first turn after it comes in. Switching out and back in makes it work again.');
+  for (const t of holds(/^Choice /)) r.push(`${t.item} locks ${t.species} into its first move until it switches out.`);
+  if (has('Intimidate')) r.push('Intimidate works each time the Pokémon comes in: switch out and back in to use it again.');
+  if (mega) r.push(`Only one Mega Evolution per battle: keep it for ${mega.species}.`);
+  if (holds(/^Focus Sash$/).length) r.push(`Focus Sash (${holds(/^Focus Sash$/).map(t => t.species).join(', ')}) survives one hit only from full HP.`);
+  r.push('Psychic Terrain blocks priority moves (Fake Out, Grassy Glide) against grounded targets.');
+  return r;
+}
 
 interface Props { guide: PlayGuide; sheet: Sheet; dataset: Dataset }
 
@@ -107,7 +114,7 @@ export function CheatSheet({ guide, sheet, dataset }: Props) {
           <h3>Watch out for</h3>
           <ul className="play-text">{guide.cautions.map(x => <li key={x}>{x}</li>)}</ul>
           <h3>Rules to remember</h3>
-          <ul className="play-text small">{RULES.map(x => <li key={x}>{x}</li>)}</ul>
+          <ul className="play-text small">{rules(sheet.team).map(x => <li key={x}>{x}</li>)}</ul>
         </section>
       </div>
     </section>

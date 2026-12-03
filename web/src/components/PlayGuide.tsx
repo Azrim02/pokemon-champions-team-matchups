@@ -17,6 +17,8 @@ export function PlayGuide({ found, sets, dataset }: Props) {
     const set = sets.find(s => s.species === name);
     return <Sprite species={set ? battleForme(set, dataset) : name} dataset={dataset} size={size} />;
   };
+  // Moves of the loaded team, to mark the guide's moves that the player has since changed.
+  const current = (species: string) => sets.find(s => s.species === species)?.moves;
   const Pair = ({ names }: { names: string[] }) => (
     <span className="play-pair">{names.map(x => <span key={x} className="who">{mon(x)}{x}</span>)}</span>
   );
@@ -60,8 +62,16 @@ export function PlayGuide({ found, sets, dataset }: Props) {
             </div>
             <p className="small">{m.role}</p>
             <ul className="play-moves">
-              {m.moves.map(x => (
-                <li key={x.move}><span>{x.move}</span><span className="bar"><span style={{ width: pct(x.share) }} /></span><span className="num muted">{pct(x.share)}</span></li>
+              {m.moves.map(x => {
+                const gone = current(m.species) && !current(m.species)!.includes(x.move);
+                return (
+                  <li key={x.move} className={gone ? 'muted' : ''} title={gone ? 'Not in your set any more: this share is from the simulated set' : undefined}>
+                    <span>{x.move}{gone && ' (removed)'}</span><span className="bar"><span style={{ width: pct(x.share) }} /></span><span className="num muted">{pct(x.share)}</span>
+                  </li>
+                );
+              })}
+              {(current(m.species) ?? []).filter(mv => !m.moves.some(x => x.move === mv)).map(mv => (
+                <li key={mv}><span>{mv} <span className="muted small">(new, not simulated)</span></span><span /><span /></li>
               ))}
             </ul>
           </li>
