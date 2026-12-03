@@ -404,3 +404,31 @@ label.block:has(input[type='number']) { flex-direction: row; align-items: center
   .combo input { font-size: 16px; }
   .sp-row { grid-template-columns: 36px 28px minmax(0, 1fr) 56px; }
 }
+
+/* Tournament cheat sheet (Play tab) */
+.cheat { display: grid; gap: 12px; }
+.cheat h2 { margin: 0; font-size: 1.15rem; }
+.cheat h3 { margin: 4px 0 6px; }
+.cheat-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; }
+.cheat-head button { margin-left: auto; }
+.cheat-table { width: 100%; font-size: 0.85rem; }
+.cheat-table tbody th { position: static; font-weight: 400; text-align: left; white-space: normal; min-width: 9em; }
+.cheat-table .num { white-space: nowrap; }
+.cheat-table td, .cheat-table th { vertical-align: top; }
+.cheat .who { display: inline-flex; align-items: center; gap: 4px; }
+.cheat-ok { color: var(--mine); }
+
+/* Print: only the cheat sheet, black on white, compact. */
+@media print {
+  body.print-cheat { background: #fff; color: #000; }
+  body.print-cheat .app > :not(.main), body.print-cheat .play > :not(.cheat), body.print-cheat .cheat-head button { display: none !important; }
+  body.print-cheat .app { padding: 0; max-width: none; }
+  body.print-cheat .cheat { border: 0; padding: 0; gap: 6px; font-size: 9pt; }
+  body.print-cheat .cheat-table { font-size: 8pt; }
+  body.print-cheat .play-cols { grid-template-columns: 1fr 1fr; gap: 10px; }
+  body.print-cheat .muted { color: #444; }
+  body.print-cheat .cheat-ok { color: #05660f; }
+  body.print-cheat .warn { color: #a00000; }
+  body.print-cheat .scroll { overflow: visible; }
+  body.print-cheat tr, body.print-cheat li { break-inside: avoid; }
+}

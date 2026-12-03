@@ -1108,5 +1108,751 @@
     ]
    }
   ]
+ },
+ "cheat": {
+  "note": "Damage: min–max % of HP, Doubles, no terrain, no Intimidate, likely sets from the guessed M-D usage. Speeds are final stats at level 50.",
+  "team": [
+   {
+    "species": "Metagross",
+    "forme": "Metagross-Mega",
+    "item": "Metagrossite",
+    "ability": "Tough Claws",
+    "speed": 178,
+    "tailwind": 356,
+    "moves": [
+     "Psychic Fangs",
+     "Iron Head",
+     "Stomping Tantrum",
+     "Protect"
+    ],
+    "job": "Mega attacker, brought in 84% of games"
+   },
+   {
+    "species": "Rillaboom",
+    "forme": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "speed": 111,
+    "tailwind": 222,
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "U-turn"
+    ],
+    "job": "Fake Out, Grassy Terrain and Grassy Glide priority"
+   },
+   {
+    "species": "Heatran",
+    "forme": "Heatran",
+    "item": "Shuca Berry",
+    "ability": "Flash Fire",
+    "speed": 99,
+    "tailwind": 198,
+    "moves": [
+     "Heat Wave",
+     "Earth Power",
+     "Flash Cannon",
+     "Protect"
+    ],
+    "job": "Fire and Steel special attacker"
+   },
+   {
+    "species": "Hydreigon",
+    "forme": "Hydreigon",
+    "item": "Life Orb",
+    "ability": "Levitate",
+    "speed": 150,
+    "tailwind": 300,
+    "moves": [
+     "Dark Pulse",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ],
+    "job": "Tailwind setter and special attacker"
+   },
+   {
+    "species": "Sneasler",
+    "forme": "Sneasler",
+    "item": "Grassy Seed",
+    "ability": "Unburden",
+    "speed": 172,
+    "tailwind": 344,
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Rock Slide",
+     "Protect"
+    ],
+    "job": "Fast physical attacker"
+   },
+   {
+    "species": "Milotic",
+    "forme": "Milotic",
+    "item": "Sitrus Berry",
+    "ability": "Competitive",
+    "speed": 101,
+    "tailwind": 202,
+    "moves": [
+     "Scald",
+     "Ice Beam",
+     "Haze",
+     "Recover"
+    ],
+    "job": "Bulky Water"
+   }
+  ],
+  "leads": [
+   {
+    "name": "Sun",
+    "signs": "Charizard-Mega-Y, Torkoal, Venusaur (Chlorophyll)",
+    "win": 0.833,
+    "lead": [
+     "Heatran",
+     "Rillaboom"
+    ],
+    "leadWin": 1,
+    "leadGames": 5
+   },
+   {
+    "name": "Trick Room",
+    "signs": "Farigiraf, Indeedee-F, Hatterene or Sinistcha with slow attackers (Torkoal, Snorlax, Mega Camerupt)",
+    "win": 0.833,
+    "lead": [
+     "Heatran",
+     "Sneasler"
+    ],
+    "leadWin": 1,
+    "leadGames": 6
+   },
+   {
+    "name": "Commander (Dondozo + Tatsugiri)",
+    "signs": "Dondozo + Tatsugiri",
+    "win": 0.833,
+    "lead": [
+     "Hydreigon",
+     "Rillaboom"
+    ],
+    "leadWin": 1,
+    "leadGames": 5
+   },
+   {
+    "name": "Sand",
+    "signs": "Tyranitar / Mega Tyranitar or Hippowdon with Excadrill",
+    "win": 0.792,
+    "lead": [
+     "Hydreigon",
+     "Metagross"
+    ],
+    "leadWin": 0.875,
+    "leadGames": 8
+   },
+   {
+    "name": "Heatran Trick Room",
+    "signs": "Heatran / Mega Heatran with a Trick Room setter",
+    "win": 0.792,
+    "lead": [
+     "Milotic",
+     "Rillaboom"
+    ],
+    "leadWin": 0.75,
+    "leadGames": 8
+   },
+   {
+    "name": "Redirection + setup",
+    "signs": "Follow Me / Rage Powder (Indeedee-F, Volcarona, Sinistcha, Maushold, Clefable) with a setup sweeper",
+    "win": 0.75,
+    "lead": [
+     "Heatran",
+     "Rillaboom"
+    ],
+    "leadWin": 0.8,
+    "leadGames": 10
+   },
+   {
+    "name": "Fake Out balance",
+    "signs": "Incineroar + Rillaboom with bulky attackers",
+    "win": 0.708,
+    "lead": [
+     "Heatran",
+     "Milotic"
+    ],
+    "leadWin": 0.75,
+    "leadGames": 8
+   },
+   {
+    "name": "Regieleki + Choice offense",
+    "signs": "Regieleki with Choice Specs / Band attackers (Porygon-Z, Latios, Regidrago, Terrakion)",
+    "win": 0.667,
+    "lead": [
+     "Metagross",
+     "Rillaboom"
+    ],
+    "leadWin": 0.714,
+    "leadGames": 7
+   },
+   {
+    "name": "Screens",
+    "signs": "Grimmsnarl (Light Clay)",
+    "win": 0.625,
+    "lead": [
+     "Heatran",
+     "Milotic"
+    ],
+    "leadWin": 0.6,
+    "leadGames": 10
+   },
+   {
+    "name": "Metagross mirror",
+    "signs": "Mega Metagross",
+    "win": 0.625,
+    "lead": [
+     "Heatran",
+     "Metagross"
+    ],
+    "leadWin": 1,
+    "leadGames": 8
+   },
+   {
+    "name": "Psychic Terrain",
+    "signs": "Indeedee / Indeedee-F with Expanding Force users (Armarouge, Mega Gardevoir, Hatterene)",
+    "win": 0.583,
+    "lead": [
+     "Hydreigon",
+     "Sneasler"
+    ],
+    "leadWin": 0.818,
+    "leadGames": 11
+   },
+   {
+    "name": "Mega Flying Tailwind",
+    "signs": "Mega Salamence, Mega Dragonite or Mega Staraptor with Tailwind",
+    "win": 0.583,
+    "lead": [
+     "Metagross",
+     "Sneasler"
+    ],
+    "leadWin": 0.889,
+    "leadGames": 9
+   },
+   {
+    "name": "Raichu offense",
+    "signs": "Mega Raichu X / Y with Sneasler",
+    "win": 0.583,
+    "lead": [
+     "Heatran",
+     "Metagross"
+    ],
+    "leadWin": 0.889,
+    "leadGames": 9
+   },
+   {
+    "name": "Mega Latios / Latias",
+    "signs": "Mega Latios or Mega Latias",
+    "win": 0.583,
+    "lead": [
+     "Heatran",
+     "Hydreigon"
+    ],
+    "leadWin": 0.75,
+    "leadGames": 12
+   },
+   {
+    "name": "Rain",
+    "signs": "Pelipper or Politoed with Archaludon, Mega Swampert, Mega Golisopod, Basculegion",
+    "win": 0.542,
+    "lead": [
+     "Hydreigon",
+     "Metagross"
+    ],
+    "leadWin": 0.778,
+    "leadGames": 9
+   },
+   {
+    "name": "Tailwind offense",
+    "signs": "Whimsicott, Talonflame, Mega Aerodactyl or Pelipper with fast attackers",
+    "win": 0.542,
+    "lead": [
+     "Metagross",
+     "Milotic"
+    ],
+    "leadWin": 0.571,
+    "leadGames": 7
+   },
+   {
+    "name": "Snow / Aurora Veil",
+    "signs": "Ninetales-Alola or Mega Froslass (Aurora Veil)",
+    "win": 0.5,
+    "lead": [
+     "Metagross",
+     "Rillaboom"
+    ],
+    "leadWin": 0.75,
+    "leadGames": 12
+   }
+  ],
+  "threats": [
+   {
+    "species": "Kingambit",
+    "item": "Chople Berry",
+    "speed": 70,
+    "ourBest": {
+     "mon": "Sneasler",
+     "move": "Close Combat",
+     "percent": [
+      87.9,
+      104.3
+     ],
+     "ko": "18.8% chance to OHKO"
+    },
+    "theirBest": {
+     "target": "Metagross",
+     "move": "Kowtow Cleave",
+     "percent": [
+      72.6,
+      85.4
+     ],
+     "ko": "guaranteed 2HKO"
+    }
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "speed": 105,
+    "ourBest": {
+     "mon": "Sneasler",
+     "move": "Close Combat",
+     "percent": [
+      116.8,
+      137.6
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Rillaboom",
+     "move": "Flare Blitz",
+     "percent": [
+      82.8,
+      97.5
+     ],
+     "ko": "guaranteed 2HKO"
+    }
+   },
+   {
+    "species": "Basculegion",
+    "item": "Life Orb",
+    "speed": 130,
+    "ourBest": {
+     "mon": "Rillaboom",
+     "move": "Wood Hammer",
+     "percent": [
+      188.8,
+      222.3
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Heatran",
+     "move": "Wave Crash",
+     "percent": [
+      170.7,
+      202
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Charizard-Mega-Y",
+    "item": "Charizardite Y",
+    "speed": 120,
+    "ourBest": {
+     "mon": "Sneasler",
+     "move": "Rock Slide",
+     "percent": [
+      93,
+      110.3
+     ],
+     "ko": "50% chance to OHKO"
+    },
+    "theirBest": {
+     "target": "Rillaboom",
+     "move": "Heat Wave",
+     "percent": [
+      101.5,
+      121.2
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Salamence-Mega",
+    "item": "Salamencite",
+    "speed": 172,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      194.8,
+      231.4
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      150.3,
+      177.5
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Floette-Mega",
+    "item": "Floettite",
+    "speed": 122,
+    "ourBest": {
+     "mon": "Metagross",
+     "move": "Iron Head",
+     "percent": [
+      92.8,
+      109.4
+     ],
+     "ko": "50% chance to OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Moonblast",
+     "percent": [
+      293.5,
+      347.9
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Indeedee-F",
+    "item": "Rocky Helmet",
+    "speed": 105,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Dark Pulse",
+     "percent": [
+      101.1,
+      120.3
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Sneasler",
+     "move": "Psychic",
+     "percent": [
+      147.8,
+      178.3
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Garchomp",
+    "item": "Choice Scarf",
+    "speed": 231,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      189.7,
+      224.9
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Sneasler",
+     "move": "Earthquake",
+     "percent": [
+      135,
+      160.5
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "speed": 121,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      91.2,
+      108.8
+     ],
+     "ko": "50% chance to OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Dragon Pulse",
+     "percent": [
+      75.7,
+      89.9
+     ],
+     "ko": "guaranteed 2HKO"
+    }
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "speed": 184,
+    "ourBest": {
+     "mon": "Sneasler",
+     "move": "Dire Claw",
+     "percent": [
+      254,
+      300.7
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Moonblast",
+     "percent": [
+      151.5,
+      179.9
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "speed": 80,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Dark Pulse",
+     "percent": [
+      84.1,
+      100
+     ],
+     "ko": "6.3% chance to OHKO"
+    },
+    "theirBest": {
+     "target": "Sneasler",
+     "move": "Psychic",
+     "percent": [
+      170.7,
+      201.3
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Pelipper",
+    "item": "Sitrus Berry",
+    "speed": 128,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      148.1,
+      176.3
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Sneasler",
+     "move": "Hurricane",
+     "percent": [
+      118.5,
+      138.9
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Raichu-Mega-Y",
+    "item": "Raichunite Y",
+    "speed": 190,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      110.8,
+      130.5
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Focus Blast",
+     "percent": [
+      87.6,
+      104.1
+     ],
+     "ko": "25% chance to OHKO"
+    }
+   },
+   {
+    "species": "Gardevoir-Mega",
+    "item": "Gardevoirite",
+    "speed": 152,
+    "ourBest": {
+     "mon": "Metagross",
+     "move": "Iron Head",
+     "percent": [
+      186,
+      219.6
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Sneasler",
+     "move": "Psychic",
+     "percent": [
+      308.3,
+      366.9
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "speed": 136,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Dark Pulse",
+     "percent": [
+      125,
+      148.8
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Metagross",
+     "move": "Shadow Ball",
+     "percent": [
+      115.9,
+      138.9
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Armarouge",
+    "item": "Focus Sash",
+    "speed": 127,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Dark Pulse",
+     "percent": [
+      138.1,
+      165.6
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Sneasler",
+     "move": "Expanding Force",
+     "percent": [
+      224.2,
+      267.5
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Garchomp-Mega-Z",
+    "item": "Garchompite Z",
+    "speed": 203,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      189.7,
+      224.9
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      168,
+      198.8
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Staraptor-Mega",
+    "item": "Staraptite",
+    "speed": 178,
+    "ourBest": {
+     "mon": "Metagross",
+     "move": "Psychic Fangs",
+     "percent": [
+      109,
+      130.2
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Sneasler",
+     "move": "Brave Bird",
+     "percent": [
+      173.2,
+      206.4
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Sylveon",
+    "item": "Fairy Feather",
+    "speed": 96,
+    "ourBest": {
+     "mon": "Metagross",
+     "move": "Iron Head",
+     "percent": [
+      142.9,
+      168.3
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Hyper Beam",
+     "percent": [
+      461.5,
+      546.7
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Volcarona",
+    "item": "Grassy Seed",
+    "speed": 135,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      77.1,
+      91.1
+     ],
+     "ko": "guaranteed 2HKO"
+    },
+    "theirBest": {
+     "target": "Rillaboom",
+     "move": "Overheat",
+     "percent": [
+      125.1,
+      147.8
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   }
+  ]
  }
 }

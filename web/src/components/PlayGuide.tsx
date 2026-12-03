@@ -1,6 +1,7 @@
 import type { Dataset, PlayGuide as Guide, PokemonSet } from '../types';
 import { battleForme } from '../lib/format';
 import { Sprite } from './Sprite';
+import { CheatSheet } from './CheatSheet';
 
 const pct = (x: number) => `${Math.round(x * 100)}%`;
 const pct1 = (x: number) => `${(x * 100).toFixed(1)}%`;
@@ -22,13 +23,14 @@ export function PlayGuide({ found, sets, dataset }: Props) {
   return (
     <div className="play">
       <p className="legend">
-        From {g.games.toLocaleString()} simulated Doubles games against {g.opponents} Reg {g.regulation ?? 'M-C'} teams{g.format ? ` (${g.format})` : ''}{g.regulation === 'M-D' ? ' (guessed: no M-D usage data yet)' : ''}, both sides played by the same AI.
+        From {g.games.toLocaleString()} simulated Doubles games against {g.opponents} Reg {g.regulation ?? 'M-C'} teams{g.format ? ` (${g.format})` : ''}{g.regulation === 'M-D' ? ' (guessed: no M-D usage data yet)' : ''}, both sides played by the same AI.{' '}
         {g.format === 'Bo3' && 'Overall and archetype win rates are Bo3 series win rates (the loser adapts its selection between games); lead, bring and move numbers are per game. '}
         Win rates are for comparing choices, not a ladder forecast: the AI picks leads to suit the opponent, so a lead's win rate also reflects when it was picked.
       </p>
       {changed.length > 0 && (
         <p className="warn small">Your {changed.join(', ')} {changed.length === 1 ? 'differs' : 'differ'} from the tested sets, so these numbers may not match.</p>
       )}
+      {g.cheat && <CheatSheet guide={g} sheet={g.cheat} dataset={dataset} />}
       <ul className="play-stats">
         <li><strong>{pct1(g.overall.usage.win)}</strong> <span className="muted small">± {pct1(g.overall.usage.se)} against usage teams</span></li>
         <li><strong>{pct1(g.overall.archetypes.win)}</strong> <span className="muted small">± {pct1(g.overall.archetypes.se)} against archetypes</span></li>

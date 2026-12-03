@@ -62,7 +62,9 @@ There is no M-D usage yet, so the M-D opponents are guesses:
 3. `md.mjs` (systemd unit `doubles-md`) searches Metagross + Rillaboom teams and ranks them on a robust score: half
    the mean win rate over opponent groups, half the mean of the four worst groups. Heatran may share Steel with
    Metagross; no other type repeats. Writes `results/MD.md`.
-4. `MD=1 node guide.mjs <paste file> <team id>` writes the Play tab data from `md.mjs`'s validation games.
+4. `MD=1 node guide.mjs <paste file> <team id>` writes the Play tab data from `md.mjs`'s validation games (add `BO1=1` for the Bo1 run).
+5. `node cheat.mjs <paste file> <team id>` adds the Play tab's tournament cheat sheet: final Speeds, damage against the 20 most likely
+   threats, and the best lead per archetype. Run it again after `guide.mjs`, which rewrites the file without it.
 
 Re-run `md-guess.mjs` with real usage once Smogon publishes the first M-D month (2026-12).
 

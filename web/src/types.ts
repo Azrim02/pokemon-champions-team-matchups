@@ -182,6 +182,16 @@ export interface PlayGuide {
   archetypes: { name: string; win: number; games: number; leads: { pair: string[]; games: number; win: number }[]; note: string }[];
   hardest: { win: number; team: string[] }[];
   sample: { kind: string; opponent: string[]; turns: { turn: number; steps: string[] }[] } | null;
+  /** Tournament cheat sheet, added by tools/doubles-sim/cheat.mjs. */
+  cheat?: CheatSheet;
+}
+
+export interface CheatHit { move: string; percent: [number, number]; ko: string }
+export interface CheatSheet {
+  note: string;
+  team: { species: string; forme: string; item: string; ability: string; speed: number; tailwind: number; moves: string[]; job: string }[];
+  leads: { name: string; signs: string; win: number; lead: string[]; leadWin: number | null; leadGames: number }[];
+  threats: { species: string; item: string; speed: number; ourBest: (CheatHit & { mon: string }) | null; theirBest: (CheatHit & { target: string }) | null }[];
 }
 
 // Worker protocol
