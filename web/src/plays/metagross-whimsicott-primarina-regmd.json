@@ -1,0 +1,1856 @@
+{
+ "id": "metagross-whimsicott-primarina-regmd",
+ "regulation": "M-D",
+ "format": "Bo1",
+ "species": [
+  "Metagross",
+  "Rillaboom",
+  "Hydreigon",
+  "Whimsicott",
+  "Primarina",
+  "Heatran"
+ ],
+ "games": 1144,
+ "opponents": 286,
+ "overall": {
+  "usage": {
+   "win": 0.653,
+   "se": 0.022
+  },
+  "archetypes": {
+   "win": 0.632,
+   "se": 0.023
+  }
+ },
+ "sets": [
+  {
+   "species": "Metagross",
+   "item": "Metagrossite",
+   "moves": [
+    "Psychic Fangs",
+    "Ice Punch",
+    "Stomping Tantrum",
+    "Protect"
+   ]
+  },
+  {
+   "species": "Rillaboom",
+   "item": "Miracle Seed",
+   "moves": [
+    "Fake Out",
+    "Grassy Glide",
+    "Wood Hammer",
+    "High Horsepower"
+   ]
+  },
+  {
+   "species": "Hydreigon",
+   "item": "Life Orb",
+   "moves": [
+    "Dark Pulse",
+    "Draco Meteor",
+    "Earth Power",
+    "Protect"
+   ]
+  },
+  {
+   "species": "Whimsicott",
+   "item": "Focus Sash",
+   "moves": [
+    "Tailwind",
+    "Moonblast",
+    "Encore",
+    "Protect"
+   ]
+  },
+  {
+   "species": "Primarina",
+   "item": "Leftovers",
+   "moves": [
+    "Hyper Voice",
+    "Moonblast",
+    "Haze",
+    "Protect"
+   ]
+  },
+  {
+   "species": "Heatran",
+   "item": "Shuca Berry",
+   "moves": [
+    "Heat Wave",
+    "Earth Power",
+    "Flash Cannon",
+    "Protect"
+   ]
+  }
+ ],
+ "plan": [
+  "Default lead: Metagross + Whimsicott, with Heatran + Rillaboom in the back (72% of games won, the most used four). Prankster Tailwind goes first on turn 1 while Metagross Mega Evolves and attacks.",
+  "Heatran + Metagross (71%) and Heatran + Hydreigon (68%) are the strongest leads. Use them when the opponent has Fake Out or Dark types that block Prankster.",
+  "Speed control is Whimsicott's Tailwind and nothing else. Keep Whimsicott healthy for a second Tailwind: Focus Sash keeps it alive through one hit from full HP, and Protect stalls the turn their Tailwind or Trick Room ends.",
+  "Heatran is the anchor (brought in 72% of games). Flash Fire takes the Fire attacks aimed at Whimsicott, Rillaboom and Metagross, and Shuca Berry blunts one Ground hit.",
+  "Bo1: read their open team sheet at preview. Count their Fake Out users, Dark types and Poison attackers, then pick your lead from the cheat sheet."
+ ],
+ "cautions": [
+  "Fake Out balance is the weakest matchup (38%). Fake Out stops Whimsicott's Tailwind on turn 1, and Prankster moves fail on Dark types such as Incineroar and Kingambit. Do not lead Whimsicott into two Fake Out users; lead Heatran + Metagross or Metagross + Rillaboom.",
+  "Poison hits Whimsicott 4× and Primarina and Rillaboom 2×. Sneasler is in every one of the hardest teams; Metagross's Psychic Fangs does 4× to it, and Earth Power and High Horsepower hit it 2×.",
+  "Kingambit is in most of the hardest teams. Heat Wave, Earth Power and High Horsepower hit it 2×. Do not Encore it: Prankster moves fail on Dark types.",
+  "Fire hits Whimsicott, Rillaboom and Metagross 2×. Keep Heatran in against Fire attackers so Flash Fire can take the hit.",
+  "Hydreigon takes 4× from Fairy moves, and Heatran takes 4× from Ground and 2× from Water and Fighting. Do not leave them in against those attackers."
+ ],
+ "mons": [
+  {
+   "species": "Metagross",
+   "role": "Mega attacker, brought in 87% of games. Psychic Fangs for Sneasler (4×) and Fighting types, Ice Punch for Dragons and Flying types, Stomping Tantrum for Fire and Steel types.",
+   "brought": 0.874,
+   "led": 0.42,
+   "won": 0.65,
+   "moves": [
+    {
+     "move": "Protect",
+     "share": 0.326
+    },
+    {
+     "move": "Psychic Fangs",
+     "share": 0.249
+    },
+    {
+     "move": "Stomping Tantrum",
+     "share": 0.232
+    },
+    {
+     "move": "Ice Punch",
+     "share": 0.193
+    }
+   ]
+  },
+  {
+   "species": "Rillaboom",
+   "role": "Fake Out and Grassy Terrain. Fake Out protects Whimsicott's Tailwind turn. Grassy Glide hits Water types and gets priority in Grassy Terrain; High Horsepower hits Heatran and Steel types.",
+   "brought": 0.632,
+   "led": 0.257,
+   "won": 0.658,
+   "moves": [
+    {
+     "move": "Grassy Glide",
+     "share": 0.365
+    },
+    {
+     "move": "Fake Out",
+     "share": 0.234
+    },
+    {
+     "move": "Wood Hammer",
+     "share": 0.204
+    },
+    {
+     "move": "High Horsepower",
+     "share": 0.198
+    }
+   ]
+  },
+  {
+   "species": "Hydreigon",
+   "role": "Special attacker. Dark Pulse for Psychic and Ghost types, Earth Power for Heatran, Kingambit and Steel types. Levitate makes it immune to Ground.",
+   "brought": 0.503,
+   "led": 0.228,
+   "won": 0.628,
+   "moves": [
+    {
+     "move": "Protect",
+     "share": 0.375
+    },
+    {
+     "move": "Dark Pulse",
+     "share": 0.225
+    },
+    {
+     "move": "Earth Power",
+     "share": 0.209
+    },
+    {
+     "move": "Draco Meteor",
+     "share": 0.191
+    }
+   ]
+  },
+  {
+   "species": "Whimsicott",
+   "role": "Prankster Tailwind, almost always on turn 1. Moonblast hits Dragons and Fighting types; Encore locks a setup or Protect user (not a Dark type).",
+   "brought": 0.73,
+   "led": 0.518,
+   "won": 0.631,
+   "moves": [
+    {
+     "move": "Tailwind",
+     "share": 0.316
+    },
+    {
+     "move": "Moonblast",
+     "share": 0.312
+    },
+    {
+     "move": "Protect",
+     "share": 0.213
+    },
+    {
+     "move": "Encore",
+     "share": 0.159
+    }
+   ]
+  },
+  {
+   "species": "Primarina",
+   "role": "Bulky special attacker. Liquid Voice makes Hyper Voice a Water spread move. Haze removes the boosts of setup sweepers. Immune to Dragon.",
+   "brought": 0.541,
+   "led": 0.267,
+   "won": 0.624,
+   "moves": [
+    {
+     "move": "Protect",
+     "share": 0.398
+    },
+    {
+     "move": "Moonblast",
+     "share": 0.337
+    },
+    {
+     "move": "Hyper Voice",
+     "share": 0.239
+    },
+    {
+     "move": "Haze",
+     "share": 0.027
+    }
+   ]
+  },
+  {
+   "species": "Heatran",
+   "role": "Fire and Steel anchor. Absorbs Fire with Flash Fire; Heat Wave is the main spread move, Earth Power hits other Heatran and Steel types. Immune to Poison.",
+   "brought": 0.72,
+   "led": 0.309,
+   "won": 0.66,
+   "moves": [
+    {
+     "move": "Protect",
+     "share": 0.313
+    },
+    {
+     "move": "Heat Wave",
+     "share": 0.299
+    },
+    {
+     "move": "Earth Power",
+     "share": 0.197
+    },
+    {
+     "move": "Flash Cannon",
+     "share": 0.191
+    }
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "pair": [
+    "Metagross",
+    "Whimsicott"
+   ],
+   "games": 194,
+   "win": 0.639
+  },
+  {
+   "pair": [
+    "Heatran",
+    "Whimsicott"
+   ],
+   "games": 115,
+   "win": 0.635
+  },
+  {
+   "pair": [
+    "Primarina",
+    "Whimsicott"
+   ],
+   "games": 113,
+   "win": 0.54
+  },
+  {
+   "pair": [
+    "Metagross",
+    "Rillaboom"
+   ],
+   "games": 101,
+   "win": 0.673
+  },
+  {
+   "pair": [
+    "Rillaboom",
+    "Whimsicott"
+   ],
+   "games": 98,
+   "win": 0.52
+  },
+  {
+   "pair": [
+    "Heatran",
+    "Hydreigon"
+   ],
+   "games": 76,
+   "win": 0.684
+  },
+  {
+   "pair": [
+    "Hydreigon",
+    "Whimsicott"
+   ],
+   "games": 73,
+   "win": 0.589
+  },
+  {
+   "pair": [
+    "Heatran",
+    "Metagross"
+   ],
+   "games": 68,
+   "win": 0.706
+  }
+ ],
+ "fours": [
+  {
+   "lead": [
+    "Metagross",
+    "Whimsicott"
+   ],
+   "back": [
+    "Heatran",
+    "Rillaboom"
+   ],
+   "games": 65,
+   "win": 0.723
+  },
+  {
+   "lead": [
+    "Primarina",
+    "Whimsicott"
+   ],
+   "back": [
+    "Heatran",
+    "Metagross"
+   ],
+   "games": 47,
+   "win": 0.532
+  },
+  {
+   "lead": [
+    "Hydreigon",
+    "Whimsicott"
+   ],
+   "back": [
+    "Heatran",
+    "Metagross"
+   ],
+   "games": 37,
+   "win": 0.622
+  },
+  {
+   "lead": [
+    "Heatran",
+    "Whimsicott"
+   ],
+   "back": [
+    "Metagross",
+    "Rillaboom"
+   ],
+   "games": 37,
+   "win": 0.703
+  },
+  {
+   "lead": [
+    "Metagross",
+    "Whimsicott"
+   ],
+   "back": [
+    "Heatran",
+    "Primarina"
+   ],
+   "games": 33,
+   "win": 0.667
+  },
+  {
+   "lead": [
+    "Rillaboom",
+    "Whimsicott"
+   ],
+   "back": [
+    "Heatran",
+    "Metagross"
+   ],
+   "games": 32,
+   "win": 0.594
+  }
+ ],
+ "turn1": [
+  {
+   "mon": "Whimsicott",
+   "move": "Tailwind",
+   "games": 220
+  },
+  {
+   "mon": "Metagross",
+   "move": "Ice Punch",
+   "games": 108
+  },
+  {
+   "mon": "Metagross",
+   "move": "Protect",
+   "games": 107
+  },
+  {
+   "mon": "Primarina",
+   "move": "Moonblast",
+   "games": 101
+  },
+  {
+   "mon": "Whimsicott",
+   "move": "Protect",
+   "games": 101
+  },
+  {
+   "mon": "Rillaboom",
+   "move": "Fake Out",
+   "games": 95
+  },
+  {
+   "mon": "Heatran",
+   "move": "Heat Wave",
+   "games": 94
+  },
+  {
+   "mon": "Metagross",
+   "move": "Psychic Fangs",
+   "games": 93
+  }
+ ],
+ "archetypes": [
+  {
+   "name": "Sun",
+   "win": 0.875,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Heatran",
+      "Whimsicott"
+     ],
+     "games": 11,
+     "win": 0.909
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Hydreigon"
+     ],
+     "games": 5,
+     "win": 1
+    },
+    {
+     "pair": [
+      "Primarina",
+      "Whimsicott"
+     ],
+     "games": 5,
+     "win": 0.8
+    }
+   ],
+   "note": "Lead Heatran + Whimsicott. Flash Fire takes their Fire attacks; Primarina's Water moves hit Charizard-Mega-Y 2×."
+  },
+  {
+   "name": "Heatran Trick Room",
+   "win": 0.844,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Heatran",
+      "Hydreigon"
+     ],
+     "games": 12,
+     "win": 0.667
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Primarina"
+     ],
+     "games": 8,
+     "win": 1
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Rillaboom"
+     ],
+     "games": 5,
+     "win": 1
+    }
+   ],
+   "note": "Lead Heatran with Primarina or Hydreigon. Earth Power and High Horsepower do 4× to Heatran; Primarina's Water moves hit it 2×."
+  },
+  {
+   "name": "Trick Room",
+   "win": 0.813,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Hydreigon",
+      "Metagross"
+     ],
+     "games": 8,
+     "win": 0.75
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Primarina"
+     ],
+     "games": 6,
+     "win": 0.833
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Rillaboom"
+     ],
+     "games": 5,
+     "win": 1
+    }
+   ],
+   "note": "Hit the setter before Trick Room goes up. Under Trick Room, Heatran and Primarina are your slower attackers."
+  },
+  {
+   "name": "Commander (Dondozo + Tatsugiri)",
+   "win": 0.719,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 13,
+     "win": 0.692
+    },
+    {
+     "pair": [
+      "Primarina",
+      "Rillaboom"
+     ],
+     "games": 11,
+     "win": 0.727
+    },
+    {
+     "pair": [
+      "Rillaboom",
+      "Whimsicott"
+     ],
+     "games": 4,
+     "win": 0.75
+    }
+   ],
+   "note": "Lead Metagross + Rillaboom or Primarina + Rillaboom. Grass moves hit Dondozo 2×; Moonblast hits Tatsugiri 2×."
+  },
+  {
+   "name": "Tailwind offense",
+   "win": 0.688,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Whimsicott"
+     ],
+     "games": 21,
+     "win": 0.667
+    },
+    {
+     "pair": [
+      "Hydreigon",
+      "Metagross"
+     ],
+     "games": 4,
+     "win": 0.75
+    },
+    {
+     "pair": [
+      "Primarina",
+      "Whimsicott"
+     ],
+     "games": 2,
+     "win": 0.5
+    }
+   ],
+   "note": "Lead Metagross + Whimsicott. Prankster Tailwind usually goes before theirs; Protect through the turns of their Tailwind if yours is down."
+  },
+  {
+   "name": "Screens",
+   "win": 0.656,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Hydreigon",
+      "Primarina"
+     ],
+     "games": 9,
+     "win": 0.333
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Metagross"
+     ],
+     "games": 8,
+     "win": 0.875
+    },
+    {
+     "pair": [
+      "Rillaboom",
+      "Whimsicott"
+     ],
+     "games": 4,
+     "win": 0.75
+    }
+   ],
+   "note": "Lead Heatran + Metagross. Hit Grimmsnarl first: Flash Cannon and Moonblast hit it 2×, and Prankster moves fail on it (Dark type)."
+  },
+  {
+   "name": "Regieleki + Choice offense",
+   "win": 0.656,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 9,
+     "win": 0.889
+    },
+    {
+     "pair": [
+      "Rillaboom",
+      "Whimsicott"
+     ],
+     "games": 7,
+     "win": 0.571
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Primarina"
+     ],
+     "games": 5,
+     "win": 0.6
+    }
+   ],
+   "note": "Lead Metagross + Rillaboom. Earth Power and High Horsepower hit Regieleki 2×; it is frail, so focus it on turn 1."
+  },
+  {
+   "name": "Rain",
+   "win": 0.625,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Primarina"
+     ],
+     "games": 10,
+     "win": 0.7
+    },
+    {
+     "pair": [
+      "Hydreigon",
+      "Metagross"
+     ],
+     "games": 4,
+     "win": 0.75
+    },
+    {
+     "pair": [
+      "Hydreigon",
+      "Whimsicott"
+     ],
+     "games": 4,
+     "win": 0.5
+    }
+   ],
+   "note": "Lead Metagross + Primarina. Keep Heatran in the back (Water hits it 2×). Grass moves hit Basculegion and the Water types 2×."
+  },
+  {
+   "name": "Psychic Terrain",
+   "win": 0.594,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Whimsicott"
+     ],
+     "games": 8,
+     "win": 0.375
+    },
+    {
+     "pair": [
+      "Hydreigon",
+      "Whimsicott"
+     ],
+     "games": 5,
+     "win": 0.6
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 5,
+     "win": 0.2
+    }
+   ],
+   "note": "Psychic Terrain blocks Fake Out and Grassy Glide priority on grounded targets until Rillaboom replaces it. Dark Pulse hits the Psychic types."
+  },
+  {
+   "name": "Raichu offense",
+   "win": 0.594,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Hydreigon",
+      "Whimsicott"
+     ],
+     "games": 7,
+     "win": 0.571
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Whimsicott"
+     ],
+     "games": 7,
+     "win": 0.714
+    },
+    {
+     "pair": [
+      "Primarina",
+      "Whimsicott"
+     ],
+     "games": 5,
+     "win": 0.4
+    }
+   ],
+   "note": "Earth Power and High Horsepower hit Mega Raichu 2×; Psychic Fangs does 4× to Sneasler. Electric moves hit Primarina 2×."
+  },
+  {
+   "name": "Sand",
+   "win": 0.563,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Whimsicott"
+     ],
+     "games": 5,
+     "win": 0.6
+    },
+    {
+     "pair": [
+      "Hydreigon",
+      "Metagross"
+     ],
+     "games": 5,
+     "win": 0.6
+    },
+    {
+     "pair": [
+      "Primarina",
+      "Rillaboom"
+     ],
+     "games": 4,
+     "win": 1
+    }
+   ],
+   "note": "Water and Grass moves hit Tyranitar 2×; Earth Power and Heat Wave hit Excadrill 2×. Excadrill's Ground moves hit Heatran 4×."
+  },
+  {
+   "name": "Snow / Aurora Veil",
+   "win": 0.563,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Whimsicott"
+     ],
+     "games": 13,
+     "win": 0.615
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 4,
+     "win": 0.25
+    },
+    {
+     "pair": [
+      "Rillaboom",
+      "Whimsicott"
+     ],
+     "games": 4,
+     "win": 0.25
+    }
+   ],
+   "note": "Break the veil setter first: Flash Cannon does 4× and Heat Wave 2× to Ninetales-Alola."
+  },
+  {
+   "name": "Mega Flying Tailwind",
+   "win": 0.563,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Rillaboom",
+      "Whimsicott"
+     ],
+     "games": 7,
+     "win": 0.286
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Whimsicott"
+     ],
+     "games": 5,
+     "win": 0.6
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Rillaboom"
+     ],
+     "games": 5,
+     "win": 0.8
+    }
+   ],
+   "note": "Ice Punch does 4× to Mega Salamence and Mega Dragonite; Moonblast hits Mega Salamence 2×. Do not let Rillaboom face Flying attacks."
+  },
+  {
+   "name": "Metagross mirror",
+   "win": 0.563,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Primarina",
+      "Whimsicott"
+     ],
+     "games": 8,
+     "win": 0.375
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Metagross"
+     ],
+     "games": 6,
+     "win": 0.667
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Whimsicott"
+     ],
+     "games": 5,
+     "win": 0.4
+    }
+   ],
+   "note": "Lead Heatran + Metagross. Heat Wave, Earth Power and Stomping Tantrum hit their Metagross 2×; Dark Pulse hits it 2× too."
+  },
+  {
+   "name": "Mega Latios / Latias",
+   "win": 0.563,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Heatran",
+      "Hydreigon"
+     ],
+     "games": 13,
+     "win": 0.615
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Whimsicott"
+     ],
+     "games": 5,
+     "win": 0.2
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 4,
+     "win": 0.75
+    }
+   ],
+   "note": "Lead Heatran + Hydreigon. Moonblast and Dark Pulse hit them 2×; Heatran resists both Dragon and Psychic."
+  },
+  {
+   "name": "Redirection + setup",
+   "win": 0.5,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Hydreigon",
+      "Metagross"
+     ],
+     "games": 5,
+     "win": 1
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Primarina"
+     ],
+     "games": 4,
+     "win": 0.75
+    },
+    {
+     "pair": [
+      "Primarina",
+      "Rillaboom"
+     ],
+     "games": 4,
+     "win": 0.25
+    }
+   ],
+   "note": "Remove the redirector first, and use Haze or Encore on the setup sweeper before it boosts twice."
+  },
+  {
+   "name": "Fake Out balance",
+   "win": 0.375,
+   "games": 32,
+   "leads": [
+    {
+     "pair": [
+      "Primarina",
+      "Whimsicott"
+     ],
+     "games": 12,
+     "win": 0.25
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Whimsicott"
+     ],
+     "games": 5,
+     "win": 0.6
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Whimsicott"
+     ],
+     "games": 4,
+     "win": 0.25
+    }
+   ],
+   "note": "The weakest matchup (38%). Do not lead Whimsicott into Incineroar + Rillaboom; lead Heatran + Metagross, Protect on turn 1, and set Tailwind after Fake Out is gone. Primarina's Water moves and Earth Power hit Incineroar 2×."
+  }
+ ],
+ "hardest": [
+  {
+   "win": 0,
+   "team": [
+    "Annihilape @ Expert Belt",
+    "Incineroar @ Assault Vest",
+    "Sneasler @ White Herb",
+    "Raichu @ Raichunite Y",
+    "Salamence @ Salamencite",
+    "Rillaboom @ Occa Berry"
+   ]
+  },
+  {
+   "win": 0,
+   "team": [
+    "Scovillain @ Scovillainite",
+    "Basculegion @ Mystic Water",
+    "Kingambit @ Chople Berry",
+    "Sneasler @ Focus Sash",
+    "Rillaboom @ Miracle Seed",
+    "Espathra @ Electric Seed"
+   ]
+  },
+  {
+   "win": 0,
+   "team": [
+    "Froslass @ Froslassite",
+    "Incineroar @ Sitrus Berry",
+    "Kingambit @ Assault Vest",
+    "Sneasler @ Focus Sash",
+    "Latios @ Latiosite",
+    "Rillaboom @ Miracle Seed"
+   ]
+  },
+  {
+   "win": 0,
+   "team": [
+    "Indeedee-F @ Rocky Helmet",
+    "Floette-Eternal @ Floettite",
+    "Kingambit @ Chople Berry",
+    "Incineroar @ Leftovers",
+    "Basculegion @ Choice Scarf",
+    "Rillaboom @ Life Orb"
+   ]
+  },
+  {
+   "win": 0,
+   "team": [
+    "Volcarona @ Grassy Seed",
+    "Floette-Eternal @ Floettite",
+    "Kingambit @ Assault Vest",
+    "Incineroar @ White Herb",
+    "Basculegion @ Life Orb",
+    "Rillaboom @ Miracle Seed"
+   ]
+  }
+ ],
+ "sample": {
+  "kind": "Snow / Aurora Veil",
+  "opponent": [
+   "Froslass",
+   "Farigiraf",
+   "Garchomp",
+   "Rillaboom",
+   "Incineroar",
+   "Sneasler"
+  ],
+  "turns": [
+   {
+    "turn": 0,
+    "steps": [
+     "You: Metagross comes in",
+     "You: Whimsicott comes in",
+     "Opponent: Incineroar comes in",
+     "Opponent: Sneasler comes in"
+    ]
+   },
+   {
+    "turn": 1,
+    "steps": [
+     "You: Metagross Mega Evolves",
+     "Opponent: Sneasler uses Protect",
+     "Opponent: Incineroar uses Fake Out on Whimsicott",
+     "You: Whimsicott can't move (flinch)",
+     "You: Metagross uses Stomping Tantrum on Incineroar"
+    ]
+   },
+   {
+    "turn": 2,
+    "steps": [
+     "You: Whimsicott uses Tailwind",
+     "You: Metagross uses Stomping Tantrum on Incineroar",
+     "Opponent: Incineroar faints",
+     "Opponent: Sneasler uses Poison Jab on Whimsicott",
+     "You: Whimsicott faints",
+     "You: Hydreigon comes in",
+     "Opponent: Garchomp comes in"
+    ]
+   },
+   {
+    "turn": 3,
+    "steps": [
+     "Opponent: Rillaboom comes in",
+     "Opponent: Sneasler uses Protect",
+     "You: Metagross uses Ice Punch on Rillaboom",
+     "Opponent: Rillaboom faints",
+     "You: Hydreigon uses Draco Meteor on Sneasler",
+     "Opponent: Garchomp comes in"
+    ]
+   },
+   {
+    "turn": 4,
+    "steps": [
+     "Opponent: Sneasler uses Protect",
+     "You: Metagross uses Psychic Fangs on Sneasler",
+     "You: Hydreigon uses Draco Meteor on Garchomp",
+     "Opponent: Garchomp faints"
+    ]
+   },
+   {
+    "turn": 5,
+    "steps": [
+     "You: Metagross uses Psychic Fangs on Sneasler",
+     "Opponent: Sneasler faints",
+     "You: Hydreigon uses Dark Pulse"
+    ]
+   }
+  ]
+ },
+ "cheat": {
+  "note": "Damage: min–max % of HP, Doubles, no terrain, no Intimidate, likely sets from the guessed M-D usage. Speeds are final stats at level 50.",
+  "team": [
+   {
+    "species": "Metagross",
+    "forme": "Metagross-Mega",
+    "item": "Metagrossite",
+    "ability": "Tough Claws",
+    "speed": 178,
+    "tailwind": 356,
+    "moves": [
+     "Psychic Fangs",
+     "Ice Punch",
+     "Stomping Tantrum",
+     "Protect"
+    ],
+    "job": "Mega attacker, brought in 87% of games"
+   },
+   {
+    "species": "Rillaboom",
+    "forme": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "speed": 111,
+    "tailwind": 222,
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ],
+    "job": "Fake Out and Grassy Terrain"
+   },
+   {
+    "species": "Hydreigon",
+    "forme": "Hydreigon",
+    "item": "Life Orb",
+    "ability": "Levitate",
+    "speed": 132,
+    "tailwind": 264,
+    "moves": [
+     "Dark Pulse",
+     "Draco Meteor",
+     "Earth Power",
+     "Protect"
+    ],
+    "job": "Special attacker"
+   },
+   {
+    "species": "Whimsicott",
+    "forme": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "speed": 184,
+    "tailwind": 368,
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ],
+    "job": "Prankster Tailwind, almost always on turn 1"
+   },
+   {
+    "species": "Primarina",
+    "forme": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "speed": 80,
+    "tailwind": 160,
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Haze",
+     "Protect"
+    ],
+    "job": "Bulky special attacker"
+   },
+   {
+    "species": "Heatran",
+    "forme": "Heatran",
+    "item": "Shuca Berry",
+    "ability": "Flash Fire",
+    "speed": 97,
+    "tailwind": 194,
+    "moves": [
+     "Heat Wave",
+     "Earth Power",
+     "Flash Cannon",
+     "Protect"
+    ],
+    "job": "Fire and Steel anchor"
+   }
+  ],
+  "leads": [
+   {
+    "name": "Sun",
+    "signs": "Charizard-Mega-Y, Torkoal, Venusaur (Chlorophyll)",
+    "win": 0.875,
+    "lead": [
+     "Heatran",
+     "Hydreigon"
+    ],
+    "leadWin": 1,
+    "leadGames": 5
+   },
+   {
+    "name": "Heatran Trick Room",
+    "signs": "Heatran / Mega Heatran with a Trick Room setter",
+    "win": 0.844,
+    "lead": [
+     "Heatran",
+     "Primarina"
+    ],
+    "leadWin": 1,
+    "leadGames": 8
+   },
+   {
+    "name": "Trick Room",
+    "signs": "Farigiraf, Indeedee-F, Hatterene or Sinistcha with slow attackers (Torkoal, Snorlax, Mega Camerupt)",
+    "win": 0.813,
+    "lead": [
+     "Heatran",
+     "Rillaboom"
+    ],
+    "leadWin": 1,
+    "leadGames": 5
+   },
+   {
+    "name": "Commander (Dondozo + Tatsugiri)",
+    "signs": "Dondozo + Tatsugiri",
+    "win": 0.719,
+    "lead": [
+     "Rillaboom",
+     "Whimsicott"
+    ],
+    "leadWin": 0.75,
+    "leadGames": 4
+   },
+   {
+    "name": "Tailwind offense",
+    "signs": "Whimsicott, Talonflame, Mega Aerodactyl or Pelipper with fast attackers",
+    "win": 0.688,
+    "lead": [
+     "Hydreigon",
+     "Metagross"
+    ],
+    "leadWin": 0.75,
+    "leadGames": 4
+   },
+   {
+    "name": "Screens",
+    "signs": "Grimmsnarl (Light Clay)",
+    "win": 0.656,
+    "lead": [
+     "Heatran",
+     "Metagross"
+    ],
+    "leadWin": 0.875,
+    "leadGames": 8
+   },
+   {
+    "name": "Regieleki + Choice offense",
+    "signs": "Regieleki with Choice Specs / Band attackers (Porygon-Z, Latios, Regidrago, Terrakion)",
+    "win": 0.656,
+    "lead": [
+     "Metagross",
+     "Rillaboom"
+    ],
+    "leadWin": 0.889,
+    "leadGames": 9
+   },
+   {
+    "name": "Rain",
+    "signs": "Pelipper or Politoed with Archaludon, Mega Swampert, Mega Golisopod, Basculegion",
+    "win": 0.625,
+    "lead": [
+     "Hydreigon",
+     "Metagross"
+    ],
+    "leadWin": 0.75,
+    "leadGames": 4
+   },
+   {
+    "name": "Psychic Terrain",
+    "signs": "Indeedee / Indeedee-F with Expanding Force users (Armarouge, Mega Gardevoir, Hatterene)",
+    "win": 0.594,
+    "lead": [
+     "Hydreigon",
+     "Whimsicott"
+    ],
+    "leadWin": 0.6,
+    "leadGames": 5
+   },
+   {
+    "name": "Raichu offense",
+    "signs": "Mega Raichu X / Y with Sneasler",
+    "win": 0.594,
+    "lead": [
+     "Metagross",
+     "Whimsicott"
+    ],
+    "leadWin": 0.714,
+    "leadGames": 7
+   },
+   {
+    "name": "Sand",
+    "signs": "Tyranitar / Mega Tyranitar or Hippowdon with Excadrill",
+    "win": 0.563,
+    "lead": [
+     "Primarina",
+     "Rillaboom"
+    ],
+    "leadWin": 1,
+    "leadGames": 4
+   },
+   {
+    "name": "Snow / Aurora Veil",
+    "signs": "Ninetales-Alola or Mega Froslass (Aurora Veil)",
+    "win": 0.563,
+    "lead": [
+     "Metagross",
+     "Whimsicott"
+    ],
+    "leadWin": 0.615,
+    "leadGames": 13
+   },
+   {
+    "name": "Mega Flying Tailwind",
+    "signs": "Mega Salamence, Mega Dragonite or Mega Staraptor with Tailwind",
+    "win": 0.563,
+    "lead": [
+     "Heatran",
+     "Rillaboom"
+    ],
+    "leadWin": 0.8,
+    "leadGames": 5
+   },
+   {
+    "name": "Metagross mirror",
+    "signs": "Mega Metagross",
+    "win": 0.563,
+    "lead": [
+     "Heatran",
+     "Metagross"
+    ],
+    "leadWin": 0.667,
+    "leadGames": 6
+   },
+   {
+    "name": "Mega Latios / Latias",
+    "signs": "Mega Latios or Mega Latias",
+    "win": 0.563,
+    "lead": [
+     "Metagross",
+     "Rillaboom"
+    ],
+    "leadWin": 0.75,
+    "leadGames": 4
+   },
+   {
+    "name": "Redirection + setup",
+    "signs": "Follow Me / Rage Powder (Indeedee-F, Volcarona, Sinistcha, Maushold, Clefable) with a setup sweeper",
+    "win": 0.5,
+    "lead": [
+     "Hydreigon",
+     "Metagross"
+    ],
+    "leadWin": 1,
+    "leadGames": 5
+   },
+   {
+    "name": "Fake Out balance",
+    "signs": "Incineroar + Rillaboom with bulky attackers",
+    "win": 0.375,
+    "lead": [
+     "Heatran",
+     "Whimsicott"
+    ],
+    "leadWin": 0.6,
+    "leadGames": 5
+   }
+  ],
+  "threats": [
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "speed": 172,
+    "ourBest": {
+     "mon": "Metagross",
+     "move": "Psychic Fangs",
+     "percent": [
+      392.4,
+      466.2
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Dire Claw",
+     "percent": [
+      254,
+      300.7
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Kingambit",
+    "item": "Chople Berry",
+    "speed": 70,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Earth Power",
+     "percent": [
+      79.2,
+      94.2
+     ],
+     "ko": "guaranteed 2HKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Iron Head",
+     "percent": [
+      124.1,
+      148.9
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "speed": 105,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      73.8,
+      87.6
+     ],
+     "ko": "guaranteed 2HKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Flare Blitz",
+     "percent": [
+      127,
+      150.4
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Basculegion",
+    "item": "Life Orb",
+    "speed": 130,
+    "ourBest": {
+     "mon": "Rillaboom",
+     "move": "Wood Hammer",
+     "percent": [
+      188.8,
+      222.3
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Heatran",
+     "move": "Wave Crash",
+     "percent": [
+      170.7,
+      202
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Charizard-Mega-Y",
+    "item": "Charizardite Y",
+    "speed": 120,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      74.6,
+      88.6
+     ],
+     "ko": "guaranteed 2HKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Heat Wave",
+     "percent": [
+      144.5,
+      170.8
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Salamence-Mega",
+    "item": "Salamencite",
+    "speed": 172,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      194.8,
+      231.4
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      135.8,
+      160.4
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Floette-Mega",
+    "item": "Floettite",
+    "speed": 122,
+    "ourBest": {
+     "mon": "Rillaboom",
+     "move": "Wood Hammer",
+     "percent": [
+      63,
+      74.6
+     ],
+     "ko": "guaranteed 2HKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Moonblast",
+     "percent": [
+      265.2,
+      314.4
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Indeedee-F",
+    "item": "Rocky Helmet",
+    "speed": 105,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Dark Pulse",
+     "percent": [
+      101.1,
+      120.3
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Psychic",
+     "percent": [
+      44.5,
+      53.3
+     ],
+     "ko": "33.2% chance to 2HKO"
+    }
+   },
+   {
+    "species": "Garchomp",
+    "item": "Choice Scarf",
+    "speed": 231,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      189.7,
+      224.9
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Dragon Claw",
+     "percent": [
+      89.8,
+      105.9
+     ],
+     "ko": "31.3% chance to OHKO"
+    }
+   },
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "speed": 121,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      91.2,
+      108.8
+     ],
+     "ko": "50% chance to OHKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Flash Cannon",
+     "percent": [
+      102.2,
+      122.6
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "speed": 80,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Dark Pulse",
+     "percent": [
+      84.1,
+      100
+     ],
+     "ko": "6.3% chance to OHKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Psychic",
+     "percent": [
+      51.1,
+      61.3
+     ],
+     "ko": "guaranteed 2HKO"
+    }
+   },
+   {
+    "species": "Pelipper",
+    "item": "Sitrus Berry",
+    "speed": 128,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      148.1,
+      176.3
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Hurricane",
+     "percent": [
+      140.1,
+      166.4
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Raichu-Mega-Y",
+    "item": "Raichunite Y",
+    "speed": 190,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      110.8,
+      130.5
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Primarina",
+     "move": "Zap Cannon",
+     "percent": [
+      96.3,
+      113.4
+     ],
+     "ko": "75% chance to OHKO"
+    }
+   },
+   {
+    "species": "Gardevoir-Mega",
+    "item": "Gardevoirite",
+    "speed": 152,
+    "ourBest": {
+     "mon": "Rillaboom",
+     "move": "Wood Hammer",
+     "percent": [
+      126.6,
+      149.7
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Hyper Voice",
+     "percent": [
+      211.8,
+      250.3
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "speed": 136,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Dark Pulse",
+     "percent": [
+      125,
+      148.8
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Make It Rain",
+     "percent": [
+      205.1,
+      240.9
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Armarouge",
+    "item": "Focus Sash",
+    "speed": 127,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Dark Pulse",
+     "percent": [
+      138.1,
+      165.6
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Armor Cannon",
+     "percent": [
+      201.5,
+      238
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Garchomp-Mega-Z",
+    "item": "Garchompite Z",
+    "speed": 203,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      189.7,
+      224.9
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      151.9,
+      179.7
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Staraptor-Mega",
+    "item": "Staraptite",
+    "speed": 178,
+    "ourBest": {
+     "mon": "Metagross",
+     "move": "Psychic Fangs",
+     "percent": [
+      109,
+      130.2
+     ],
+     "ko": "guaranteed OHKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Brave Bird",
+     "percent": [
+      150.4,
+      179.6
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Sylveon",
+    "item": "Fairy Feather",
+    "speed": 96,
+    "ourBest": {
+     "mon": "Rillaboom",
+     "move": "Wood Hammer",
+     "percent": [
+      96.8,
+      114.3
+     ],
+     "ko": "81.3% chance to OHKO"
+    },
+    "theirBest": {
+     "target": "Hydreigon",
+     "move": "Hyper Beam",
+     "percent": [
+      417.1,
+      494.1
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   },
+   {
+    "species": "Volcarona",
+    "item": "Grassy Seed",
+    "speed": 135,
+    "ourBest": {
+     "mon": "Hydreigon",
+     "move": "Draco Meteor",
+     "percent": [
+      77.1,
+      91.1
+     ],
+     "ko": "guaranteed 2HKO"
+    },
+    "theirBest": {
+     "target": "Whimsicott",
+     "move": "Overheat",
+     "percent": [
+      175.2,
+      207.3
+     ],
+     "ko": "guaranteed OHKO"
+    }
+   }
+  ]
+ }
+}

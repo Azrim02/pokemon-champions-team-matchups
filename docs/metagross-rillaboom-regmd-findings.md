@@ -81,6 +81,26 @@ came from the noisy worst-group term. `metagross-salamence-krookodile-regmd` is 
 Bo1 (65.9 vs 60.6) and has no weak group in either format, so it is the recommended team for both Bo1 and Bo3. The top five teams in the
 pooled table are within about 1 point of each other: any of them is a sound choice.
 
+## Player's core: Metagross, Hydreigon, Primarina, Whimsicott (added 3 Dec 2026)
+
+The player has no Krookodile and asked for Mega Metagross, Hydreigon, Primarina and Whimsicott, with Rillaboom optional and
+Terrakion worth a try. `core.mjs` searched the two open slots (470 fills, 198 played, Rillaboom and Terrakion kept to the end) and
+validated in Bo1 on the same unseen teams (`results/CORE-metagross-hydreigon-primarina-whimsicott.md`):
+
+| Team | All games | Robust | Weakest group |
+|---|---|---|---|
+| `metagross-salamence-krookodile-regmd` (reference) | 65.9 ± 1.6 | 61.0 | Rain, Redirection 53 |
+| **`metagross-whimsicott-primarina-regmd`: core + Rillaboom + Heatran, M-C team's sets** | **64.3 ± 1.6** | **56.7** | **Fake Out balance 38** |
+| `metagross-whimsicott-tailwind` (M-C team: Volcarona + Milotic, no Primarina) | 64.0 ± 1.6 | 57.4 | Redirection 44 |
+| Core + Rillaboom + Heatran, search's sets (Iron Head, U-turn, Flamethrower) | 60.8 ± 1.7 | 52.3 | Screens 44 |
+| Core + Staraptor (Scarf) + Heatran | 58.2 ± 1.8 | 48.1 | Raichu offense 25 |
+| Core + Volcarona + Terrakion (Band), best Terrakion team | 54.3 ± 1.8 | 43.9 | Mega Flying Tailwind 31 |
+
+Heatran (Shuca Berry) was in almost every top fill again. The same six Pokémon did 3.5 points better with the M-C team's sets
+(Ice Punch Metagross, High Horsepower Rillaboom, Earth Power Hydreigon) than with the search's first-listed sets. Terrakion did not
+fit this core. `metagross-whimsicott-primarina-regmd` is now the default team; it is about 1.6 points behind the Salamence /
+Krookodile team, inside the noise, and is the best team found with the player's Pokémon.
+
 ## Limits
 
 - The opponents are guesses until Smogon publishes M-D usage (first month 2026-12). Re-run `md-guess.mjs` with real usage then.

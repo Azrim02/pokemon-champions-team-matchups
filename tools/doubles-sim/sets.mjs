@@ -158,6 +158,8 @@ Regieleki|Transistor|Focus Sash|Timid|2/0/0/32/0/32|Electroweb,Thunderbolt,Volt 
 Regieleki|Transistor|Life Orb|Timid|2/0/0/32/0/32|Electroweb,Thunderbolt,Volt Switch,Protect
 Terrakion|Justified|Focus Sash|Jolly|2/32/0/0/0/32|Close Combat,Rock Slide,Quick Guard,Protect
 Terrakion|Justified|Choice Band|Jolly|2/32/0/0/0/32|Close Combat,Rock Slide,Stone Edge,Earthquake
+Terrakion|Justified|Life Orb|Jolly|2/32/0/0/0/32|Close Combat,Rock Slide,Stone Edge,Protect
+Terrakion|Justified|Choice Scarf|Jolly|2/32/0/0/0/32|Close Combat,Rock Slide,Stone Edge,Earthquake
 Flygon|Levitate|Life Orb|Jolly|2/32/0/0/0/32|Dragon Claw,Earthquake,Tailwind,Protect
 Flygon|Levitate|Sitrus Berry|Jolly|20/32/0/0/0/14|Breaking Swipe,Earthquake,Tailwind,U-turn
 Porygon-Z|Adaptability|Choice Specs|Modest|2/0/0/32/0/32|Tri Attack,Ice Beam,Shadow Ball,Thunderbolt
@@ -175,6 +177,13 @@ Primarina|Liquid Voice|Choice Specs|Modest|32/0/2/32/0/0|Hyper Voice,Moonblast,I
 Kommo-o|Soundproof|Weakness Policy|Modest|2/0/0/32/0/32|Clanging Scales,Aura Sphere,Flamethrower,Protect
 Milotic|Competitive|Assault Vest|Modest|32/0/0/32/2/0|Scald,Ice Beam,Icy Wind,Muddy Water
 Sylveon|Pixilate|Choice Specs|Modest|32/0/2/32/0/0|Hyper Voice,Moonblast,Shadow Ball,Quick Attack
-Salamence|Intimidate|Choice Specs|Modest|2/0/0/32/0/32|Draco Meteor,Flamethrower,Hurricane,Hydro Pump`;
+Salamence|Intimidate|Choice Specs|Modest|2/0/0/32/0/32|Draco Meteor,Flamethrower,Hurricane,Hydro Pump
+Whimsicott|Prankster|Focus Sash|Timid|2/0/0/32/0/32|Tailwind,Moonblast,Helping Hand,Protect
+Whimsicott|Prankster|Mental Herb|Timid|2/0/0/32/0/32|Tailwind,Moonblast,Taunt,Protect
+Whimsicott|Prankster|Sitrus Berry|Bold|32/0/32/0/2/0|Tailwind,Moonblast,Encore,Light Screen
+Primarina|Liquid Voice|Sitrus Berry|Modest|32/0/2/32/0/0|Hyper Voice,Moonblast,Ice Beam,Protect
+Primarina|Liquid Voice|Mystic Water|Modest|32/0/2/32/0/0|Hyper Voice,Moonblast,Haze,Protect
+Hydreigon|Levitate|Life Orb|Modest|2/0/0/32/0/32|Dark Pulse,Draco Meteor,Earth Power,Protect
+Hydreigon|Levitate|Black Glasses|Timid|2/0/0/32/0/32|Dark Pulse,Draco Meteor,Flamethrower,Protect`;
 const K=['hp','atk','def','spa','spd','spe'];
 export const raw=L.trim().split('\n').map(l=>{const [sp,ab,it,na,ev,mv]=l.split('|');return {name:'',species:sp,item:it,ability:ab,nature:na,gender:'',evs:Object.fromEntries(ev.split('/').map((v,i)=>[K[i],+v])),moves:mv.split(',')};});

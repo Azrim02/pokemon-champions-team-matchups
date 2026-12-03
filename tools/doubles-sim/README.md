@@ -66,6 +66,10 @@ There is no M-D usage yet, so the M-D opponents are guesses:
 5. `node cheat.mjs <paste file> <team id>` adds the Play tab's tournament cheat sheet: final Speeds, damage against the 20 most likely
    threats, and the best lead per archetype. Run it again after `guide.mjs`, which rewrites the file without it.
 
+`core.mjs` is the same Bo1 search around a core the player picks: `CORE="Metagross,Hydreigon,Primarina,Whimsicott" EXCLUDE=Krookodile
+KEEP=Rillaboom,Terrakion node core.mjs` fills the open slots, tunes every set and validates the best against the saved teams in `REF`
+(report `results/CORE-<tag>.md`). Its state file also works with `guide.mjs` as the third argument.
+
 Re-run `md-guess.mjs` with real usage once Smogon publishes the first M-D month (2026-12).
 
 Opponents in `data/`: `oppF` to `oppI` match ladder usage (`CALIBRATE=1 node opp.mjs …`); `oppArch*` are 13 archetypes
