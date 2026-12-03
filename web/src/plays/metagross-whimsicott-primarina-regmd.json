@@ -93,10 +93,11 @@
  ],
  "cautions": [
   "Fake Out balance is the weakest matchup (38%). Fake Out stops Whimsicott's Tailwind on turn 1, and Prankster moves fail on Dark types such as Incineroar and Kingambit. Do not lead Whimsicott into two Fake Out users; lead Heatran + Metagross or Metagross + Rillaboom.",
-  "Poison hits Whimsicott 4× and Primarina and Rillaboom 2×. Sneasler is in every one of the hardest teams; Metagross's Psychic Fangs does 4× to it, and Earth Power and High Horsepower hit it 2×.",
-  "Kingambit is in most of the hardest teams. Heat Wave, Earth Power and High Horsepower hit it 2×. Do not Encore it: Prankster moves fail on Dark types.",
+  "Poison hits Whimsicott 4× and Primarina and Rillaboom 2×. Sneasler is in every one of the hardest teams; Metagross's Psychic Fangs does 4× to it, and High Horsepower and Stomping Tantrum hit it 2×.",
+  "Kingambit is in most of the hardest teams. Heat Wave, Flamethrower, High Horsepower and Stomping Tantrum hit it 2×. Do not Encore it: Prankster moves fail on Dark types.",
   "Fire hits Whimsicott, Rillaboom and Metagross 2×. Keep Heatran in against Fire attackers so Flash Fire can take the hit.",
-  "Hydreigon takes 4× from Fairy moves, and Heatran takes 4× from Ground and 2× from Water and Fighting. Do not leave them in against those attackers."
+  "Hydreigon takes 4× from Fairy moves, and Heatran takes 4× from Ground and 2× from Water and Fighting. Do not leave them in against those attackers.",
+  "Your Heatran no longer hurts an opposing Heatran: Flash Fire blocks Heat Wave, and Power Gem and Flash Cannon are not very effective or neutral. Use High Horsepower or Stomping Tantrum (4×) or Primarina's Water moves (2×) against it."
  ],
  "mons": [
   {
@@ -151,7 +152,7 @@
   },
   {
    "species": "Hydreigon",
-   "role": "Special attacker. Dark Pulse for Psychic and Ghost types, Earth Power for Heatran, Kingambit and Steel types. Levitate makes it immune to Ground.",
+   "role": "Special attacker. Dark Pulse for Psychic and Ghost types, Flamethrower for Kingambit, Gholdengo, Metagross and other Steel types. Fairy types resist Dark and Dragon, so Flamethrower is its neutral hit on them. Levitate makes it immune to Ground.",
    "brought": 0.503,
    "led": 0.228,
    "won": 0.628,
@@ -226,7 +227,7 @@
   },
   {
    "species": "Heatran",
-   "role": "Fire and Steel anchor. Absorbs Fire with Flash Fire; Heat Wave is the main spread move, Earth Power hits other Heatran and Steel types. Immune to Poison.",
+   "role": "Fire and Steel anchor. Absorbs Fire with Flash Fire; Heat Wave is the main spread move. Power Gem hits Fire, Flying and Ice types: 4× to Charizard, Volcarona and Talonflame. Immune to Poison.",
    "brought": 0.72,
    "led": 0.309,
    "won": 0.66,
@@ -463,7 +464,7 @@
      "win": 0.8
     }
    ],
-   "note": "Lead Heatran + Whimsicott. Flash Fire takes their Fire attacks; Primarina's Water moves hit Charizard-Mega-Y 2×."
+   "note": "Lead Heatran + Whimsicott. Flash Fire takes their Fire attacks; Power Gem does 4× to Charizard-Mega-Y and Primarina's Water moves hit it 2×."
   },
   {
    "name": "Heatran Trick Room",
@@ -495,7 +496,7 @@
      "win": 1
     }
    ],
-   "note": "Lead Heatran with Primarina or Hydreigon. Earth Power and High Horsepower do 4× to Heatran; Primarina's Water moves hit it 2×."
+   "note": "Lead Primarina + Rillaboom or Metagross. High Horsepower and Stomping Tantrum do 4× to Heatran and Primarina's Water moves hit it 2×; your Heatran has no strong hit on theirs."
   },
   {
    "name": "Trick Room",
@@ -655,7 +656,7 @@
      "win": 0.6
     }
    ],
-   "note": "Lead Metagross + Rillaboom. Earth Power and High Horsepower hit Regieleki 2×; it is frail, so focus it on turn 1."
+   "note": "Lead Metagross + Rillaboom. High Horsepower and Stomping Tantrum hit Regieleki 2×; it is frail, so focus it on turn 1."
   },
   {
    "name": "Rain",
@@ -751,7 +752,7 @@
      "win": 0.4
     }
    ],
-   "note": "Earth Power and High Horsepower hit Mega Raichu 2×; Psychic Fangs does 4× to Sneasler. Electric moves hit Primarina 2×."
+   "note": "High Horsepower and Stomping Tantrum hit Mega Raichu 2×; Psychic Fangs does 4× to Sneasler. Electric moves hit Primarina 2×."
   },
   {
    "name": "Sand",
@@ -783,7 +784,7 @@
      "win": 1
     }
    ],
-   "note": "Water and Grass moves hit Tyranitar 2×; Earth Power and Heat Wave hit Excadrill 2×. Excadrill's Ground moves hit Heatran 4×."
+   "note": "Water and Grass moves hit Tyranitar 2×; Heat Wave and Flamethrower hit Excadrill 2×. Excadrill's Ground moves hit Heatran 4×."
   },
   {
    "name": "Snow / Aurora Veil",
@@ -815,7 +816,7 @@
      "win": 0.25
     }
    ],
-   "note": "Break the veil setter first: Flash Cannon does 4× and Heat Wave 2× to Ninetales-Alola."
+   "note": "Break the veil setter first: Flash Cannon does 4× and Heat Wave, Flamethrower and Power Gem 2× to Ninetales-Alola."
   },
   {
    "name": "Mega Flying Tailwind",
@@ -847,7 +848,7 @@
      "win": 0.8
     }
    ],
-   "note": "Ice Punch does 4× to Mega Salamence and Mega Dragonite; Moonblast hits Mega Salamence 2×. Do not let Rillaboom face Flying attacks."
+   "note": "Ice Punch does 4× to Mega Salamence and Mega Dragonite; Power Gem and Moonblast hit Mega Salamence 2×. Do not let Rillaboom face Flying attacks."
   },
   {
    "name": "Metagross mirror",
@@ -879,7 +880,7 @@
      "win": 0.4
     }
    ],
-   "note": "Lead Heatran + Metagross. Heat Wave, Earth Power and Stomping Tantrum hit their Metagross 2×; Dark Pulse hits it 2× too."
+   "note": "Lead Heatran + Metagross. Heat Wave, Flamethrower, Stomping Tantrum and Dark Pulse hit their Metagross 2×."
   },
   {
    "name": "Mega Latios / Latias",
@@ -975,7 +976,7 @@
      "win": 0.25
     }
    ],
-   "note": "The weakest matchup (38%). Do not lead Whimsicott into Incineroar + Rillaboom; lead Heatran + Metagross, Protect on turn 1, and set Tailwind after Fake Out is gone. Primarina's Water moves and Earth Power hit Incineroar 2×."
+   "note": "The weakest matchup (38%). Do not lead Whimsicott into Incineroar + Rillaboom; lead Heatran + Metagross, Protect on turn 1, and set Tailwind after Fake Out is gone. Primarina's Water moves, Power Gem and High Horsepower hit Incineroar 2×."
   }
  ],
  "hardest": [
@@ -1150,7 +1151,7 @@
     "moves": [
      "Dark Pulse",
      "Draco Meteor",
-     "Earth Power",
+     "Flamethrower",
      "Protect"
     ],
     "job": "Special attacker"
@@ -1194,7 +1195,7 @@
     "tailwind": 194,
     "moves": [
      "Heat Wave",
-     "Earth Power",
+     "Power Gem",
      "Flash Cannon",
      "Protect"
     ],
@@ -1420,7 +1421,7 @@
     "speed": 70,
     "ourBest": {
      "mon": "Hydreigon",
-     "move": "Earth Power",
+     "move": "Flamethrower",
      "percent": [
       79.2,
       94.2
@@ -1488,13 +1489,13 @@
     "item": "Charizardite Y",
     "speed": 120,
     "ourBest": {
-     "mon": "Hydreigon",
-     "move": "Draco Meteor",
+     "mon": "Heatran",
+     "move": "Power Gem",
      "percent": [
-      74.6,
-      88.6
+      97.3,
+      116.8
      ],
-     "ko": "guaranteed 2HKO"
+     "ko": "81.3% chance to OHKO"
     },
     "theirBest": {
      "target": "Whimsicott",
@@ -1833,13 +1834,13 @@
     "item": "Grassy Seed",
     "speed": 135,
     "ourBest": {
-     "mon": "Hydreigon",
-     "move": "Draco Meteor",
+     "mon": "Heatran",
+     "move": "Power Gem",
      "percent": [
-      77.1,
-      91.1
+      102.1,
+      120.8
      ],
-     "ko": "guaranteed 2HKO"
+     "ko": "guaranteed OHKO"
     },
     "theirBest": {
      "target": "Whimsicott",

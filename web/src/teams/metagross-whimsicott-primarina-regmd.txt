@@ -24,7 +24,7 @@ EVs: 20 HP / 32 SpA / 14 Spe
 Modest Nature
 - Dark Pulse
 - Draco Meteor
-- Earth Power
+- Flamethrower
 - Protect
 
 Whimsicott @ Focus Sash
@@ -50,6 +50,6 @@ Ability: Flash Fire
 EVs: 32 HP / 32 SpA / 2 SpD
 Modest Nature
 - Heat Wave
-- Earth Power
+- Power Gem
 - Flash Cannon
 - Protect

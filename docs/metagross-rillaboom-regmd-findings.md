@@ -101,6 +101,11 @@ Heatran (Shuca Berry) was in almost every top fill again. The same six Pokémon 
 fit this core. `metagross-whimsicott-primarina-regmd` is now the default team; it is about 1.6 points behind the Salamence /
 Krookodile team, inside the noise, and is the best team found with the player's Pokémon.
 
+**Player's move change (not simulated):** the player cut two of the four Ground moves: Hydreigon Earth Power → Flamethrower
+(Steel types, and a neutral hit on Fairy types) and Heatran Earth Power → Power Gem (4× on Charizard, Volcarona, Talonflame). The cost:
+Heatran no longer hurts an opposing Heatran. The win rates above are for the tested sets; in the earlier one-move tests, Flamethrower
+on Hydreigon was −2.5 and Flamethrower (not Power Gem) on Heatran −3.3 points, near the noise.
+
 ## Limits
 
 - The opponents are guesses until Smogon publishes M-D usage (first month 2026-12). Re-run `md-guess.mjs` with real usage then.

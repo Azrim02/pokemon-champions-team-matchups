@@ -8,36 +8,37 @@
  ],
  "cautions": [
   "Fake Out balance is the weakest matchup (38%). Fake Out stops Whimsicott's Tailwind on turn 1, and Prankster moves fail on Dark types such as Incineroar and Kingambit. Do not lead Whimsicott into two Fake Out users; lead Heatran + Metagross or Metagross + Rillaboom.",
-  "Poison hits Whimsicott 4× and Primarina and Rillaboom 2×. Sneasler is in every one of the hardest teams; Metagross's Psychic Fangs does 4× to it, and Earth Power and High Horsepower hit it 2×.",
-  "Kingambit is in most of the hardest teams. Heat Wave, Earth Power and High Horsepower hit it 2×. Do not Encore it: Prankster moves fail on Dark types.",
+  "Poison hits Whimsicott 4× and Primarina and Rillaboom 2×. Sneasler is in every one of the hardest teams; Metagross's Psychic Fangs does 4× to it, and High Horsepower and Stomping Tantrum hit it 2×.",
+  "Kingambit is in most of the hardest teams. Heat Wave, Flamethrower, High Horsepower and Stomping Tantrum hit it 2×. Do not Encore it: Prankster moves fail on Dark types.",
   "Fire hits Whimsicott, Rillaboom and Metagross 2×. Keep Heatran in against Fire attackers so Flash Fire can take the hit.",
-  "Hydreigon takes 4× from Fairy moves, and Heatran takes 4× from Ground and 2× from Water and Fighting. Do not leave them in against those attackers."
+  "Hydreigon takes 4× from Fairy moves, and Heatran takes 4× from Ground and 2× from Water and Fighting. Do not leave them in against those attackers.",
+  "Your Heatran no longer hurts an opposing Heatran: Flash Fire blocks Heat Wave, and Power Gem and Flash Cannon are not very effective or neutral. Use High Horsepower or Stomping Tantrum (4×) or Primarina's Water moves (2×) against it."
  ],
  "roles": {
   "Metagross": "Mega attacker, brought in 87% of games. Psychic Fangs for Sneasler (4×) and Fighting types, Ice Punch for Dragons and Flying types, Stomping Tantrum for Fire and Steel types.",
   "Rillaboom": "Fake Out and Grassy Terrain. Fake Out protects Whimsicott's Tailwind turn. Grassy Glide hits Water types and gets priority in Grassy Terrain; High Horsepower hits Heatran and Steel types.",
-  "Hydreigon": "Special attacker. Dark Pulse for Psychic and Ghost types, Earth Power for Heatran, Kingambit and Steel types. Levitate makes it immune to Ground.",
+  "Hydreigon": "Special attacker. Dark Pulse for Psychic and Ghost types, Flamethrower for Kingambit, Gholdengo, Metagross and other Steel types. Fairy types resist Dark and Dragon, so Flamethrower is its neutral hit on them. Levitate makes it immune to Ground.",
   "Whimsicott": "Prankster Tailwind, almost always on turn 1. Moonblast hits Dragons and Fighting types; Encore locks a setup or Protect user (not a Dark type).",
   "Primarina": "Bulky special attacker. Liquid Voice makes Hyper Voice a Water spread move. Haze removes the boosts of setup sweepers. Immune to Dragon.",
-  "Heatran": "Fire and Steel anchor. Absorbs Fire with Flash Fire; Heat Wave is the main spread move, Earth Power hits other Heatran and Steel types. Immune to Poison."
+  "Heatran": "Fire and Steel anchor. Absorbs Fire with Flash Fire; Heat Wave is the main spread move. Power Gem hits Fire, Flying and Ice types: 4× to Charizard, Volcarona and Talonflame. Immune to Poison."
  },
  "archetypes": {
-  "Sun": "Lead Heatran + Whimsicott. Flash Fire takes their Fire attacks; Primarina's Water moves hit Charizard-Mega-Y 2×.",
-  "Heatran Trick Room": "Lead Heatran with Primarina or Hydreigon. Earth Power and High Horsepower do 4× to Heatran; Primarina's Water moves hit it 2×.",
+  "Sun": "Lead Heatran + Whimsicott. Flash Fire takes their Fire attacks; Power Gem does 4× to Charizard-Mega-Y and Primarina's Water moves hit it 2×.",
+  "Heatran Trick Room": "Lead Primarina + Rillaboom or Metagross. High Horsepower and Stomping Tantrum do 4× to Heatran and Primarina's Water moves hit it 2×; your Heatran has no strong hit on theirs.",
   "Trick Room": "Hit the setter before Trick Room goes up. Under Trick Room, Heatran and Primarina are your slower attackers.",
   "Commander (Dondozo + Tatsugiri)": "Lead Metagross + Rillaboom or Primarina + Rillaboom. Grass moves hit Dondozo 2×; Moonblast hits Tatsugiri 2×.",
   "Tailwind offense": "Lead Metagross + Whimsicott. Prankster Tailwind usually goes before theirs; Protect through the turns of their Tailwind if yours is down.",
   "Screens": "Lead Heatran + Metagross. Hit Grimmsnarl first: Flash Cannon and Moonblast hit it 2×, and Prankster moves fail on it (Dark type).",
-  "Regieleki + Choice offense": "Lead Metagross + Rillaboom. Earth Power and High Horsepower hit Regieleki 2×; it is frail, so focus it on turn 1.",
+  "Regieleki + Choice offense": "Lead Metagross + Rillaboom. High Horsepower and Stomping Tantrum hit Regieleki 2×; it is frail, so focus it on turn 1.",
   "Rain": "Lead Metagross + Primarina. Keep Heatran in the back (Water hits it 2×). Grass moves hit Basculegion and the Water types 2×.",
   "Psychic Terrain": "Psychic Terrain blocks Fake Out and Grassy Glide priority on grounded targets until Rillaboom replaces it. Dark Pulse hits the Psychic types.",
-  "Raichu offense": "Earth Power and High Horsepower hit Mega Raichu 2×; Psychic Fangs does 4× to Sneasler. Electric moves hit Primarina 2×.",
-  "Sand": "Water and Grass moves hit Tyranitar 2×; Earth Power and Heat Wave hit Excadrill 2×. Excadrill's Ground moves hit Heatran 4×.",
-  "Snow / Aurora Veil": "Break the veil setter first: Flash Cannon does 4× and Heat Wave 2× to Ninetales-Alola.",
-  "Mega Flying Tailwind": "Ice Punch does 4× to Mega Salamence and Mega Dragonite; Moonblast hits Mega Salamence 2×. Do not let Rillaboom face Flying attacks.",
-  "Metagross mirror": "Lead Heatran + Metagross. Heat Wave, Earth Power and Stomping Tantrum hit their Metagross 2×; Dark Pulse hits it 2× too.",
+  "Raichu offense": "High Horsepower and Stomping Tantrum hit Mega Raichu 2×; Psychic Fangs does 4× to Sneasler. Electric moves hit Primarina 2×.",
+  "Sand": "Water and Grass moves hit Tyranitar 2×; Heat Wave and Flamethrower hit Excadrill 2×. Excadrill's Ground moves hit Heatran 4×.",
+  "Snow / Aurora Veil": "Break the veil setter first: Flash Cannon does 4× and Heat Wave, Flamethrower and Power Gem 2× to Ninetales-Alola.",
+  "Mega Flying Tailwind": "Ice Punch does 4× to Mega Salamence and Mega Dragonite; Power Gem and Moonblast hit Mega Salamence 2×. Do not let Rillaboom face Flying attacks.",
+  "Metagross mirror": "Lead Heatran + Metagross. Heat Wave, Flamethrower, Stomping Tantrum and Dark Pulse hit their Metagross 2×.",
   "Mega Latios / Latias": "Lead Heatran + Hydreigon. Moonblast and Dark Pulse hit them 2×; Heatran resists both Dragon and Psychic.",
   "Redirection + setup": "Remove the redirector first, and use Haze or Encore on the setup sweeper before it boosts twice.",
-  "Fake Out balance": "The weakest matchup (38%). Do not lead Whimsicott into Incineroar + Rillaboom; lead Heatran + Metagross, Protect on turn 1, and set Tailwind after Fake Out is gone. Primarina's Water moves and Earth Power hit Incineroar 2×."
+  "Fake Out balance": "The weakest matchup (38%). Do not lead Whimsicott into Incineroar + Rillaboom; lead Heatran + Metagross, Protect on turn 1, and set Tailwind after Fake Out is gone. Primarina's Water moves, Power Gem and High Horsepower hit Incineroar 2×."
  }
 }
