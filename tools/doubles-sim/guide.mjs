@@ -5,8 +5,9 @@ import fs from 'node:fs';
 const here = new URL('./', import.meta.url).pathname, root = new URL('../../', import.meta.url).pathname;
 const json = f => JSON.parse(fs.readFileSync(f));
 const { parseTeam } = await import(root + 'src/index.js');
-// MD=1: the team is a paste path, and the results are md.mjs's validation games (results/md-state.json).
-const MD = !!process.env.MD;
+// MD=1: the team is a paste path, and the results are md.mjs's validation games (results/md-state.json):
+// its Bo3 series, or with BO1=1 its single games.
+const MD = !!process.env.MD, VS = process.env.BO1 ? 'bo1' : 'bo3';
 const [file, id, stateFile = `${here}results/${MD ? 'md' : 'gauntlet'}-state.json`] = process.argv.slice(2);
 const team = parseTeam(fs.readFileSync(MD ? file : `${here}gauntlet/${file}`, 'utf8'));
 const st = json(stateFile), tk = JSON.stringify(team);
@@ -14,7 +15,7 @@ let usage, arch, uOpp, aOpp, names;
 if (MD) {
   uOpp = json(`${here}data/oppMDV.json`); aOpp = json(`${here}data/oppMDArchV.json`); names = json(`${here}data/oppMDArchV-names.json`);
   const k = team.map(s => [s.species, s.item, s.nature, Object.values(s.evs).join('/'), s.moves.join('-')].join('|')).join(' + ');
-  const v = st.res[k]?.bo3; if (!v) throw new Error('This team has no md.mjs Bo3 validation results');
+  const v = st.res[k]?.[VS]; if (!v) throw new Error(`This team has no md.mjs ${VS} validation results`);
   // Win rates are Bo3 series win rates; bring and lead counts are per game, so n counts games.
   const nu = uOpp.length, per = n => Math.round((v.st.games || v.n) * n / v.per.length);
   usage = { ...v, per: v.per.slice(0, nu), n: per(nu), sample: v.sample.slice(0, nu), oppLead: v.oppLead.slice(0, nu) };
@@ -72,7 +73,7 @@ if (all.length) {
 }
 
 const guide = {
-  id, regulation: MD ? 'M-D' : 'M-C', species: team.map(s => s.species), games: n, opponents: usage.per.length + arch.per.length,
+  id, regulation: MD ? 'M-D' : 'M-C', ...(MD ? { format: VS === 'bo1' ? 'Bo1' : 'Bo3' } : {}), species: team.map(s => s.species), games: n, opponents: usage.per.length + arch.per.length,
   overall: { usage: { win: round(mean(usage.per)), se: round(se(usage.per)) }, archetypes: { win: round(mean(arch.per)), se: round(se(arch.per)) } },
   sets: team.map(s => ({ species: s.species, item: s.item, moves: s.moves })),
   plan: notes.plan, cautions: notes.cautions, mons,

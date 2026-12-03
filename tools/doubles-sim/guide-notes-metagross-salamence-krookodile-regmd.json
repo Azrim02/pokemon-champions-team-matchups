@@ -1,0 +1,43 @@
+{
+ "plan": [
+  "Default lead: Metagross + Rillaboom. Fake Out and Grassy Glide priority cover Metagross's Mega Evolution turn. Krookodile + Metagross (69% of games won) is the strongest physical lead.",
+  "Two Intimidates: Krookodile and Salamence. Switch Krookodile out and back in to Intimidate again; that also resets its Choice Scarf lock.",
+  "Speed control: Salamence's Tailwind for long games, Milotic's Icy Wind when Tailwind is down, and Choice Scarf Krookodile outspeeds most of the field without either.",
+  "Lead Heatran + Milotic against Trick Room (97% of games won) and Heatran + Salamence against Sun. Heatran absorbs Fire with Flash Fire, and Salamence and Milotic resist it.",
+  "Bo1: there is no game 2 to adapt in, so read their open team sheet at preview. Check for Water spread moves, Ice moves and Fairy attackers, and pick the back pair that resists them."
+ ],
+ "cautions": [
+  "Water is the main shared weakness: it hits Heatran and Krookodile super effectively, and Rain was a weak group (53%). Keep Heatran in the back against Rain and lead with Rillaboom, Milotic or Salamence.",
+  "Ice hits Salamence 4× and Krookodile and Rillaboom 2×. Metagross, Heatran and Milotic resist Ice; keep one of them in against Ice Beam, Icy Wind or Blizzard users.",
+  "Ground hits Metagross 2× and Heatran 4×. Krookodile's High Horsepower is single-target, so it never hits your own side.",
+  "Krookodile is locked into one move by Choice Scarf. Do not click Close Combat or Rock Slide into a Protect user you cannot hit with it next turn.",
+  "Redirection + setup was a weak group (53%). Knock Off and Rock Slide still hit a Follow Me or Rage Powder user; remove it first, then the setup sweeper."
+ ],
+ "roles": {
+  "Metagross": "Mega attacker, brought in 84% of games. The bulkier spread (28 HP / 28 Spe) survives more hits. Psychic Fangs for Fighting and Poison types, Iron Head for Fairies, Stomping Tantrum for Fire and Steel.",
+  "Rillaboom": "Fake Out, Grassy Terrain and Grassy Glide priority. Grass moves hit the Water types that threaten Heatran and Krookodile.",
+  "Salamence": "Intimidate and Tailwind. Life Orb Draco Meteor and Flamethrower for damage; Flamethrower hits Steel and Grass types that wall Draco Meteor.",
+  "Krookodile": "Choice Scarf Intimidate attacker. High Horsepower for Heatran, Metagross and Fire types; Knock Off for Psychic and Ghost types; Close Combat for Kingambit (4×). Immune to Electric.",
+  "Milotic": "Bulky Water and speed control. Icy Wind slows both foes, Scald burns physical attackers, Ice Beam hits Dragons. Competitive raises Sp. Atk when Intimidate hits it.",
+  "Heatran": "Fire and Steel special attacker. Absorbs Fire with Flash Fire; Heat Wave is the main spread move. Resists Dragon, Fairy, Ice and Psychic; Shuca Berry blunts one Ground hit."
+ },
+ "archetypes": {
+  "Trick Room": "Lead Heatran + Milotic. Hit the setter before Trick Room goes up; under Trick Room, Heatran and Milotic are your slower attackers.",
+  "Sun": "Lead Heatran + Salamence. Flash Fire and Salamence's Fire resistance blank Heat Wave; Rock Slide does 4× to Charizard and Earth Power hits Torkoal.",
+  "Raichu offense": "Krookodile is immune to Electric and High Horsepower hits Raichu super effectively. Lead it with Milotic or Metagross.",
+  "Metagross mirror": "Lead Krookodile + Metagross. High Horsepower and Heatran's Heat Wave and Earth Power all hit their Metagross super effectively.",
+  "Commander (Dondozo + Tatsugiri)": "Lead Metagross + Rillaboom. Fake Out Dondozo before Order Up boosts land; Grass moves hit Dondozo super effectively and Draco Meteor hits Tatsugiri.",
+  "Heatran Trick Room": "Lead Heatran + Krookodile or Milotic + Rillaboom. High Horsepower and Earth Power do 4× to Heatran; Scald hits it too.",
+  "Sand": "Lead Metagross + Milotic. Water and Grass moves hit Tyranitar, Hippowdon and Excadrill; Close Combat does 4× to Tyranitar.",
+  "Fake Out balance": "Trade Fake Outs early with Rillaboom. Milotic's Competitive turns Incineroar's Intimidate into a Sp. Atk boost.",
+  "Snow / Aurora Veil": "Break the veil setter first: Heat Wave and Iron Head hit Ninetales-Alola, Heat Wave hits Froslass. Keep Salamence in the back against Blizzard.",
+  "Tailwind offense": "Answer their Tailwind with your own from Salamence, or Icy Wind. Scarf Krookodile still outspeeds many attackers.",
+  "Screens": "Hit the screen setter first. Two Intimidates cut physical damage further while you wait out the screens.",
+  "Regieleki + Choice offense": "Krookodile is immune to Electric; lead it with Rillaboom. Regieleki is frail, so focus it on turn 1.",
+  "Psychic Terrain": "Psychic Terrain blocks Fake Out and Grassy Glide priority on grounded targets until Rillaboom replaces it. Knock Off hits the Psychic types.",
+  "Mega Flying Tailwind": "Rock Slide and Ice Beam hit the Flying Megas super effectively; Ice Beam does 4× to Mega Salamence and Mega Dragonite.",
+  "Mega Latios / Latias": "Ice Beam, Draco Meteor and Knock Off are your super effective hits. Heatran resists both Dragon and Psychic.",
+  "Rain": "One of the two weakest groups (53%). Keep Heatran in the back; lead with Rillaboom, Milotic or Salamence, and remove the rain setter first.",
+  "Redirection + setup": "One of the two weakest groups (53%). Remove the redirector with Knock Off or Rock Slide, then the setup sweeper before it boosts twice."
+ }
+}

@@ -166,6 +166,8 @@ export interface PlayGuide {
   id: string;
   /** Regulation the games were played in; missing means M-C (the guides written before M-D). */
   regulation?: string;
+  /** Bo1: win rates are per game. Bo3: overall and archetype win rates are series win rates. */
+  format?: 'Bo1' | 'Bo3';
   species: string[];
   games: number;
   opponents: number;

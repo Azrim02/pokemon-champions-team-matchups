@@ -58,6 +58,29 @@ Heatran repeats Steel with Metagross. That is the one type repeat the search all
   on Metagross looked +5 points in stage 5 but was −5.7 on the recheck. Trust the validation table, not the early stages.
 - **Without Heatran** the best team was clearly weaker (48.6), mainly against Rain and Heatran Trick Room.
 
+## Bo1 run and the pooled comparison (added 3 Dec 2026)
+
+`BO1=1 node md.mjs` re-ranked the same search on game win rates and validated with 4 single games against each of the same 286 unseen
+teams (`results/MD-BO1.md`). The Bo1 winner was the Salamence / Krookodile / Milotic / Heatran team with a bulkier Metagross
+(28 HP / 8 Atk / 1 Def / 1 SpD / 28 Spe): robust 61.0, no group below 53%. The Bo3 pick above fell to 10th (50.5).
+
+The two validations disagree because a group has only 24–32 results, so the four-worst-groups half of the robust score is noisy.
+Pooling every validation game (Bo3 series games plus Bo1 games, about 3,200 per team) gives a steadier per-game comparison:
+
+| Team (Metagross, Rillaboom +) | Pooled game win | Bo3 series win | Bo1 game win |
+|---|---|---|---|
+| Hydreigon (Sash), Annihilape (Scarf), Azumarill, Heatran | 65.2 ± 0.8 | 69.1 | 66.9 |
+| Garchomp, Volcarona, Tyranitar, Primarina (saved M-C team) | 64.6 ± 0.8 | 68.5 | 67.0 |
+| Salamence, Krookodile (Scarf), Milotic, Heatran | 64.2 ± 0.8 | 66.0 | 67.0 |
+| **Same, bulky Metagross (`metagross-salamence-krookodile-regmd`)** | **64.1 ± 0.8** | **68.3** | **65.9** |
+| Salamence, Krookodile (Scarf), Sylveon, Heatran | 64.0 ± 0.8 | 67.8 | 64.9 |
+| Heatran, Hydreigon, Sneasler, Milotic (`metagross-rillaboom-regmd`) | 62.1 ± 0.9 | 67.9 | 60.6 |
+
+**Correction to the Bo3 pick:** on pooled games, `metagross-rillaboom-regmd` is about 2 points behind the top group. Its Bo3 lead
+came from the noisy worst-group term. `metagross-salamence-krookodile-regmd` is level with it in Bo3 series (68.3 vs 67.9), better in
+Bo1 (65.9 vs 60.6) and has no weak group in either format, so it is the recommended team for both Bo1 and Bo3. The top five teams in the
+pooled table are within about 1 point of each other: any of them is a sound choice.
+
 ## Limits
 
 - The opponents are guesses until Smogon publishes M-D usage (first month 2026-12). Re-run `md-guess.mjs` with real usage then.

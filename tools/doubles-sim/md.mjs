@@ -4,7 +4,9 @@
 // opponent groups (each archetype, plus "Usage"), half the mean of the four worst groups, so a team with no
 // bad matchup beats one that only wins on average. Search on S sets, validate on V sets nothing was chosen on.
 // Rules: no repeated type, except that Heatran may share Steel with Metagross (reported separately).
-// Bo3: search stages score each opponent by the series win rate p²(3−2p) of the game win rate p; validation
+// BO1=1: Bo1 instead. Stages score the game win rate itself, validation plays 4 single games per opponent, and the
+// report is results/MD-BO1.md. Games already played in shared stages come from the same checkpoint.
+// Bo3 (default): search stages score each opponent by the series win rate p²(3−2p) of the game win rate p; validation
 // plays real Bo3 series (ai.cjs series(): the loser of a game counters the winner's last selection).
 // Writes results/MD.md. Checkpoints to results/md-state.json, so a stopped run resumes.
 import fs from 'node:fs';
@@ -19,6 +21,7 @@ const { dataset } = await import(root + 'test/helpers/dataset.js');
 const { validateTeam, defensiveProfile, effectiveness, exportTeam, parseTeam } = await import(root + 'src/index.js');
 const json = f => JSON.parse(fs.readFileSync(f));
 const SMOKE = !!process.env.SMOKE;
+const BO1 = !!process.env.BO1, VS = BO1 ? 'bo1' : 'bo3';
 const out = `${here}results/${SMOKE ? 'smoke-' : ''}md-`;
 const d = k => json(`${here}data/opp${k}.json`);
 const cut = a => (SMOKE ? a.slice(0, 4) : a);
@@ -97,7 +100,7 @@ const robust = gm => { const v = Object.values(gm).sort((a, b) => a - b); return
 const score = (tm, stages, groups, offset = 0) => {
   const ps = stages.map(s => state.res[key(tm)]?.[s]?.per).filter(Boolean);
   if (!ps.length) return -1;
-  const bo3 = p => p * p * (3 - 2 * p); // a game win rate as a Bo3 series win rate
+  const bo3 = p => (BO1 ? p : p * p * (3 - 2 * p)); // a game win rate as a Bo3 series win rate (Bo1: unchanged)
   return robust(groupMeans(ps[0].map((_, i) => bo3(mean(ps.map(p => p[i])))), groups, offset));
 };
 const rank = (teams, stages, groups, offset) => [...teams].sort((a, b) => score(b, stages, groups, offset) - score(a, stages, groups, offset));
@@ -167,12 +170,13 @@ best = rank(uniq([...best, ...top2]), ['s4'], SG);
 const fin = uniq([...best.slice(0, SMOKE ? 3 : 6), ...best.filter(isTran).slice(0, 1), ...best.filter(t => !isTran(t)).slice(0, 1)]);
 const saved = ['metagross-whimsicott-tailwind', 'metagross-primarina', 'metagross-salamence-regmd', 'metagross-rillaboom-regmd'].map(f => {
   const tm = parseTeam(fs.readFileSync(`${root}web/src/teams/${f}.txt`, 'utf8')).map(wrap); tm.label = f; return tm; });
-await play('bo3', [...fin, ...saved], VAL, SMOKE ? 1 : 3, 1601, true, true);
+if (BO1) await play('bo1', [...fin, ...saved], VAL, SMOKE ? 1 : 4, 1701, true);
+else await play('bo3', [...fin, ...saved], VAL, SMOKE ? 1 : 3, 1601, true, true);
 
 // ---------- report ----------
 const pct = x => (100 * x).toFixed(1);
-const rows = [...fin, ...saved].filter(tm => state.res[key(tm)]?.bo3).map(tm => {
-  const e = state.res[key(tm)].bo3, gm = groupMeans(e.per, VG), games = e.st.games || e.n;
+const rows = [...fin, ...saved].filter(tm => state.res[key(tm)]?.[VS]).map(tm => {
+  const e = state.res[key(tm)][VS], gm = groupMeans(e.per, VG), games = e.st.games || e.n;
   // Flexibility: selections of four used in at least 5% of games, and the share of games the least-brought Pokémon played.
   const fours = Object.entries(e.four).filter(([, v]) => v[0] >= .05 * games).sort((a, b) => b[1][0] - a[1][0]);
   const minBring = Math.min(...tm.map(x => (e.bring[x.s.species]?.[0] ?? 0) / games));
@@ -181,10 +185,10 @@ const rows = [...fin, ...saved].filter(tm => state.res[key(tm)]?.bo3).map(tm => 
 }).sort((x, y) => y.rob - x.rob);
 const name = r => r.tm.label ?? r.tm.slice(2).map(x => x.s.species).join(', ');
 const groups = [...new Set(VG)];
-let md = `# Reg M-D search (Mega Metagross + Rillaboom)\n\nWritten ${new Date().toISOString()} by \`tools/doubles-sim/md.mjs\`.\n\n`
+let md = `# Reg M-D search, ${BO1 ? 'Bo1' : 'Bo3'} (Mega Metagross + Rillaboom)\n\nWritten ${new Date().toISOString()} by \`tools/doubles-sim/md.mjs\`.\n\n`
   + `Opponents are guesses: no M-D usage exists yet. Usage teams come from Nov 2026 M-C usage plus hand-written M-D entries (\`md-guess.mjs\`); `
   + `archetypes are 13 M-C styles plus Commander, Heatran Trick Room, Mega Latios/Latias and Regieleki + Choice. `
-  + `${total} type-distinct teams; ${short.length} played. Validation: Bo3 series (open team sheets; after each game the loser counters the winner's last selection), 3 series against each of ${UV.length} usage teams and ${AV.length} archetype teams that the search never used. Win rates are series win rates. `
+  + `${total} type-distinct teams; ${short.length} played. Validation: ${BO1 ? `single games (Bo1), 4 against each of` : `Bo3 series (open team sheets; after each game the loser counters the winner's last selection), 3 series against each of`} ${UV.length} usage teams and ${AV.length} archetype teams that the search never used. Win rates are ${BO1 ? 'game' : 'series'} win rates. `
   + `Robust = half the mean over groups, half the mean of the four worst groups. ± is the standard error across opponents.\n\n`
   + `| # | Team (Metagross, Rillaboom +) | Robust | Usage | Archetypes | Worst groups | Fours used ≥5% | Least brought | Heatran |\n|---|---|---|---|---|---|---|---|---|\n`
   + rows.map((r, i) => `| ${i + 1} | ${name(r)} | ${pct(r.rob)} | ${pct(mean(r.u))} ± ${pct(se(r.u))} | ${pct(mean(r.a))} ± ${pct(se(r.a))} | ${Object.entries(r.gm).sort((a, b) => a[1] - b[1]).slice(0, 3).map(([k, v]) => `${k} ${pct(v)}`).join(', ')} | ${r.fours.length} | ${pct(r.minBring)}% | ${isTran(r.tm) ? 'yes' : ''} |`).join('\n')
@@ -200,6 +204,6 @@ rows.filter(r => !r.tm.label).slice(0, 4).forEach((r, i) => {
     + `\n\nHardest opponents:\n\n${worst.map(([p, k]) => `- ${pct(p)}% (${VG[k]}): ${VAL[k].map(s => `${s.species} @ ${s.item}`).join(', ')}`).join('\n')}\n`;
 });
 md += `\nErrors: ${JSON.stringify(rows.map(r => r.e.st)).replaceAll(root, '')}\n`; // no home paths in the report
-fs.writeFileSync(`${here}results/${SMOKE ? 'smoke-' : ''}MD.md`, md);
+fs.writeFileSync(`${here}results/${SMOKE ? 'smoke-' : ''}MD${BO1 ? '-BO1' : ''}.md`, md);
 progress('complete', 1, 1);
 console.log('DONE'); P.close(); process.exit(0);
