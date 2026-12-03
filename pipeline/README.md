@@ -1,12 +1,12 @@
 # Data pipeline
 
-Builds the Regulation M-C dataset described in [`docs/data-sources-plan.md`](../docs/data-sources-plan.md).
+Builds the Regulation M-D dataset described in [`docs/data-sources-plan.md`](../docs/data-sources-plan.md).
 Requires Node ≥ 22 and git.
 
 ```sh
 npm run data                                   # setup:showdown → data:dex → data:validate
-npm run data:usage -- --month 2026-10          # Smogon usage (defaults: last month, VGC M-C, 1760)
-npm run data:usage -- --format gen9championsvgc2026regmcbo3 --cutoff 1500
+npm run data:usage -- --month 2026-10          # Smogon usage (defaults: last month, VGC M-D, 1760)
+npm run data:usage -- --format gen9championsvgc2026regmc --month 2026-11   # last M-C month
 ```
 
 | Step | Script | Output |

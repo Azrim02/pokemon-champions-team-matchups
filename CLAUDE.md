@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this is
 
 Data pipeline + static dashboard for Pokémon Champions team matchup analysis, scoped to one VGC
-regulation (currently **Regulation M-C**, Showdown format `gen9championsvgc2026regmc`). Node ≥ 22,
+regulation (currently **Regulation M-D**, Showdown format `gen9championsvgc2026regmd`). Node ≥ 22,
 ESM throughout. More detail lives in `pipeline/README.md`, `src/README.md` and `web/README.md`;
 the dataset design is in `docs/data-sources-plan.md`.
 
@@ -34,7 +34,7 @@ Three layers, with a one-way flow: **pipeline → committed `data/` → `src/` l
 
 1. **`pipeline/`** (Node only). Clones Pokémon Showdown at the commit pinned in
    `pipeline/config.js` into `vendor/pokemon-showdown/` (gitignored), then uses that format's
-   validator to export only M-C-legal data to `data/*.json`. `fetch-usage.js` downloads Smogon
+   validator to export only M-D-legal data to `data/*.json`. `fetch-usage.js` downloads Smogon
    usage stats and writes a trimmed summary to `data/usage/<month>/<format>-<cutoff>.json`
    (the `*.raw.json` download is gitignored). The export has no timestamp, so re-running it at the
    same commit must give no git diff. `test/showdown.test.js` fails if `data/pokemon.json` is stale
@@ -67,10 +67,14 @@ builder for test sets.
 - **Conditions default to Doubles** (spread moves get 0.75×). `mySide`/`oppSide` swap automatically
   when the opponent attacks.
 - **Calc data parity**: `@smogon/calc` ships its own data; `test/calc-parity.test.js` checks it
-  against our export. Known differences are handled with aliases in `calc.js`. Mechanics the calc
-  lacks (e.g. Last Respects base power per faint) are patched in `src/calc.js`.
-- **New regulation**: update `SHOWDOWN.commit` and `REGULATION` in `pipeline/config.js`, then
-  `npm run data`. Showdown's `champions` mod always tracks the current regulation.
+  against our export. Known differences are handled with aliases in `calc.js`. The calc's Champions data stops at
+  M-C, so `calc.js` falls back to the calc's Gen 9 data for M-D additions (Heatran, etc.). Mechanics
+  the calc lacks (Last Respects base power per faint, Champions' 2× Toxic Boost) are patched in
+  `src/calc.js`.
+- **New regulation**: update `SHOWDOWN.commit`, `REGULATION` and `USAGE.format` in
+  `pipeline/config.js`, then `npm run data`. Showdown's `champions` mod tracks the current
+  regulation; older ones either keep the same mod with a banlist (M-C) or get their own (M-B).
+  Smogon usage for a new regulation appears only after its first full month.
 
 ## Verification
 

@@ -1,9 +1,9 @@
 // Sanity-checks the exported data, and compares it to hand-maintained reference lists
-// (data/reference/regulation-m-c.json, copied from Bulbapedia / Pokémon-Zone) if present.
+// (data/reference/regulation-<id>.json, e.g. regulation-m-d.json, copied from Bulbapedia / Pokémon-Zone) if present.
 // Usage: npm run data:validate
 import fs from 'node:fs';
 import path from 'node:path';
-import { PATHS } from './config.js';
+import { PATHS, REGULATION } from './config.js';
 import { readJson } from './lib/io.js';
 import { validateDataset } from './lib/validate.js';
 
@@ -17,7 +17,7 @@ const data = {
 };
 
 // Expected shape: { "source": "...", "pokemon": ["Incineroar", ...], "items": ["Sitrus Berry", ...] }
-const refFile = path.join(PATHS.reference, 'regulation-m-c.json');
+const refFile = path.join(PATHS.reference, `regulation-${REGULATION.id.toLowerCase()}.json`);
 const reference = fs.existsSync(refFile) ? readJson(refFile) : null;
 
 const { errors, warnings } = validateDataset(data, reference);

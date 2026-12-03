@@ -115,3 +115,27 @@ test('Last Respects lists its damage at 0 to 3 fainted allies; other moves do no
   assert.ok(lr.byFaints[3].percent[0] > lr.byFaints[0].percent[1]);
   assert.equal(res['Wave Crash'].byFaints, undefined);
 });
+
+test('Reg M-D Pokémon calc from the calc\'s Gen 9 data: Mega Heatran with Magma Storm', () => {
+  const heatran = set('Heatran', {
+    item: 'Heatranite', ability: 'Flash Fire', nature: 'Modest',
+    evs: { hp: 2, spa: 32, spe: 32 }, moves: ['Magma Storm', 'Earth Power'],
+  });
+  const p = toCalcPokemon(heatran, dataset);
+  assert.equal(p.name, 'Heatran-Mega');
+  assert.equal(p.ability, 'Water Compaction');
+  const res = byMove(calcSetVsSet(heatran, chomp, dataset));
+  assert.equal(res['Magma Storm'].basePower, 100);
+  assert.ok(res['Magma Storm'].damage[1] > 0);
+});
+
+test('Toxic Boost doubles physical power while poisoned (Champions, Dec 2026)', () => {
+  const zangoose = set('Zangoose', {
+    item: 'Toxic Orb', ability: 'Toxic Boost', nature: 'Jolly',
+    evs: { hp: 2, atk: 32, spe: 32 }, moves: ['Double-Edge', 'Shadow Claw'],
+  });
+  const healthy = byMove(calcSetVsSet(zangoose, chomp, dataset))['Shadow Claw'];
+  const poisoned = byMove(calcSetVsSet({ ...zangoose, state: { status: 'tox' } }, chomp, dataset))['Shadow Claw'];
+  assert.equal(healthy.basePower, 70);
+  assert.equal(poisoned.basePower, 140);
+});

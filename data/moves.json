@@ -1476,6 +1476,38 @@
     "secondary": null
   },
   {
+    "id": "conversion",
+    "name": "Conversion",
+    "type": "Normal",
+    "category": "Status",
+    "basePower": 0,
+    "accuracy": true,
+    "pp": 20,
+    "priority": 0,
+    "target": "self",
+    "flags": [
+      "snatch",
+      "metronome"
+    ],
+    "secondary": null
+  },
+  {
+    "id": "conversion2",
+    "name": "Conversion 2",
+    "type": "Normal",
+    "category": "Status",
+    "basePower": 0,
+    "accuracy": true,
+    "pp": 20,
+    "priority": 0,
+    "target": "normal",
+    "flags": [
+      "bypasssub",
+      "metronome"
+    ],
+    "secondary": null
+  },
+  {
     "id": "copycat",
     "name": "Copycat",
     "type": "Normal",
@@ -1727,6 +1759,24 @@
     }
   },
   {
+    "id": "crushgrip",
+    "name": "Crush Grip",
+    "type": "Normal",
+    "category": "Physical",
+    "basePower": 0,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "target": "normal",
+    "flags": [
+      "contact",
+      "protect",
+      "mirror",
+      "metronome"
+    ],
+    "secondary": null
+  },
+  {
     "id": "curse",
     "name": "Curse",
     "type": "Ghost",
@@ -1974,6 +2024,19 @@
     "secondary": null
   },
   {
+    "id": "doodle",
+    "name": "Doodle",
+    "type": "Normal",
+    "category": "Status",
+    "basePower": 0,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "target": "adjacentFoe",
+    "flags": [],
+    "secondary": null
+  },
+  {
     "id": "doublehit",
     "name": "Double Hit",
     "type": "Normal",
@@ -2129,6 +2192,22 @@
       "mirror",
       "metronome",
       "noparentalbond"
+    ],
+    "secondary": null
+  },
+  {
+    "id": "dragonenergy",
+    "name": "Dragon Energy",
+    "type": "Dragon",
+    "category": "Special",
+    "basePower": 150,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "target": "allAdjacentFoes",
+    "flags": [
+      "protect",
+      "mirror"
     ],
     "secondary": null
   },
@@ -3397,7 +3476,7 @@
     "type": "Ice",
     "category": "Special",
     "basePower": 60,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 10,
     "priority": 0,
     "target": "normal",
@@ -4939,6 +5018,28 @@
     }
   },
   {
+    "id": "lusterpurge",
+    "name": "Luster Purge",
+    "type": "Psychic",
+    "category": "Special",
+    "basePower": 95,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "target": "normal",
+    "flags": [
+      "protect",
+      "mirror",
+      "metronome"
+    ],
+    "secondary": {
+      "chance": 50,
+      "boosts": {
+        "spd": -1
+      }
+    }
+  },
+  {
     "id": "machpunch",
     "name": "Mach Punch",
     "type": "Fighting",
@@ -4988,6 +5089,23 @@
     "priority": 0,
     "target": "all",
     "flags": [
+      "mirror",
+      "metronome"
+    ],
+    "secondary": null
+  },
+  {
+    "id": "magmastorm",
+    "name": "Magma Storm",
+    "type": "Fire",
+    "category": "Special",
+    "basePower": 100,
+    "accuracy": 75,
+    "pp": 5,
+    "priority": 0,
+    "target": "normal",
+    "flags": [
+      "protect",
       "mirror",
       "metronome"
     ],
@@ -5160,7 +5278,7 @@
     "type": "Steel",
     "category": "Status",
     "basePower": 0,
-    "accuracy": 85,
+    "accuracy": 100,
     "pp": 20,
     "priority": 0,
     "target": "normal",
@@ -5286,6 +5404,29 @@
       "noassist"
     ],
     "secondary": null
+  },
+  {
+    "id": "mistball",
+    "name": "Mist Ball",
+    "type": "Psychic",
+    "category": "Special",
+    "basePower": 95,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "target": "normal",
+    "flags": [
+      "protect",
+      "mirror",
+      "metronome",
+      "bullet"
+    ],
+    "secondary": {
+      "chance": 50,
+      "boosts": {
+        "spa": -1
+      }
+    }
   },
   {
     "id": "mistyexplosion",
@@ -5651,6 +5792,21 @@
       "protect",
       "mirror",
       "metronome"
+    ],
+    "secondary": null
+  },
+  {
+    "id": "orderup",
+    "name": "Order Up",
+    "type": "Dragon",
+    "category": "Physical",
+    "basePower": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "target": "normal",
+    "flags": [
+      "protect"
     ],
     "secondary": null
   },
@@ -6749,7 +6905,7 @@
     "type": "Rock",
     "category": "Physical",
     "basePower": 75,
-    "accuracy": 90,
+    "accuracy": 95,
     "pp": 10,
     "priority": 0,
     "target": "allAdjacentFoes",
@@ -6759,7 +6915,7 @@
       "metronome"
     ],
     "secondary": {
-      "chance": 30,
+      "chance": 20,
       "volatileStatus": "flinch"
     }
   },
@@ -7028,7 +7184,7 @@
     "type": "Normal",
     "category": "Status",
     "basePower": 0,
-    "accuracy": 85,
+    "accuracy": 100,
     "pp": 20,
     "priority": 0,
     "target": "normal",
@@ -7909,7 +8065,7 @@
     "type": "Steel",
     "category": "Physical",
     "basePower": 70,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 20,
     "priority": 0,
     "target": "normal",
@@ -8631,6 +8787,22 @@
       "chance": 30,
       "status": "par"
     }
+  },
+  {
+    "id": "thundercage",
+    "name": "Thunder Cage",
+    "type": "Electric",
+    "category": "Special",
+    "basePower": 80,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "target": "normal",
+    "flags": [
+      "protect",
+      "mirror"
+    ],
+    "secondary": null
   },
   {
     "id": "thunderfang",

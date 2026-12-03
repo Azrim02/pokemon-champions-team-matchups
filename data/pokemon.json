@@ -2407,6 +2407,40 @@
     "doublesTier": "DOU"
   },
   {
+    "id": "cobalion",
+    "name": "Cobalion",
+    "num": 638,
+    "baseSpecies": "Cobalion",
+    "forme": null,
+    "types": [
+      "Steel",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 90,
+      "def": 129,
+      "spa": 90,
+      "spd": 72,
+      "spe": 108
+    },
+    "bst": 580,
+    "abilities": {
+      "0": "Justified"
+    },
+    "weightkg": 250,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
     "id": "cofagrigus",
     "name": "Cofagrigus",
     "num": 563,
@@ -2570,6 +2604,37 @@
     "cosmeticFormes": [],
     "tags": [],
     "tier": "RU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "cryogonal",
+    "name": "Cryogonal",
+    "num": 615,
+    "baseSpecies": "Cryogonal",
+    "forme": null,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 50,
+      "def": 50,
+      "spa": 95,
+      "spd": 135,
+      "spe": 105
+    },
+    "bst": 515,
+    "abilities": {
+      "0": "Levitate"
+    },
+    "weightkg": 148,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
     "doublesTier": "DOU"
   },
   {
@@ -2798,6 +2863,39 @@
       "H": "Imposter"
     },
     "weightkg": 4,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "dondozo",
+    "name": "Dondozo",
+    "num": 977,
+    "baseSpecies": "Dondozo",
+    "forme": null,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 150,
+      "atk": 100,
+      "def": 115,
+      "spa": 65,
+      "spd": 65,
+      "spe": 35
+    },
+    "bst": 530,
+    "abilities": {
+      "0": "Unaware",
+      "1": "Oblivious",
+      "H": "Water Veil"
+    },
+    "weightkg": 220,
     "isMega": false,
     "battleOnly": null,
     "requiredItem": null,
@@ -3574,6 +3672,40 @@
     "doublesTier": "DOU"
   },
   {
+    "id": "flamigo",
+    "name": "Flamigo",
+    "num": 973,
+    "baseSpecies": "Flamigo",
+    "forme": null,
+    "types": [
+      "Flying",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 82,
+      "atk": 115,
+      "def": 74,
+      "spa": 75,
+      "spd": 64,
+      "spe": 90
+    },
+    "bst": 500,
+    "abilities": {
+      "0": "Scrappy",
+      "1": "Tangled Feet",
+      "H": "Costar"
+    },
+    "weightkg": 37,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
     "id": "flapple",
     "name": "Flapple",
     "num": 841,
@@ -3737,6 +3869,38 @@
     ],
     "tags": [],
     "tier": "RU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "flygon",
+    "name": "Flygon",
+    "num": 330,
+    "baseSpecies": "Flygon",
+    "forme": null,
+    "types": [
+      "Ground",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 80,
+      "spa": 80,
+      "spd": 80,
+      "spe": 100
+    },
+    "bst": 520,
+    "abilities": {
+      "0": "Levitate"
+    },
+    "weightkg": 82,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
     "doublesTier": "DOU"
   },
   {
@@ -4854,6 +5018,40 @@
     "doublesTier": "DOU"
   },
   {
+    "id": "grafaiai",
+    "name": "Grafaiai",
+    "num": 945,
+    "baseSpecies": "Grafaiai",
+    "forme": null,
+    "types": [
+      "Poison",
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 63,
+      "atk": 95,
+      "def": 65,
+      "spa": 80,
+      "spd": 72,
+      "spe": 110
+    },
+    "bst": 485,
+    "abilities": {
+      "0": "Unburden",
+      "1": "Poison Touch",
+      "H": "Prankster"
+    },
+    "weightkg": 27.2,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
     "id": "grapploct",
     "name": "Grapploct",
     "num": 853,
@@ -4914,8 +5112,41 @@
     "battleOnly": null,
     "requiredItem": null,
     "otherFormes": [
+      "Greninja-Bond",
       "Greninja-Mega"
     ],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "UU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "greninjabond",
+    "name": "Greninja-Bond",
+    "num": 658,
+    "baseSpecies": "Greninja",
+    "forme": "Bond",
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "atk": 95,
+      "def": 67,
+      "spa": 103,
+      "spd": 71,
+      "spe": 122
+    },
+    "bst": 530,
+    "abilities": {
+      "0": "Battle Bond"
+    },
+    "weightkg": 40,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
     "cosmeticFormes": [],
     "tags": [],
     "tier": "UU",
@@ -4985,6 +5216,39 @@
     "cosmeticFormes": [],
     "tags": [],
     "tier": "RU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "grumpig",
+    "name": "Grumpig",
+    "num": 326,
+    "baseSpecies": "Grumpig",
+    "forme": null,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 45,
+      "def": 65,
+      "spa": 90,
+      "spd": 110,
+      "spe": 80
+    },
+    "bst": 470,
+    "abilities": {
+      "0": "Thick Fat",
+      "1": "Own Tempo",
+      "H": "Gluttony"
+    },
+    "weightkg": 71.5,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
     "doublesTier": "DOU"
   },
   {
@@ -5154,6 +5418,77 @@
     "cosmeticFormes": [],
     "tags": [],
     "tier": "UU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "heatran",
+    "name": "Heatran",
+    "num": 485,
+    "baseSpecies": "Heatran",
+    "forme": null,
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 90,
+      "def": 106,
+      "spa": 130,
+      "spd": 106,
+      "spe": 77
+    },
+    "bst": 600,
+    "abilities": {
+      "0": "Flash Fire",
+      "H": "Flame Body"
+    },
+    "weightkg": 430,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [
+      "Heatran-Mega"
+    ],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "heatranmega",
+    "name": "Heatran-Mega",
+    "num": 485,
+    "baseSpecies": "Heatran",
+    "forme": "Mega",
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 120,
+      "def": 106,
+      "spa": 175,
+      "spd": 141,
+      "spe": 67
+    },
+    "bst": 700,
+    "abilities": {
+      "0": "Water Compaction"
+    },
+    "weightkg": 570,
+    "isMega": true,
+    "battleOnly": "Heatran",
+    "requiredItem": "Heatranite",
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
     "doublesTier": "DOU"
   },
   {
@@ -5723,6 +6058,38 @@
     "doublesTier": "DOU"
   },
   {
+    "id": "kecleon",
+    "name": "Kecleon",
+    "num": 352,
+    "baseSpecies": "Kecleon",
+    "forme": null,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 70,
+      "spa": 60,
+      "spd": 120,
+      "spe": 40
+    },
+    "bst": 440,
+    "abilities": {
+      "0": "Color Change",
+      "H": "Protean"
+    },
+    "weightkg": 22,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
     "id": "kingambit",
     "name": "Kingambit",
     "num": 983,
@@ -5889,6 +6256,146 @@
     "cosmeticFormes": [],
     "tags": [],
     "tier": "RU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "latias",
+    "name": "Latias",
+    "num": 380,
+    "baseSpecies": "Latias",
+    "forme": null,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 80,
+      "def": 90,
+      "spa": 110,
+      "spd": 130,
+      "spe": 110
+    },
+    "bst": 600,
+    "abilities": {
+      "0": "Levitate"
+    },
+    "weightkg": 40,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [
+      "Latias-Mega"
+    ],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "latiasmega",
+    "name": "Latias-Mega",
+    "num": 380,
+    "baseSpecies": "Latias",
+    "forme": "Mega",
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 120,
+      "spa": 140,
+      "spd": 150,
+      "spe": 110
+    },
+    "bst": 700,
+    "abilities": {
+      "0": "Levitate"
+    },
+    "weightkg": 52,
+    "isMega": true,
+    "battleOnly": "Latias",
+    "requiredItem": "Latiasite",
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "latios",
+    "name": "Latios",
+    "num": 381,
+    "baseSpecies": "Latios",
+    "forme": null,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 90,
+      "def": 80,
+      "spa": 130,
+      "spd": 110,
+      "spe": 110
+    },
+    "bst": 600,
+    "abilities": {
+      "0": "Levitate"
+    },
+    "weightkg": 60,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [
+      "Latios-Mega"
+    ],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "latiosmega",
+    "name": "Latios-Mega",
+    "num": 381,
+    "baseSpecies": "Latios",
+    "forme": "Mega",
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 100,
+      "spa": 160,
+      "spd": 120,
+      "spe": 110
+    },
+    "bst": 700,
+    "abilities": {
+      "0": "Levitate"
+    },
+    "weightkg": 70,
+    "isMega": true,
+    "battleOnly": "Latios",
+    "requiredItem": "Latiosite",
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
     "doublesTier": "DOU"
   },
   {
@@ -8090,6 +8597,39 @@
     "doublesTier": "DOU"
   },
   {
+    "id": "porygonz",
+    "name": "Porygon-Z",
+    "num": 474,
+    "baseSpecies": "Porygon-Z",
+    "forme": null,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 80,
+      "def": 70,
+      "spa": 135,
+      "spd": 75,
+      "spe": 90
+    },
+    "bst": 535,
+    "abilities": {
+      "0": "Adaptability",
+      "1": "Download",
+      "H": "Analytic"
+    },
+    "weightkg": 34,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
     "id": "primarina",
     "name": "Primarina",
     "num": 730,
@@ -8417,6 +8957,207 @@
     "cosmeticFormes": [],
     "tags": [],
     "tier": "RU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "regice",
+    "name": "Regice",
+    "num": 378,
+    "baseSpecies": "Regice",
+    "forme": null,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 50,
+      "def": 100,
+      "spa": 100,
+      "spd": 200,
+      "spe": 50
+    },
+    "bst": 580,
+    "abilities": {
+      "0": "Clear Body",
+      "H": "Ice Body"
+    },
+    "weightkg": 175,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "regidrago",
+    "name": "Regidrago",
+    "num": 895,
+    "baseSpecies": "Regidrago",
+    "forme": null,
+    "types": [
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 200,
+      "atk": 100,
+      "def": 50,
+      "spa": 100,
+      "spd": 50,
+      "spe": 80
+    },
+    "bst": 580,
+    "abilities": {
+      "0": "Dragon's Maw"
+    },
+    "weightkg": 200,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "regieleki",
+    "name": "Regieleki",
+    "num": 894,
+    "baseSpecies": "Regieleki",
+    "forme": null,
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 50,
+      "spa": 100,
+      "spd": 50,
+      "spe": 200
+    },
+    "bst": 580,
+    "abilities": {
+      "0": "Transistor"
+    },
+    "weightkg": 145,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "regigigas",
+    "name": "Regigigas",
+    "num": 486,
+    "baseSpecies": "Regigigas",
+    "forme": null,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 160,
+      "def": 110,
+      "spa": 80,
+      "spd": 110,
+      "spe": 100
+    },
+    "bst": 670,
+    "abilities": {
+      "0": "Slow Start"
+    },
+    "weightkg": 420,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "regirock",
+    "name": "Regirock",
+    "num": 377,
+    "baseSpecies": "Regirock",
+    "forme": null,
+    "types": [
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 200,
+      "spa": 50,
+      "spd": 100,
+      "spe": 50
+    },
+    "bst": 580,
+    "abilities": {
+      "0": "Clear Body",
+      "H": "Sturdy"
+    },
+    "weightkg": 230,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "registeel",
+    "name": "Registeel",
+    "num": 379,
+    "baseSpecies": "Registeel",
+    "forme": null,
+    "types": [
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 75,
+      "def": 150,
+      "spa": 75,
+      "spd": 150,
+      "spe": 50
+    },
+    "bst": 580,
+    "abilities": {
+      "0": "Clear Body",
+      "H": "Light Metal"
+    },
+    "weightkg": 205,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
     "doublesTier": "DOU"
   },
   {
@@ -9418,6 +10159,38 @@
     "cosmeticFormes": [],
     "tags": [],
     "tier": "RU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "seviper",
+    "name": "Seviper",
+    "num": 336,
+    "baseSpecies": "Seviper",
+    "forme": null,
+    "types": [
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 73,
+      "atk": 100,
+      "def": 60,
+      "spa": 100,
+      "spd": 60,
+      "spe": 65
+    },
+    "bst": 458,
+    "abilities": {
+      "0": "Shed Skin",
+      "H": "Infiltrator"
+    },
+    "weightkg": 52.5,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
     "doublesTier": "DOU"
   },
   {
@@ -10666,6 +11439,207 @@
     "doublesTier": "DOU"
   },
   {
+    "id": "tatsugiri",
+    "name": "Tatsugiri",
+    "num": 978,
+    "baseSpecies": "Tatsugiri",
+    "forme": null,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 50,
+      "def": 60,
+      "spa": 120,
+      "spd": 95,
+      "spe": 82
+    },
+    "bst": 475,
+    "abilities": {
+      "0": "Commander",
+      "H": "Storm Drain"
+    },
+    "weightkg": 8,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [
+      "Tatsugiri-Droopy",
+      "Tatsugiri-Stretchy",
+      "Tatsugiri-Curly-Mega",
+      "Tatsugiri-Droopy-Mega",
+      "Tatsugiri-Stretchy-Mega"
+    ],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "tatsugiricurlymega",
+    "name": "Tatsugiri-Curly-Mega",
+    "num": 978,
+    "baseSpecies": "Tatsugiri",
+    "forme": "Curly-Mega",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "bst": 575,
+    "abilities": {
+      "0": "Special Order"
+    },
+    "weightkg": 24,
+    "isMega": true,
+    "battleOnly": "Tatsugiri",
+    "requiredItem": "Tatsugirinite",
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "tatsugiridroopy",
+    "name": "Tatsugiri-Droopy",
+    "num": 978,
+    "baseSpecies": "Tatsugiri",
+    "forme": "Droopy",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 50,
+      "def": 60,
+      "spa": 120,
+      "spd": 95,
+      "spe": 82
+    },
+    "bst": 475,
+    "abilities": {
+      "0": "Commander",
+      "H": "Storm Drain"
+    },
+    "weightkg": 8,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "tatsugiridroopymega",
+    "name": "Tatsugiri-Droopy-Mega",
+    "num": 978,
+    "baseSpecies": "Tatsugiri",
+    "forme": "Droopy-Mega",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "bst": 575,
+    "abilities": {
+      "0": "Special Order"
+    },
+    "weightkg": 24,
+    "isMega": true,
+    "battleOnly": "Tatsugiri-Droopy",
+    "requiredItem": "Tatsugirinite",
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "tatsugiristretchy",
+    "name": "Tatsugiri-Stretchy",
+    "num": 978,
+    "baseSpecies": "Tatsugiri",
+    "forme": "Stretchy",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 50,
+      "def": 60,
+      "spa": 120,
+      "spd": 95,
+      "spe": 82
+    },
+    "bst": 475,
+    "abilities": {
+      "0": "Commander",
+      "H": "Storm Drain"
+    },
+    "weightkg": 8,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "tatsugiristretchymega",
+    "name": "Tatsugiri-Stretchy-Mega",
+    "num": 978,
+    "baseSpecies": "Tatsugiri",
+    "forme": "Stretchy-Mega",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "bst": 575,
+    "abilities": {
+      "0": "Special Order"
+    },
+    "weightkg": 24,
+    "isMega": true,
+    "battleOnly": "Tatsugiri-Stretchy",
+    "requiredItem": "Tatsugirinite",
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
     "id": "tauros",
     "name": "Tauros",
     "num": 128,
@@ -10801,6 +11775,40 @@
     "cosmeticFormes": [],
     "tags": [],
     "tier": "RU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "terrakion",
+    "name": "Terrakion",
+    "num": 639,
+    "baseSpecies": "Terrakion",
+    "forme": null,
+    "types": [
+      "Rock",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 129,
+      "def": 90,
+      "spa": 72,
+      "spd": 90,
+      "spe": 108
+    },
+    "bst": 580,
+    "abilities": {
+      "0": "Justified"
+    },
+    "weightkg": 260,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
     "doublesTier": "DOU"
   },
   {
@@ -11607,6 +12615,40 @@
     "doublesTier": "DOU"
   },
   {
+    "id": "virizion",
+    "name": "Virizion",
+    "num": 640,
+    "baseSpecies": "Virizion",
+    "forme": null,
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 90,
+      "def": 72,
+      "spa": 90,
+      "spd": 129,
+      "spe": 108
+    },
+    "bst": 580,
+    "abilities": {
+      "0": "Justified"
+    },
+    "weightkg": 200,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [
+      "Sub-Legendary"
+    ],
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  {
     "id": "vivillon",
     "name": "Vivillon",
     "num": 666,
@@ -11928,6 +12970,38 @@
     "cosmeticFormes": [],
     "tags": [],
     "tier": "RU",
+    "doublesTier": "DOU"
+  },
+  {
+    "id": "zangoose",
+    "name": "Zangoose",
+    "num": 335,
+    "baseSpecies": "Zangoose",
+    "forme": null,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 73,
+      "atk": 115,
+      "def": 60,
+      "spa": 60,
+      "spd": 60,
+      "spe": 90
+    },
+    "bst": 458,
+    "abilities": {
+      "0": "Immunity",
+      "H": "Toxic Boost"
+    },
+    "weightkg": 40.3,
+    "isMega": false,
+    "battleOnly": null,
+    "requiredItem": null,
+    "otherFormes": [],
+    "cosmeticFormes": [],
+    "tags": [],
+    "tier": "OU",
     "doublesTier": "DOU"
   },
   {

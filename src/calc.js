@@ -18,6 +18,17 @@ import { Generations, Pokemon, Move, Field, calculate, toID } from '@smogon/calc
 /** @smogon/calc models Pokémon Champions as generation 0. */
 export const gen = Generations.get(0);
 
+/**
+ * @smogon/calc 0.12.0's Champions data stops at Reg M-C. Its Gen 9 data has everything Reg M-D
+ * added (Heatran, its Mega, the Tatsugiri Megas, Magma Storm, Choice Band, …), so a lookup that
+ * Champions misses falls back to Gen 9. test/calc-parity.test.js checks the result against our export.
+ */
+const sv = Generations.get(9);
+for (const table of ['species', 'items', 'moves', 'abilities']) {
+  const champions = gen[table].get.bind(gen[table]);
+  gen[table].get = id => champions(id) ?? sv[table].get(id);
+}
+
 /** Showdown names that @smogon/calc spells differently (checked by test/calc-parity.test.js). */
 export const CALC_SPECIES_ALIASES = { Aegislash: 'Aegislash-Shield' };
 
@@ -77,7 +88,7 @@ function rolls(damage) {
  */
 export function calcMove(attacker, defender, moveName, field) {
   const fainted = attacker.alliesFainted || 0;
-  const move = toMove(moveName, fainted);
+  const move = toMove(moveName, fainted, attacker);
   const base = { move: move.name, type: move.type, category: move.category, basePower: move.bp };
   if (move.category === 'Status') {
     return { ...base, damage: null, percent: null, rolls: [], koChance: '', desc: '' };
@@ -88,7 +99,7 @@ export function calcMove(attacker, defender, moveName, field) {
     out.byFaints = FAINT_STEPS.map(n => {
       const a = attacker.clone();
       a.alliesFainted = n;
-      const { percent, koChance } = damageOf(a, defender, toMove(moveName, n), field);
+      const { percent, koChance } = damageOf(a, defender, toMove(moveName, n, a), field);
       return { alliesFainted: n, percent, koChance };
     });
   }
@@ -99,13 +110,19 @@ export function calcMove(attacker, defender, moveName, field) {
 export const FAINT_STEPS = [0, 1, 2, 3];
 
 /**
- * Last Respects: 50 base power + 50 per fainted ally (max 5000). @smogon/calc leaves it at 50,
- * so the base power is set here.
+ * Base power the calc gets wrong for Champions:
+ * - Last Respects: 50 base power + 50 per fainted ally (max 5000). @smogon/calc leaves it at 50.
+ * - Toxic Boost: 2x power for physical moves while poisoned (Champions, from Dec 2026).
+ *   The calc's Champions mechanics have no Toxic Boost at all.
  */
-function toMove(moveName, alliesFainted) {
+function toMove(moveName, alliesFainted, attacker) {
   const move = new Move(gen, moveName);
-  if (move.name !== 'Last Respects') return move;
-  return new Move(gen, moveName, { overrides: { basePower: Math.min(5000, 50 + 50 * alliesFainted) } });
+  let basePower = move.bp;
+  if (move.name === 'Last Respects') basePower = Math.min(5000, 50 + 50 * alliesFainted);
+  if (attacker?.hasAbility('Toxic Boost') && ['psn', 'tox'].includes(attacker.status) && move.category === 'Physical') {
+    basePower *= 2;
+  }
+  return basePower === move.bp ? move : new Move(gen, moveName, { overrides: { basePower } });
 }
 
 /** Moves whose damage depends on fainted allies: Last Respects, and any move from a Supreme Overlord user. */

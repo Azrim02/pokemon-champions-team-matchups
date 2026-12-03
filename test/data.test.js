@@ -35,12 +35,12 @@ test('meta has no timestamp, so re-running the export gives no diff', () => {
   assert.equal(meta.generatedAt, undefined);
 });
 
-test('the export targets Regulation M-C', () => {
-  assert.equal(meta.regulation.id, 'M-C');
+test('the export targets Regulation M-D', () => {
+  assert.equal(meta.regulation.id, 'M-D');
   assert.ok(meta.ruleset.includes('Flat Rules'));
 });
 
-test('M-C staples are legal', () => {
+test('staples carried over from M-C are legal', () => {
   for (const id of ['incineroar', 'sneasler', 'kingambit', 'garchomp', 'charizardmegay', 'palafinhero']) {
     assert.ok(pokemonById.has(id), `${id} should be legal`);
   }
@@ -66,6 +66,15 @@ test('M-C additions are present: Mega Z forms and their stones', () => {
     const p = pokemonById.get(mon);
     assert.ok(p?.isMega, `${mon} should be a legal Mega`);
     assert.ok(itemIds.has(stone), `${stone} should be legal`);
+  }
+});
+
+test('M-D additions are present: Heatran, Dondozo, Tatsugiri, their Megas and the returning items', () => {
+  for (const id of ['heatran', 'heatranmega', 'dondozo', 'tatsugiri', 'tatsugiricurlymega', 'latiasmega', 'latiosmega', 'regieleki']) {
+    assert.ok(pokemonById.has(id), `${id} should be legal`);
+  }
+  for (const id of ['heatranite', 'tatsugirinite', 'choiceband', 'choicespecs', 'assaultvest', 'weaknesspolicy']) {
+    assert.ok(itemIds.has(id), `${id} should be legal`);
   }
 });
 

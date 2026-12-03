@@ -39,6 +39,14 @@
     "flingBasePower": 80
   },
   {
+    "id": "adrenalineorb",
+    "name": "Adrenaline Orb",
+    "num": 846,
+    "category": "held",
+    "megaEvolves": [],
+    "flingBasePower": 30
+  },
+  {
     "id": "aerodactylite",
     "name": "Aerodactylite",
     "num": 672,
@@ -118,6 +126,14 @@
     "category": "berry",
     "megaEvolves": [],
     "flingBasePower": 10
+  },
+  {
+    "id": "assaultvest",
+    "name": "Assault Vest",
+    "num": 640,
+    "category": "held",
+    "megaEvolves": [],
+    "flingBasePower": 80
   },
   {
     "id": "audinite",
@@ -377,9 +393,25 @@
     "flingBasePower": 80
   },
   {
+    "id": "choiceband",
+    "name": "Choice Band",
+    "num": 220,
+    "category": "held",
+    "megaEvolves": [],
+    "flingBasePower": 10
+  },
+  {
     "id": "choicescarf",
     "name": "Choice Scarf",
     "num": 287,
+    "category": "held",
+    "megaEvolves": [],
+    "flingBasePower": 10
+  },
+  {
+    "id": "choicespecs",
+    "name": "Choice Specs",
+    "num": 297,
     "category": "held",
     "megaEvolves": [],
     "flingBasePower": 10
@@ -598,6 +630,14 @@
       }
     ],
     "flingBasePower": 80
+  },
+  {
+    "id": "flameorb",
+    "name": "Flame Orb",
+    "num": 273,
+    "category": "held",
+    "megaEvolves": [],
+    "flingBasePower": 30
   },
   {
     "id": "floettite",
@@ -830,6 +870,19 @@
     "flingBasePower": 60
   },
   {
+    "id": "heatranite",
+    "name": "Heatranite",
+    "num": 2567,
+    "category": "mega-stone",
+    "megaEvolves": [
+      {
+        "from": "Heatran",
+        "to": "Heatran-Mega"
+      }
+    ],
+    "flingBasePower": 80
+  },
+  {
     "id": "heracronite",
     "name": "Heracronite",
     "num": 680,
@@ -907,6 +960,32 @@
     "category": "held",
     "megaEvolves": [],
     "flingBasePower": 30
+  },
+  {
+    "id": "latiasite",
+    "name": "Latiasite",
+    "num": 684,
+    "category": "mega-stone",
+    "megaEvolves": [
+      {
+        "from": "Latias",
+        "to": "Latias-Mega"
+      }
+    ],
+    "flingBasePower": 80
+  },
+  {
+    "id": "latiosite",
+    "name": "Latiosite",
+    "num": 685,
+    "category": "mega-stone",
+    "megaEvolves": [
+      {
+        "from": "Latios",
+        "to": "Latios-Mega"
+      }
+    ],
+    "flingBasePower": 80
   },
   {
     "id": "leek",
@@ -1134,6 +1213,14 @@
     "id": "miracleseed",
     "name": "Miracle Seed",
     "num": 239,
+    "category": "held",
+    "megaEvolves": [],
+    "flingBasePower": 30
+  },
+  {
+    "id": "mirrorherb",
+    "name": "Mirror Herb",
+    "num": 1883,
     "category": "held",
     "megaEvolves": [],
     "flingBasePower": 30
@@ -1634,12 +1721,41 @@
     "flingBasePower": 10
   },
   {
+    "id": "tatsugirinite",
+    "name": "Tatsugirinite",
+    "num": 2649,
+    "category": "mega-stone",
+    "megaEvolves": [
+      {
+        "from": "Tatsugiri",
+        "to": "Tatsugiri-Curly-Mega"
+      },
+      {
+        "from": "Tatsugiri-Droopy",
+        "to": "Tatsugiri-Droopy-Mega"
+      },
+      {
+        "from": "Tatsugiri-Stretchy",
+        "to": "Tatsugiri-Stretchy-Mega"
+      }
+    ],
+    "flingBasePower": 80
+  },
+  {
     "id": "terrainextender",
     "name": "Terrain Extender",
     "num": 879,
     "category": "held",
     "megaEvolves": [],
     "flingBasePower": 60
+  },
+  {
+    "id": "toxicorb",
+    "name": "Toxic Orb",
+    "num": 272,
+    "category": "held",
+    "megaEvolves": [],
+    "flingBasePower": 30
   },
   {
     "id": "twistedspoon",
@@ -1695,6 +1811,14 @@
     "category": "berry",
     "megaEvolves": [],
     "flingBasePower": 10
+  },
+  {
+    "id": "weaknesspolicy",
+    "name": "Weakness Policy",
+    "num": 639,
+    "category": "held",
+    "megaEvolves": [],
+    "flingBasePower": 80
   },
   {
     "id": "whiteherb",

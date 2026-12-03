@@ -10,22 +10,23 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
  */
 export const SHOWDOWN = {
   repo: 'https://github.com/smogon/pokemon-showdown.git',
-  commit: '5b88c476113d51a939bddbcd00b5cd182a5d8058', // master @ 2026-11-18
+  commit: '3d2b7c4d040a68d4c7790ba594699fa02ccbf070', // master @ 2026-12-02
   dir: path.join(ROOT, 'vendor', 'pokemon-showdown'),
 };
 
 export const REGULATION = {
-  id: 'M-C',
+  id: 'M-D',
   // Showdown format ID; the validator uses its ruleset (Flat Rules) to decide legality.
-  format: 'gen9championsvgc2026regmc',
-  start: '2026-09-09',
-  end: '2026-12-02',
+  format: 'gen9championsvgc2026regmd',
+  start: '2026-12-02',
+  end: '2027-03-03',
 };
 
 export const USAGE = {
   baseUrl: 'https://www.smogon.com/stats',
-  // Formats that publish M-C stats: gen9championsvgc2026regmc, gen9championsvgc2026regmcbo3
-  format: 'gen9championsvgc2026regmc',
+  // Formats that publish M-D stats: gen9championsvgc2026regmd, gen9championsvgc2026regmdbo3
+  // (the first M-D month is 2026-12; M-C stats stay under gen9championsvgc2026regmc)
+  format: 'gen9championsvgc2026regmd',
   // Rating cutoffs that are published: 0, 1500, 1630, 1760
   cutoff: 1760,
 };

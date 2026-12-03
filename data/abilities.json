@@ -76,6 +76,14 @@
     "name": "Cloud Nine"
   },
   {
+    "id": "colorchange",
+    "name": "Color Change"
+  },
+  {
+    "id": "commander",
+    "name": "Commander"
+  },
+  {
     "id": "competitive",
     "name": "Competitive"
   },
@@ -90,6 +98,10 @@
   {
     "id": "corrosion",
     "name": "Corrosion"
+  },
+  {
+    "id": "costar",
+    "name": "Costar"
   },
   {
     "id": "cudchew",
@@ -118,6 +130,14 @@
   {
     "id": "disguise",
     "name": "Disguise"
+  },
+  {
+    "id": "download",
+    "name": "Download"
+  },
+  {
+    "id": "dragonsmaw",
+    "name": "Dragon's Maw"
   },
   {
     "id": "dragonize",
@@ -656,6 +676,10 @@
     "name": "Skill Link"
   },
   {
+    "id": "slowstart",
+    "name": "Slow Start"
+  },
+  {
     "id": "slushrush",
     "name": "Slush Rush"
   },
@@ -682,6 +706,10 @@
   {
     "id": "soundproof",
     "name": "Soundproof"
+  },
+  {
+    "id": "specialorder",
+    "name": "Special Order"
   },
   {
     "id": "speedboost",
@@ -730,6 +758,10 @@
   {
     "id": "stickyhold",
     "name": "Sticky Hold"
+  },
+  {
+    "id": "stormdrain",
+    "name": "Storm Drain"
   },
   {
     "id": "strongjaw",
@@ -808,12 +840,20 @@
     "name": "Tough Claws"
   },
   {
+    "id": "toxicboost",
+    "name": "Toxic Boost"
+  },
+  {
     "id": "toxicdebris",
     "name": "Toxic Debris"
   },
   {
     "id": "trace",
     "name": "Trace"
+  },
+  {
+    "id": "transistor",
+    "name": "Transistor"
   },
   {
     "id": "unaware",
@@ -850,6 +890,14 @@
   {
     "id": "waterbubble",
     "name": "Water Bubble"
+  },
+  {
+    "id": "watercompaction",
+    "name": "Water Compaction"
+  },
+  {
+    "id": "waterveil",
+    "name": "Water Veil"
   },
   {
     "id": "weakarmor",

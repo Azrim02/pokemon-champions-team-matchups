@@ -20,6 +20,10 @@ _Researched 2026-11-18._
   - `[Gen 9 Champions] VGC 2026 Reg M-B` → mod `championsregmb`
   - So the `champions` mod currently means M-C. When M-D arrives, M-C will likely be
     moved into its own `championsregmc` mod, so pin a commit.
+  - **Update 2026-12-03:** M-D (2026-12-02 → 2027-03-03) arrived differently. M-D uses
+    the `champions` mod with no bans beyond Flat Rules, and M-C stays on `champions` with
+    an explicit banlist (the 24 M-D Pokémon and 12 items). The pipeline now targets M-D at
+    Showdown `3d2b7c4` (2026-12-02), which also has the December 2026 balance patch.
 - Ruleset is `Flat Rules`: Level 50, Species Clause, Item Clause = 1, no Mythicals or
   Restricted Legendaries, Bring 6 Pick 4 (doubles).
 - How to get the legal pool: filter out entries with `isNonstandard: "Past"` /

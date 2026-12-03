@@ -1,24 +1,24 @@
 {
   "regulation": {
-    "id": "M-C",
-    "format": "gen9championsvgc2026regmc",
-    "start": "2026-09-09",
-    "end": "2026-12-02"
+    "id": "M-D",
+    "format": "gen9championsvgc2026regmd",
+    "start": "2026-12-02",
+    "end": "2027-03-03"
   },
-  "showdownFormat": "[Gen 9 Champions] VGC 2026 Reg M-C",
-  "showdownCommit": "5b88c476113d51a939bddbcd00b5cd182a5d8058",
+  "showdownFormat": "[Gen 9 Champions] VGC 2026 Reg M-D",
+  "showdownCommit": "3d2b7c4d040a68d4c7790ba594699fa02ccbf070",
   "ruleset": [
     "Flat Rules",
     "VGC Timer",
     "Open Team Sheets"
   ],
   "counts": {
-    "pokemon": 358,
-    "baseSpecies": 231,
-    "megas": 82,
-    "items": 166,
-    "megaStones": 81,
-    "moves": 510,
-    "abilities": 216
+    "pokemon": 390,
+    "baseSpecies": 254,
+    "megas": 88,
+    "items": 178,
+    "megaStones": 85,
+    "moves": 520,
+    "abilities": 228
   }
 }

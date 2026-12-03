@@ -71,12 +71,12 @@ test('a legal team has no problems', () => {
 test('validateTeam flags illegal Pokémon, items, abilities and moves', () => {
   const problems = validateTeam([
     set('Mew', { ability: 'Synchronize', moves: ['Psychic'] }),
-    set('Garchomp', { item: 'Choice Band', ability: 'Levitate', moves: ['Earthquake', 'Knock Off', 'Not A Move'] }),
+    set('Garchomp', { item: 'Booster Energy', ability: 'Levitate', moves: ['Earthquake', 'Knock Off', 'Not A Move'] }),
     set('Incineroar', { ability: 'Intimidate', moves: ['Knock Off'] }),
   ], dataset);
   assert.deepEqual(problems, [
     'Mew: Mew is not legal in this regulation',
-    'Garchomp: item Choice Band is not legal',
+    'Garchomp: item Booster Energy is not legal',
     "Garchomp: Garchomp can't have Levitate",
     "Garchomp: Garchomp can't learn Knock Off",
     'Garchomp: move Not A Move is not legal',
