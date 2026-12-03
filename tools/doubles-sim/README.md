@@ -1,6 +1,6 @@
 # Doubles simulator
 
-Compares Reg M-C teams by playing full 4v4 Doubles games in Pokémon Showdown's engine
+Compares Reg M-D teams (Reg M-C with `MC=1`) by playing full 4v4 Doubles games in Pokémon Showdown's engine
 (`vendor/pokemon-showdown`, set up by `npm run setup:showdown`). Nothing is trained: it is a
 search AI plus a team search.
 
@@ -48,9 +48,26 @@ decides moves: results come from Showdown's engine.
 50% on the ladder). Their first-pass winner looked 4 points better than the Salamence team there, and was level with
 it on fair opponents. Trust `FINAL.md` and `GAUNTLET.md`.
 
+## Reg M-D
+
+There is no M-D usage yet, so the M-D opponents are guesses:
+
+1. `node md-guess.mjs` writes `data/usage-md-guess.json`: Nov 2026 M-C usage, plus hand-written entries for the 18
+   Pokémon and Megas M-D added (Heatran, Dondozo + Tatsugiri, Mega Latios, Regieleki, …) and some returning items
+   (Choice Band / Specs, Assault Vest, Weakness Policy) on plausible users.
+2. `USAGE=data/usage-md-guess.json CALIBRATE=1 node opp.mjs <seed> <n> <file>` and `ARCH=1 …` sample from it. With
+   that file, `opp.mjs` adds four archetypes (Commander, Heatran Trick Room, Mega Latios / Latias, Regieleki + Choice)
+   and keeps Dondozo and Tatsugiri together in the first two slots. Sets: `oppMDS`, `oppMDArchS` (search),
+   `oppMDV`, `oppMDArchV` (validation).
+3. `md.mjs` (systemd unit `doubles-md`) searches Metagross + Rillaboom teams and ranks them on a robust score: half
+   the mean win rate over opponent groups, half the mean of the four worst groups. Heatran may share Steel with
+   Metagross; no other type repeats. Writes `results/MD.md`.
+4. `MD=1 node guide.mjs <paste file> <team id>` writes the Play tab data from `md.mjs`'s validation games.
+
+Re-run `md-guess.mjs` with real usage once Smogon publishes the first M-D month (2026-12).
+
 Opponents in `data/`: `oppF` to `oppI` match ladder usage (`CALIBRATE=1 node opp.mjs …`); `oppArch*` are 13 archetypes
-with 10 teams each (`ARCH=1 node opp.mjs …`); `oppMD` is a guessed Reg M-D set (`opp-md.mjs`, run games with `MD=1`),
-not used yet.
+with 10 teams each (`ARCH=1 node opp.mjs …`); `oppMD` is an older guessed M-D set (`opp-md.mjs`), replaced by the sets above.
 
 `sample.mjs` adds sample wins for one team. `guide.mjs` turns a team's fresh gauntlet results and `guide-notes.json` (hand-written advice) into the dashboard's
 Play tab data: `node guide.mjs <gauntlet file> <team id>`.
@@ -61,4 +78,4 @@ Play tab data: `node guide.mjs <gauntlet file> <team id>`.
 - Opponent teams are sampled from usage or built from archetype rules, not copied from real teams. Perish Song trap
   is missing, because the AI can't play it.
 - The shortlist comes from a type-coverage score, and the candidate sets were hand-picked.
-- Reg M-C only: no Dondozo, Tatsugiri or Mega Heatran yet.
+- M-D opponents are guessed until M-D usage exists.

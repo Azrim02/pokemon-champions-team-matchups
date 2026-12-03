@@ -164,6 +164,8 @@ export interface CoverageCell { attacker: string; defender: string; best: number
 /** Written by tools/doubles-sim/guide.mjs. Rates are 0 to 1. */
 export interface PlayGuide {
   id: string;
+  /** Regulation the games were played in; missing means M-C (the guides written before M-D). */
+  regulation?: string;
   species: string[];
   games: number;
   opponents: number;

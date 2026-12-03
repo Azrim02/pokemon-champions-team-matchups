@@ -22,7 +22,8 @@ export function PlayGuide({ found, sets, dataset }: Props) {
   return (
     <div className="play">
       <p className="legend">
-        From {g.games.toLocaleString()} simulated Doubles games against {g.opponents} Reg M-C teams, both sides played by the same AI.
+        From {g.games.toLocaleString()} simulated Doubles games against {g.opponents} Reg {g.regulation ?? 'M-C'} teams{g.regulation === 'M-D' ? ' (guessed: no M-D usage data yet)' : ''}, both sides played by the same AI.
+        {g.regulation === 'M-D' && 'Overall and archetype win rates are Bo3 series win rates (the loser adapts its selection between games); lead, bring and move numbers are per game. '}
         Win rates are for comparing choices, not a ladder forecast: the AI picks leads to suit the opponent, so a lead's win rate also reflects when it was picked.
       </p>
       {changed.length > 0 && (

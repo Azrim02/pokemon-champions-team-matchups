@@ -1,7 +1,7 @@
 # Mega Metagross + Rillaboom — Reg M-D draft
 
 **Format:** Pokémon Champions · Doubles · Reg M-D (2 Dec 2026 – 3 Mar 2027) · Lv 50
-**Built:** 25 Nov 2026, before M-D launched. **Status:** draft, untested in battle
+**Built:** 25 Nov 2026, before M-D launched. **Status:** tested on 3 Dec 2026 in Bo3 simulations; see [`metagross-rillaboom-regmd-findings.md`](metagross-rillaboom-regmd-findings.md). Statements below about missing M-D data date from 25 Nov and are out of date
 **Basis:** M-C usage (`data/usage/2026-10`, 1760 cutoff), the repo's calc (`@smogon/calc`, Champions mechanics), and M-D news
 **Relation to older sheets:** keeps Metagross, Rillaboom, Hydreigon and Sneasler from `metagross-hydreigon-talonflame-team.md`; Heatran and Milotic replace Talonflame and Rotom-Wash
 

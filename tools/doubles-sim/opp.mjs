@@ -1,10 +1,12 @@
 // Realistic opponent teams: sampled from usage and teammates, with sampled items / moves / spreads.
 import fs from 'fs';const R=new URL('../../',import.meta.url).pathname;
 const { dataset }=await import(R+'test/helpers/dataset.js');const { topThreats, validateTeam }=await import(R+'src/index.js');
-const u=JSON.parse(fs.readFileSync(R+'data/usage/2026-10/gen9championsvgc2026regmc-1760.json'));
+// USAGE=<file>: usage summary to sample from (data/usage-md-guess.json for Reg M-D, from md-guess.mjs).
+const UF=process.env.USAGE??R+'data/usage/2026-10/gen9championsvgc2026regmc-1760.json';const MD=/md-guess/.test(UF);
+const u=JSON.parse(fs.readFileSync(UF));
 let q=+process.argv[2]||7;const rnd=()=>{q^=q<<13;q>>>=0;q^=q>>>17;q^=q<<5;q>>>=0;return q/4294967296;};for(let i=0;i<9;i++)rnd();
 const pick=(a,w)=>{let t=0;for(const x of a)t+=w(x);let r=rnd()*t;for(const x of a){r-=w(x);if(r<=0)return x;}return a[a.length-1];};
-const list=u.pokemon.slice(0,process.env.ARCH?110:70);const base=topThreats(u,dataset,{n:process.env.ARCH?110:70}).map(t=>t.sets[0]);
+const NN=(process.env.ARCH?110:70)+(MD?18:0);const list=u.pokemon.slice(0,NN);const base=topThreats(u,dataset,{n:NN}).map(t=>t.sets[0]);
 const K=['hp','atk','def','spa','spd','spe'];const BAD=/fling|explosion|selfdestruct|psychup|finalgambit|magicroom|wonderroom|doodle/;
 const BOOST=process.env.CALIBRATE?1.35:2.2;const wt=list.map(x=>x.usagePct);
 function make(i,items){const x=list[i],b=base[i];const mega=dataset.megaFormeFor(b.species,b.item);let item=b.item;
@@ -13,14 +15,18 @@ function make(i,items){const x=list[i],b=base[i];const mega=dataset.megaFormeFor
  const mv=x.moves.filter(z=>!BAD.test(z.id)&&z.pct>4&&dataset.getMove(z.id));let ms=[],pool=[...mv];
  while(ms.length<4&&pool.length){const m=pick(pool,z=>z.pct**1.6);ms.push(m);pool=pool.filter(z=>z!==m);}
  if(ms.filter(z=>dataset.getMove(z.id).category!=='Status').length<1)return null;
+ if(item==='Assault Vest'){const alt=mv.filter(z=>!ms.includes(z)&&dataset.getMove(z.id).category!=='Status');for(let k=0;k<ms.length;k++)if(dataset.getMove(ms[k].id).category==='Status'){if(!alt.length)return null;ms[k]=alt.shift();}}
  if(/Choice/.test(item)&&ms.some(z=>z.id==='protect')){const alt=mv.filter(z=>!ms.includes(z)&&dataset.getMove(z.id).category!=='Status');if(!alt.length)return null;ms=ms.map(z=>z.id==='protect'?alt[0]:z);}
  const sp=pick(x.spreads.slice(0,5),z=>z.pct);const [nat,ev]=sp.spread.split(':');
  return {name:'',species:b.species,item,ability:b.ability,nature:nat,gender:'',evs:Object.fromEntries(ev.split('/').map((v,k)=>[K[k],+v])),moves:ms.map(z=>dataset.getMove(z.id).name)};}
+// Dondozo and Tatsugiri come as a pair, in the first two slots (the AI's team preview leads them together).
+function commander(sets){const d=sets.findIndex(s=>s.species==='Dondozo'),t=sets.findIndex(s=>s.species==='Tatsugiri'&&s.ability==='Commander');
+ if((d<0)!==(t<0))return false;if(d<0)return true;const [a,b]=[sets[d],sets[t]];sets.splice(0,6,a,b,...sets.filter(s=>s!==a&&s!==b));return true;}
 function team(){for(let tr=0;tr<200;tr++){const idx=[],sets=[],items=new Set();let meg=0,g=0;
  while(sets.length<6&&g++<200){const i=pick(list.map((_,k)=>k),k=>{if(idx.includes(k))return 0;let w=wt[k];for(const j of idx){if(list[j].teammates.includes(list[k].id))w*=BOOST;}return w;});
   if(idx.some(j=>dataset.getPokemon(base[j].species).baseSpecies===dataset.getPokemon(base[i].species).baseSpecies))continue;const isM=!!dataset.megaFormeFor(base[i].species,base[i].item);if(isM&&meg>=(rnd()<.6?1:2))continue;
   const s=make(i,items);if(!s)continue;idx.push(i);sets.push(s);items.add(dataset.getItem(s.item).id);if(isM)meg++;}
- if(sets.length===6&&meg>=1&&!validateTeam(sets,dataset).length)return sets;}return null;}
+ if(sets.length===6&&meg>=1&&commander(sets)&&!validateTeam(sets,dataset).length)return sets;}return null;}
 const n=+process.argv[3]||40;
 // CALIBRATE=1: tune the sampling weights until each Pokemon appears as often as on the ladder. Without it,
 // the teammate weight compounds and common Pokemon appear far too often (sets A to E were made that way).
@@ -44,6 +50,12 @@ const ARCHES=[
  {name:'Mega Flying Tailwind',core:[['salamencemega','dragonitemega','staraptormega']],must:{salamencemega:['tailwind'],dragonitemega:['tailwind'],staraptormega:['tailwind']},like:'kingambit rillaboom incineroar basculegion gholdengo sneasler farigiraf'},
  {name:'Raichu offense',core:[['raichumegay','raichumegax'],'sneasler'],must:{raichumegay:['fakeout'],raichumegax:['fakeout']},like:'garchomp basculegion kingambit rillaboom incineroar dragonite'},
  {name:'Metagross mirror',core:['metagrossmega',['rillaboom','indeedeef']],like:'incineroar basculegion garchomp grimmsnarl floettemega'},
+ ...(MD?[
+ {name:'Commander (Dondozo + Tatsugiri)',core:['dondozo','tatsugiri'],like:'incineroar rillaboom kingambit sneasler farigiraf whimsicott',ban:'heatranmega'},
+ {name:'Heatran Trick Room',core:[['heatranmega','heatran'],['farigiraf','indeedeef','hatterene','sinistcha']],must:{farigiraf:['trickroom'],indeedeef:['trickroom'],hatterene:['trickroom'],sinistcha:['trickroom']},like:'kingambit incineroar rillaboom torkoal',ban:'sneasler whimsicott talonflame',slow:true},
+ {name:'Mega Latios / Latias',core:[['latiosmega','latiasmega']],like:'incineroar rillaboom kingambit sneasler heatran garchomp',ban:'heatranmega'},
+ {name:'Regieleki + Choice offense',core:['regieleki',['heatran','porygonz','latios','regidrago','gholdengo','terrakion']],like:'incineroar sneasler kingambit garchomp rillaboom'},
+ ]:[]),
 ];
 if(process.env.ARCH){const ix=id=>list.findIndex(x=>x.id===id);const meta=[];
  for(const a of ARCHES){const like=new Set((a.like||'').split(' ')),ban=new Set((a.ban||'').split(' '));let got=0,tr=0;
@@ -57,7 +69,7 @@ if(process.env.ARCH){const ix=id=>list.findIndex(x=>x.id===id);const meta=[];
    for(const c of a.core){const opts=[c].flat().filter(z=>ix(z)>=0&&!idx.includes(ix(z)));if(!opts.length){bad=true;break;}let okk=false;for(let t=0;t<6&&!okk;t++)okk=add(ix(pick(opts,z=>Math.sqrt(list[ix(z)].usagePct))));if(!okk){bad=true;break;}}
    if(bad)continue;
    while(sets.length<6&&g++<200){const i=pick(list.map((_,k)=>k),k=>idx.includes(k)||ban.has(list[k].id)?0:list[k].usagePct*(like.has(list[k].id)?3:.35));add(i);}
-   if(sets.length===6&&!validateTeam(sets,dataset).length){out.push(sets);meta.push(a.name);got++;}}
+   if(sets.length===6&&commander(sets)&&!validateTeam(sets,dataset).length){out.push(sets);meta.push(a.name);got++;}}
   console.log(a.name,got,'|',out.at(-1).map(s=>s.species+'@'+s.item).join(', '));}
  fs.writeFileSync(process.argv[4].replace('.json','-names.json'),JSON.stringify(meta));}
 else while(out.length<n){const t=team();if(t)out.push(t);}

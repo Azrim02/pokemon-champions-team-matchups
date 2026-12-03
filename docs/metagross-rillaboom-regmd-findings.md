@@ -1,0 +1,65 @@
+# Metagross / Rillaboom / Heatran (Reg M-D, Bo3)
+
+**Date:** 3 Dec 2026 · **Format:** Reg M-D, Doubles, Bo3 with open team sheets · **Style:** balance, Tailwind, Mega Metagross + Rillaboom
+**Team:** `web/src/teams/metagross-rillaboom-regmd.txt` (the dashboard's default team) · **Play tab:** `web/src/plays/metagross-rillaboom-regmd.json`
+**Run:** `tools/doubles-sim/md.mjs`, report in `tools/doubles-sim/results/MD.md` (about 90,000 games)
+
+## Result
+
+The search did not find a team that beat the Reg M-D draft from 25 Nov 2026 (`docs/metagross-rillaboom-regmd-team.md`).
+In the Bo3 validation against opponents the search never used, that draft had the best robust score and no group below 50%,
+so it stays the recommended team. The best teams from the search were within about 3 points of it, which is inside the noise.
+
+```
+Metagross @ Metagrossite      Jolly    Psychic Fangs, Iron Head, Stomping Tantrum, Protect
+Rillaboom @ Miracle Seed      Adamant  Fake Out, Grassy Glide, Wood Hammer, U-turn
+Heatran @ Shuca Berry         Modest   Heat Wave, Earth Power, Flash Cannon, Protect
+Hydreigon @ Life Orb          Modest   Dark Pulse, Draco Meteor, Tailwind, Protect
+Sneasler @ Grassy Seed        Adamant  Close Combat, Dire Claw, Rock Slide, Protect
+Milotic @ Sitrus Berry        Modest   Scald, Ice Beam, Haze, Recover
+```
+
+Heatran repeats Steel with Metagross. That is the one type repeat the search allowed, because a Heatran version for M-D was asked for.
+
+## How the teams were tested
+
+- **No M-D usage exists yet**, so the opponents are guesses. `md-guess.mjs` takes the Nov 2026 M-C usage (1760) and adds hand-written
+  entries for the M-D Pokémon (Heatran 22% of teams with its Mega, Dondozo + Tatsugiri 7%, Mega Latios / Latias 9%, Regieleki 5%, …) and
+  the returning items (Choice Band / Specs, Assault Vest, Weakness Policy).
+- **Opponent groups:** usage-matched teams plus 17 archetypes: the 13 M-C ones and Commander, Heatran Trick Room, Mega Latios / Latias and
+  Regieleki + Choice. Search sets and validation sets are separate.
+- **Robust score:** half the mean over groups, half the mean of the four worst groups, because a local tournament field is hard to predict.
+- **Bo3:** search stages score each opponent by the series win rate p²(3−2p). Validation plays real Bo3 series: after each game the loser
+  picks the best selection against the winner's last one, and the winner keeps its selection 60% of the time.
+- **Search:** 51,905 teams had Metagross + Rillaboom, Tailwind, a support Pokémon and no repeated type (Heatran excepted); 360 played,
+  then 80, 170 swaps and set changes, 12 finalists at 728 games each, and 34 set changes on the top two.
+
+## Validation (Bo3 series, 286 unseen opponent teams, 3 series each)
+
+| # | Team (Metagross, Rillaboom +) | Robust | Usage teams | Archetypes | Worst groups |
+|---|---|---|---|---|---|
+| 1 | **Heatran, Hydreigon, Sneasler, Milotic (saved M-D draft)** | **60.6** | 68.9 ± 2.6 | 66.9 ± 2.6 | Snow 50, Rain 54, Tailwind offense 54 |
+| 2 | Hydreigon (Sash), Annihilape (Scarf), Azumarill, Heatran | 58.5 | 68.0 ± 2.4 | 70.3 ± 2.8 | Screens, Rain, Snow 46 |
+| 3 | Whimsicott, Hydreigon, Volcarona, Milotic (saved M-C default) | 58.3 | 65.3 ± 2.5 | 66.7 ± 2.6 | Snow 42, Mega Flying Tailwind 46 |
+| 4 | Salamence, Krookodile (Scarf), Sylveon, Heatran | 58.1 | 69.6 ± 2.6 | 65.9 ± 2.6 | Snow 42, Mega Flying Tailwind 50 |
+| 5 | Primarina, Garchomp, Volcarona, Tyranitar (saved M-C team) | 57.6 | 69.6 ± 2.3 | 67.2 ± 2.6 | Mega Flying Tailwind 38 |
+| 6 | Salamence, Krookodile (Scarf), Milotic, Heatran (search winner) | 57.1 | 71.3 ± 2.4 | 65.0 ± 2.6 | Redirection 46 |
+| 10 | Salamence, Hydreigon, Primarina, Heatran (saved M-D Salamence team) | 52.3 | 66.7 ± 2.3 | 62.7 ± 2.7 | Snow, Mega Flying Tailwind 38 |
+| 11 | Garchomp, Rotom-Wash, Volcarona, Tyranitar (best with no repeated type) | 48.6 | 62.6 ± 2.6 | 58.3 ± 2.8 | Rain 29, Heatran Trick Room 33 |
+
+± is the standard error across opponents. Each group has 8 teams × 3 series, so a single group's rate is only good to about ±10 points.
+
+## What the search learned
+
+- **Shuca Berry Heatran is the best M-D addition for this core.** It was in every team in the top 10 of stages 3 and 4. It absorbs the
+  Fire attacks aimed at Metagross and Rillaboom, and Shuca Berry blunts the 4× Ground weakness once.
+- **Salamence + Krookodile + Heatran** (two Intimidates) led the search stages, but did not beat the draft on unseen opponents.
+- **Stage results regress.** The stage 2 leader (Rotom-Wash, Scrafty, Noivern, Heatran) fell to 11th of 12 with more games, and Ice Punch
+  on Metagross looked +5 points in stage 5 but was −5.7 on the recheck. Trust the validation table, not the early stages.
+- **Without Heatran** the best team was clearly weaker (48.6), mainly against Rain and Heatran Trick Room.
+
+## Limits
+
+- The opponents are guesses until Smogon publishes M-D usage (first month 2026-12). Re-run `md-guess.mjs` with real usage then.
+- The AI sees both teams' full sets (as with open team sheets) and is weaker than a good player.
+- Snow / Aurora Veil was the weakest group for almost every team, including this one.

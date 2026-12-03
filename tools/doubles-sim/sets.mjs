@@ -149,6 +149,32 @@ Basculegion|Adaptability|Colbur Berry|Adamant|32/32/0/0/2/0|Wave Crash,Last Resp
 Garchomp|Rough Skin|Soft Sand|Adamant|2/32/0/0/0/32|Dragon Claw,Rock Slide,Stomping Tantrum,Protect
 Garchomp|Rough Skin|Soft Sand|Jolly|2/32/0/0/0/32|Dragon Claw,Earthquake,Stomping Tantrum,Protect
 Garchomp|Rough Skin|Sitrus Berry|Jolly|20/14/0/0/0/32|Dragon Claw,Rock Slide,Stomping Tantrum,Protect
-Garchomp|Rough Skin|Haban Berry|Jolly|2/32/0/0/0/32|Dragon Claw,Rock Slide,Stomping Tantrum,Protect`;
+Garchomp|Rough Skin|Haban Berry|Jolly|2/32/0/0/0/32|Dragon Claw,Rock Slide,Stomping Tantrum,Protect
+Heatran|Flash Fire|Shuca Berry|Modest|32/0/0/32/2/0|Heat Wave,Earth Power,Flash Cannon,Protect
+Heatran|Flash Fire|Choice Specs|Modest|2/0/0/32/0/32|Heat Wave,Earth Power,Flash Cannon,Overheat
+Heatran|Flash Fire|Sitrus Berry|Modest|32/0/0/32/2/0|Heat Wave,Earth Power,Will-O-Wisp,Protect
+Heatran|Flash Fire|Assault Vest|Modest|32/0/0/32/2/0|Heat Wave,Earth Power,Flash Cannon,Magma Storm
+Regieleki|Transistor|Focus Sash|Timid|2/0/0/32/0/32|Electroweb,Thunderbolt,Volt Switch,Protect
+Regieleki|Transistor|Life Orb|Timid|2/0/0/32/0/32|Electroweb,Thunderbolt,Volt Switch,Protect
+Terrakion|Justified|Focus Sash|Jolly|2/32/0/0/0/32|Close Combat,Rock Slide,Quick Guard,Protect
+Terrakion|Justified|Choice Band|Jolly|2/32/0/0/0/32|Close Combat,Rock Slide,Stone Edge,Earthquake
+Flygon|Levitate|Life Orb|Jolly|2/32/0/0/0/32|Dragon Claw,Earthquake,Tailwind,Protect
+Flygon|Levitate|Sitrus Berry|Jolly|20/32/0/0/0/14|Breaking Swipe,Earthquake,Tailwind,U-turn
+Porygon-Z|Adaptability|Choice Specs|Modest|2/0/0/32/0/32|Tri Attack,Ice Beam,Shadow Ball,Thunderbolt
+Grafaiai|Prankster|Focus Sash|Jolly|2/32/0/0/0/32|Gunk Shot,Encore,U-turn,Protect
+Flamigo|Scrappy|Focus Sash|Jolly|2/32/0/0/0/32|Close Combat,Brave Bird,Feint,Protect
+Regidrago|Dragon's Maw|Choice Specs|Modest|32/0/0/32/2/0|Dragon Energy,Draco Meteor,Earth Power,Dragon Pulse
+Zangoose|Toxic Boost|Toxic Orb|Jolly|2/32/0/0/0/32|Facade,Close Combat,Quick Attack,Protect
+Cryogonal|Levitate|Light Clay|Timid|32/0/0/2/0/32|Icy Wind,Freeze-Dry,Reflect,Light Screen
+Rillaboom|Grassy Surge|Assault Vest|Adamant|32/32/0/0/2/0|Fake Out,Grassy Glide,Wood Hammer,U-turn
+Incineroar|Intimidate|Assault Vest|Adamant|32/14/10/0/10/0|Fake Out,Flare Blitz,Darkest Lariat,Throat Chop
+Hydreigon|Levitate|Choice Specs|Modest|2/0/0/32/0/32|Dark Pulse,Draco Meteor,Flamethrower,Earth Power
+Garchomp|Rough Skin|Choice Band|Jolly|2/32/0/0/0/32|Dragon Claw,Rock Slide,Stomping Tantrum,Earthquake
+Basculegion|Adaptability|Choice Band|Adamant|2/32/0/0/0/32|Wave Crash,Last Respects,Aqua Jet,Flip Turn
+Primarina|Liquid Voice|Choice Specs|Modest|32/0/2/32/0/0|Hyper Voice,Moonblast,Ice Beam,Flip Turn
+Kommo-o|Soundproof|Weakness Policy|Modest|2/0/0/32/0/32|Clanging Scales,Aura Sphere,Flamethrower,Protect
+Milotic|Competitive|Assault Vest|Modest|32/0/0/32/2/0|Scald,Ice Beam,Icy Wind,Muddy Water
+Sylveon|Pixilate|Choice Specs|Modest|32/0/2/32/0/0|Hyper Voice,Moonblast,Shadow Ball,Quick Attack
+Salamence|Intimidate|Choice Specs|Modest|2/0/0/32/0/32|Draco Meteor,Flamethrower,Hurricane,Hydro Pump`;
 const K=['hp','atk','def','spa','spd','spe'];
 export const raw=L.trim().split('\n').map(l=>{const [sp,ab,it,na,ev,mv]=l.split('|');return {name:'',species:sp,item:it,ability:ab,nature:na,gender:'',evs:Object.fromEntries(ev.split('/').map((v,i)=>[K[i],+v])),moves:mv.split(',')};});

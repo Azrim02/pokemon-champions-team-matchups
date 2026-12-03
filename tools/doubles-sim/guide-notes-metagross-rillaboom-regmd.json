@@ -1,0 +1,43 @@
+{
+ "plan": [
+  "Default lead: Metagross + Rillaboom. Rillaboom's Fake Out and Grassy Glide priority cover Metagross's Mega Evolution turn, and Grassy Terrain goes up at once.",
+  "Strongest selection in the games: Milotic + Rillaboom in front, Metagross + Sneasler in the back (68% of games won). Grassy Terrain from Rillaboom eats Sneasler's Grassy Seed, so Unburden doubles its Speed as soon as it comes in.",
+  "Hydreigon is the Tailwind setter. Bring it against faster teams (Tailwind offense, Mega Flying Tailwind, Raichu offense) and set Tailwind early, before Metagross and Sneasler attack.",
+  "Lead Heatran + Milotic against Sun and Trick Room, including Heatran Trick Room: they won 79–83% there. Heatran absorbs Fire with Flash Fire and Milotic resists it.",
+  "Bo3: after game 1, note which four they brought and who led. Every common selection of this team won 55–68%, so change your back pair or lead rather than the whole plan."
+ ],
+ "cautions": [
+  "Ground hits Metagross and Heatran super effectively (Heatran 4×; Shuca Berry halves one hit). Against Garchomp, Krookodile or Earth Power users keep Hydreigon (Levitate) or Milotic beside them.",
+  "Fire hits Metagross and Rillaboom. Keep Heatran (Flash Fire) or Milotic in against Charizard-Mega-Y, Heat Wave and Ceruledge.",
+  "The weakest groups were Snow / Aurora Veil (50%), Rain and Tailwind offense (54%). Against Aurora Veil, remove the veil setter first; against Rain, keep Heatran in the back.",
+  "Metagross and Heatran are both weak to Ground (Heatran 4×). Do not lead them together against Garchomp or other Earthquake users.",
+  "The hardest teams paired Sneasler with Kingambit or Farigiraf and a Mega attacker (Mega Salamence, Mega Gengar, Mega Floette). Protect on turn 1 to see their targets before you commit."
+ ],
+ "roles": {
+  "Metagross": "Mega attacker, brought in 84% of games. Psychic Fangs for Fighting and Poison types, Iron Head for Fairies, Stomping Tantrum for Fire and Steel.",
+  "Rillaboom": "Fake Out, Grassy Terrain and Grassy Glide priority. Its terrain powers Sneasler's Unburden and heals the team. U-turn keeps Fake Out available again.",
+  "Heatran": "Fire and Steel special attacker. Absorbs Fire with Flash Fire; Heat Wave is the main spread move. Shuca Berry blunts one Ground hit.",
+  "Hydreigon": "Tailwind setter and special attacker. Levitate makes it the safe partner against Earthquake. Dark Pulse for Psychic and Ghost types.",
+  "Sneasler": "Fast physical attacker. Grassy Seed triggers in Rillaboom's terrain and Unburden doubles its Speed. Close Combat for Kingambit, Tyranitar and Normal types.",
+  "Milotic": "Bulky Water. Scald burns physical attackers, Ice Beam hits Dragons and Grass, Recover keeps it in. Competitive raises Sp. Atk when Intimidate hits it."
+ },
+ "archetypes": {
+  "Sun": "Lead Heatran + Milotic. Flash Fire and Milotic's resistance blank the Fire moves; Scald and Earth Power answer Charizard and Torkoal.",
+  "Trick Room": "Lead Heatran + Milotic or Milotic + Rillaboom. Fake Out the setter, and keep Recover and Protect for the Trick Room turns.",
+  "Commander (Dondozo + Tatsugiri)": "Lead Metagross + Rillaboom. Fake Out Dondozo before Order Up boosts land; Grassy Glide and Wood Hammer hit Dondozo super effectively, and Hydreigon's Draco Meteor handles Tatsugiri.",
+  "Sand": "Lead Metagross + Rillaboom. Grass moves hit Tyranitar and Hippowdon, Heatran's Heat Wave and Earth Power hit Excadrill, and Sneasler's Close Combat does 4× to Tyranitar.",
+  "Heatran Trick Room": "Lead Heatran + Milotic. Heatran takes Mega Heatran's Fire with Flash Fire; Milotic's Scald and Earth Power from Heatran hit it super effectively.",
+  "Redirection + setup": "Milotic + Rillaboom: Fake Out the redirector and Haze away boosts. Sneasler hits through Indeedee and Volcarona with Rock Slide and Dire Claw.",
+  "Fake Out balance": "Metagross + Rillaboom; trade Fake Outs early. Milotic's Competitive turns Incineroar's Intimidate into a Sp. Atk boost.",
+  "Regieleki + Choice offense": "Lead Rillaboom (Electric-resistant) with Sneasler or Metagross. Fake Out Regieleki on turn 1; it is frail but very fast.",
+  "Screens": "Hit the screen setter first, then Protect through the remaining turns. Milotic's Haze clears boosts that come with screens.",
+  "Metagross mirror": "Heatran resists their Steel and Psychic moves but takes 4× from Stomping Tantrum, so keep it in only when their Metagross has used something else. Heat Wave and Earth Power are your best damage on it.",
+  "Psychic Terrain": "Grassy Terrain from Rillaboom replaces Psychic Terrain and turns off Expanding Force boosts. Hydreigon's Dark Pulse hits the Psychic types.",
+  "Mega Flying Tailwind": "Set your own Tailwind with Hydreigon or Protect through theirs. Milotic's Ice Beam does 4× to Mega Salamence and Mega Dragonite.",
+  "Raichu offense": "Rillaboom resists Electric and blocks Fake Out pressure with its own. Stomping Tantrum and Earth Power hit Raichu; watch Sneasler on their side.",
+  "Mega Latios / Latias": "Dark Pulse, Ice Beam and Draco Meteor are your super effective hits. Heatran resists both Dragon and Psychic, so lead it with Rillaboom or Hydreigon.",
+  "Rain": "Keep Heatran in the back. Lead Hydreigon + Milotic or Metagross + Sneasler; Rillaboom's Grass moves hit the Water types.",
+  "Tailwind offense": "Set Tailwind back with Hydreigon or stall theirs with Protect. Grassy Glide priority finishes weakened fast attackers.",
+  "Snow / Aurora Veil": "The hardest group (50%). Break the veil setter (Ninetales-Alola, Froslass) first with Iron Head, Heat Wave or Sneasler, before Aurora Veil goes up."
+ }
+}

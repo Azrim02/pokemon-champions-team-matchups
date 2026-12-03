@@ -1,0 +1,1111 @@
+{
+ "id": "metagross-rillaboom-regmd",
+ "regulation": "M-D",
+ "species": [
+  "Metagross",
+  "Rillaboom",
+  "Heatran",
+  "Hydreigon",
+  "Sneasler",
+  "Milotic"
+ ],
+ "games": 2073,
+ "opponents": 286,
+ "overall": {
+  "usage": {
+   "win": 0.689,
+   "se": 0.026
+  },
+  "archetypes": {
+   "win": 0.669,
+   "se": 0.026
+  }
+ },
+ "sets": [
+  {
+   "species": "Metagross",
+   "item": "Metagrossite",
+   "moves": [
+    "Psychic Fangs",
+    "Iron Head",
+    "Stomping Tantrum",
+    "Protect"
+   ]
+  },
+  {
+   "species": "Rillaboom",
+   "item": "Miracle Seed",
+   "moves": [
+    "Fake Out",
+    "Grassy Glide",
+    "Wood Hammer",
+    "U-turn"
+   ]
+  },
+  {
+   "species": "Heatran",
+   "item": "Shuca Berry",
+   "moves": [
+    "Heat Wave",
+    "Earth Power",
+    "Flash Cannon",
+    "Protect"
+   ]
+  },
+  {
+   "species": "Hydreigon",
+   "item": "Life Orb",
+   "moves": [
+    "Dark Pulse",
+    "Draco Meteor",
+    "Tailwind",
+    "Protect"
+   ]
+  },
+  {
+   "species": "Sneasler",
+   "item": "Grassy Seed",
+   "moves": [
+    "Close Combat",
+    "Dire Claw",
+    "Rock Slide",
+    "Protect"
+   ]
+  },
+  {
+   "species": "Milotic",
+   "item": "Sitrus Berry",
+   "moves": [
+    "Scald",
+    "Ice Beam",
+    "Haze",
+    "Recover"
+   ]
+  }
+ ],
+ "plan": [
+  "Default lead: Metagross + Rillaboom. Rillaboom's Fake Out and Grassy Glide priority cover Metagross's Mega Evolution turn, and Grassy Terrain goes up at once.",
+  "Strongest selection in the games: Milotic + Rillaboom in front, Metagross + Sneasler in the back (68% of games won). Grassy Terrain from Rillaboom eats Sneasler's Grassy Seed, so Unburden doubles its Speed as soon as it comes in.",
+  "Hydreigon is the Tailwind setter. Bring it against faster teams (Tailwind offense, Mega Flying Tailwind, Raichu offense) and set Tailwind early, before Metagross and Sneasler attack.",
+  "Lead Heatran + Milotic against Sun and Trick Room, including Heatran Trick Room: they won 79–83% there. Heatran absorbs Fire with Flash Fire and Milotic resists it.",
+  "Bo3: after game 1, note which four they brought and who led. Every common selection of this team won 55–68%, so change your back pair or lead rather than the whole plan."
+ ],
+ "cautions": [
+  "Ground hits Metagross and Heatran super effectively (Heatran 4×; Shuca Berry halves one hit). Against Garchomp, Krookodile or Earth Power users keep Hydreigon (Levitate) or Milotic beside them.",
+  "Fire hits Metagross and Rillaboom. Keep Heatran (Flash Fire) or Milotic in against Charizard-Mega-Y, Heat Wave and Ceruledge.",
+  "The weakest groups were Snow / Aurora Veil (50%), Rain and Tailwind offense (54%). Against Aurora Veil, remove the veil setter first; against Rain, keep Heatran in the back.",
+  "Metagross and Heatran are both weak to Ground (Heatran 4×). Do not lead them together against Garchomp or other Earthquake users.",
+  "The hardest teams paired Sneasler with Kingambit or Farigiraf and a Mega attacker (Mega Salamence, Mega Gengar, Mega Floette). Protect on turn 1 to see their targets before you commit."
+ ],
+ "mons": [
+  {
+   "species": "Metagross",
+   "role": "Mega attacker, brought in 84% of games. Psychic Fangs for Fighting and Poison types, Iron Head for Fairies, Stomping Tantrum for Fire and Steel.",
+   "brought": 0.838,
+   "led": 0.397,
+   "won": 0.621,
+   "moves": [
+    {
+     "move": "Protect",
+     "share": 0.353
+    },
+    {
+     "move": "Psychic Fangs",
+     "share": 0.25
+    },
+    {
+     "move": "Iron Head",
+     "share": 0.208
+    },
+    {
+     "move": "Stomping Tantrum",
+     "share": 0.189
+    }
+   ]
+  },
+  {
+   "species": "Rillaboom",
+   "role": "Fake Out, Grassy Terrain and Grassy Glide priority. Its terrain powers Sneasler's Unburden and heals the team. U-turn keeps Fake Out available again.",
+   "brought": 0.756,
+   "led": 0.417,
+   "won": 0.625,
+   "moves": [
+    {
+     "move": "Grassy Glide",
+     "share": 0.368
+    },
+    {
+     "move": "Fake Out",
+     "share": 0.261
+    },
+    {
+     "move": "Wood Hammer",
+     "share": 0.203
+    },
+    {
+     "move": "U-turn",
+     "share": 0.169
+    }
+   ]
+  },
+  {
+   "species": "Heatran",
+   "role": "Fire and Steel special attacker. Absorbs Fire with Flash Fire; Heat Wave is the main spread move. Shuca Berry blunts one Ground hit.",
+   "brought": 0.562,
+   "led": 0.265,
+   "won": 0.638,
+   "moves": [
+    {
+     "move": "Protect",
+     "share": 0.341
+    },
+    {
+     "move": "Heat Wave",
+     "share": 0.276
+    },
+    {
+     "move": "Earth Power",
+     "share": 0.195
+    },
+    {
+     "move": "Flash Cannon",
+     "share": 0.188
+    }
+   ]
+  },
+  {
+   "species": "Hydreigon",
+   "role": "Tailwind setter and special attacker. Levitate makes it the safe partner against Earthquake. Dark Pulse for Psychic and Ghost types.",
+   "brought": 0.51,
+   "led": 0.269,
+   "won": 0.635,
+   "moves": [
+    {
+     "move": "Protect",
+     "share": 0.293
+    },
+    {
+     "move": "Dark Pulse",
+     "share": 0.261
+    },
+    {
+     "move": "Tailwind",
+     "share": 0.233
+    },
+    {
+     "move": "Draco Meteor",
+     "share": 0.212
+    }
+   ]
+  },
+  {
+   "species": "Sneasler",
+   "role": "Fast physical attacker. Grassy Seed triggers in Rillaboom's terrain and Unburden doubles its Speed. Close Combat for Kingambit, Tyranitar and Normal types.",
+   "brought": 0.681,
+   "led": 0.255,
+   "won": 0.629,
+   "moves": [
+    {
+     "move": "Protect",
+     "share": 0.377
+    },
+    {
+     "move": "Close Combat",
+     "share": 0.273
+    },
+    {
+     "move": "Dire Claw",
+     "share": 0.196
+    },
+    {
+     "move": "Rock Slide",
+     "share": 0.153
+    }
+   ]
+  },
+  {
+   "species": "Milotic",
+   "role": "Bulky Water. Scald burns physical attackers, Ice Beam hits Dragons and Grass, Recover keeps it in. Competitive raises Sp. Atk when Intimidate hits it.",
+   "brought": 0.653,
+   "led": 0.397,
+   "won": 0.632,
+   "moves": [
+    {
+     "move": "Scald",
+     "share": 0.362
+    },
+    {
+     "move": "Ice Beam",
+     "share": 0.299
+    },
+    {
+     "move": "Recover",
+     "share": 0.286
+    },
+    {
+     "move": "Haze",
+     "share": 0.053
+    }
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "pair": [
+    "Metagross",
+    "Rillaboom"
+   ],
+   "games": 279,
+   "win": 0.613
+  },
+  {
+   "pair": [
+    "Milotic",
+    "Rillaboom"
+   ],
+   "games": 251,
+   "win": 0.614
+  },
+  {
+   "pair": [
+    "Heatran",
+    "Milotic"
+   ],
+   "games": 174,
+   "win": 0.667
+  },
+  {
+   "pair": [
+    "Rillaboom",
+    "Sneasler"
+   ],
+   "games": 158,
+   "win": 0.601
+  },
+  {
+   "pair": [
+    "Hydreigon",
+    "Metagross"
+   ],
+   "games": 158,
+   "win": 0.652
+  },
+  {
+   "pair": [
+    "Metagross",
+    "Milotic"
+   ],
+   "games": 158,
+   "win": 0.614
+  },
+  {
+   "pair": [
+    "Hydreigon",
+    "Milotic"
+   ],
+   "games": 134,
+   "win": 0.694
+  },
+  {
+   "pair": [
+    "Metagross",
+    "Sneasler"
+   ],
+   "games": 119,
+   "win": 0.63
+  }
+ ],
+ "fours": [
+  {
+   "lead": [
+    "Milotic",
+    "Rillaboom"
+   ],
+   "back": [
+    "Metagross",
+    "Sneasler"
+   ],
+   "games": 93,
+   "win": 0.677
+  },
+  {
+   "lead": [
+    "Metagross",
+    "Rillaboom"
+   ],
+   "back": [
+    "Milotic",
+    "Sneasler"
+   ],
+   "games": 80,
+   "win": 0.675
+  },
+  {
+   "lead": [
+    "Metagross",
+    "Rillaboom"
+   ],
+   "back": [
+    "Hydreigon",
+    "Sneasler"
+   ],
+   "games": 63,
+   "win": 0.556
+  },
+  {
+   "lead": [
+    "Metagross",
+    "Milotic"
+   ],
+   "back": [
+    "Rillaboom",
+    "Sneasler"
+   ],
+   "games": 61,
+   "win": 0.574
+  },
+  {
+   "lead": [
+    "Rillaboom",
+    "Sneasler"
+   ],
+   "back": [
+    "Metagross",
+    "Milotic"
+   ],
+   "games": 59,
+   "win": 0.593
+  },
+  {
+   "lead": [
+    "Heatran",
+    "Milotic"
+   ],
+   "back": [
+    "Metagross",
+    "Rillaboom"
+   ],
+   "games": 56,
+   "win": 0.625
+  }
+ ],
+ "turn1": [
+  {
+   "mon": "Milotic",
+   "move": "Scald",
+   "games": 231
+  },
+  {
+   "mon": "Rillaboom",
+   "move": "Fake Out",
+   "games": 229
+  },
+  {
+   "mon": "Milotic",
+   "move": "Ice Beam",
+   "games": 222
+  },
+  {
+   "mon": "Metagross",
+   "move": "Protect",
+   "games": 204
+  },
+  {
+   "mon": "Metagross",
+   "move": "Psychic Fangs",
+   "games": 170
+  },
+  {
+   "mon": "Sneasler",
+   "move": "Protect",
+   "games": 159
+  },
+  {
+   "mon": "Heatran",
+   "move": "Heat Wave",
+   "games": 154
+  },
+  {
+   "mon": "Metagross",
+   "move": "Stomping Tantrum",
+   "games": 153
+  }
+ ],
+ "archetypes": [
+  {
+   "name": "Sun",
+   "win": 0.833,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Heatran",
+      "Milotic"
+     ],
+     "games": 8,
+     "win": 0.875
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Hydreigon"
+     ],
+     "games": 7,
+     "win": 0.714
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Rillaboom"
+     ],
+     "games": 5,
+     "win": 1
+    }
+   ],
+   "note": "Lead Heatran + Milotic. Flash Fire and Milotic's resistance blank the Fire moves; Scald and Earth Power answer Charizard and Torkoal."
+  },
+  {
+   "name": "Trick Room",
+   "win": 0.833,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Heatran",
+      "Milotic"
+     ],
+     "games": 16,
+     "win": 0.938
+    },
+    {
+     "pair": [
+      "Milotic",
+      "Rillaboom"
+     ],
+     "games": 14,
+     "win": 0.929
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Sneasler"
+     ],
+     "games": 6,
+     "win": 1
+    }
+   ],
+   "note": "Lead Heatran + Milotic or Milotic + Rillaboom. Fake Out the setter, and keep Recover and Protect for the Trick Room turns."
+  },
+  {
+   "name": "Commander (Dondozo + Tatsugiri)",
+   "win": 0.833,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 29,
+     "win": 0.724
+    },
+    {
+     "pair": [
+      "Milotic",
+      "Rillaboom"
+     ],
+     "games": 14,
+     "win": 0.714
+    },
+    {
+     "pair": [
+      "Hydreigon",
+      "Rillaboom"
+     ],
+     "games": 5,
+     "win": 1
+    }
+   ],
+   "note": "Lead Metagross + Rillaboom. Fake Out Dondozo before Order Up boosts land; Grassy Glide and Wood Hammer hit Dondozo super effectively, and Hydreigon's Draco Meteor handles Tatsugiri."
+  },
+  {
+   "name": "Sand",
+   "win": 0.792,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 10,
+     "win": 0.6
+    },
+    {
+     "pair": [
+      "Hydreigon",
+      "Metagross"
+     ],
+     "games": 8,
+     "win": 0.875
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Sneasler"
+     ],
+     "games": 8,
+     "win": 0.75
+    }
+   ],
+   "note": "Lead Metagross + Rillaboom. Grass moves hit Tyranitar and Hippowdon, Heatran's Heat Wave and Earth Power hit Excadrill, and Sneasler's Close Combat does 4× to Tyranitar."
+  },
+  {
+   "name": "Heatran Trick Room",
+   "win": 0.792,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Heatran",
+      "Milotic"
+     ],
+     "games": 14,
+     "win": 0.643
+    },
+    {
+     "pair": [
+      "Milotic",
+      "Rillaboom"
+     ],
+     "games": 8,
+     "win": 0.75
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Rillaboom"
+     ],
+     "games": 6,
+     "win": 0.667
+    }
+   ],
+   "note": "Lead Heatran + Milotic. Heatran takes Mega Heatran's Fire with Flash Fire; Milotic's Scald and Earth Power from Heatran hit it super effectively."
+  },
+  {
+   "name": "Redirection + setup",
+   "win": 0.75,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Milotic",
+      "Rillaboom"
+     ],
+     "games": 20,
+     "win": 0.6
+    },
+    {
+     "pair": [
+      "Hydreigon",
+      "Milotic"
+     ],
+     "games": 11,
+     "win": 0.636
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Rillaboom"
+     ],
+     "games": 10,
+     "win": 0.8
+    }
+   ],
+   "note": "Milotic + Rillaboom: Fake Out the redirector and Haze away boosts. Sneasler hits through Indeedee and Volcarona with Rock Slide and Dire Claw."
+  },
+  {
+   "name": "Fake Out balance",
+   "win": 0.708,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 13,
+     "win": 0.615
+    },
+    {
+     "pair": [
+      "Milotic",
+      "Rillaboom"
+     ],
+     "games": 10,
+     "win": 0.5
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Milotic"
+     ],
+     "games": 8,
+     "win": 0.75
+    }
+   ],
+   "note": "Metagross + Rillaboom; trade Fake Outs early. Milotic's Competitive turns Incineroar's Intimidate into a Sp. Atk boost."
+  },
+  {
+   "name": "Regieleki + Choice offense",
+   "win": 0.667,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Rillaboom",
+      "Sneasler"
+     ],
+     "games": 10,
+     "win": 0.4
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Hydreigon"
+     ],
+     "games": 8,
+     "win": 0.5
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 7,
+     "win": 0.714
+    }
+   ],
+   "note": "Lead Rillaboom (Electric-resistant) with Sneasler or Metagross. Fake Out Regieleki on turn 1; it is frail but very fast."
+  },
+  {
+   "name": "Screens",
+   "win": 0.625,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Milotic",
+      "Rillaboom"
+     ],
+     "games": 11,
+     "win": 0.545
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Milotic"
+     ],
+     "games": 11,
+     "win": 0.455
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Milotic"
+     ],
+     "games": 10,
+     "win": 0.6
+    }
+   ],
+   "note": "Hit the screen setter first, then Protect through the remaining turns. Milotic's Haze clears boosts that come with screens."
+  },
+  {
+   "name": "Metagross mirror",
+   "win": 0.625,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 15,
+     "win": 0.533
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Milotic"
+     ],
+     "games": 8,
+     "win": 0.875
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Metagross"
+     ],
+     "games": 8,
+     "win": 1
+    }
+   ],
+   "note": "Heatran resists their Steel and Psychic moves but takes 4× from Stomping Tantrum, so keep it in only when their Metagross has used something else. Heat Wave and Earth Power are your best damage on it."
+  },
+  {
+   "name": "Psychic Terrain",
+   "win": 0.583,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Hydreigon",
+      "Sneasler"
+     ],
+     "games": 11,
+     "win": 0.818
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Hydreigon"
+     ],
+     "games": 9,
+     "win": 0.556
+    },
+    {
+     "pair": [
+      "Hydreigon",
+      "Metagross"
+     ],
+     "games": 8,
+     "win": 0.625
+    }
+   ],
+   "note": "Grassy Terrain from Rillaboom replaces Psychic Terrain and turns off Expanding Force boosts. Hydreigon's Dark Pulse hits the Psychic types."
+  },
+  {
+   "name": "Mega Flying Tailwind",
+   "win": 0.583,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Sneasler"
+     ],
+     "games": 9,
+     "win": 0.889
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 9,
+     "win": 0.333
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Milotic"
+     ],
+     "games": 8,
+     "win": 0.625
+    }
+   ],
+   "note": "Set your own Tailwind with Hydreigon or Protect through theirs. Milotic's Ice Beam does 4× to Mega Salamence and Mega Dragonite."
+  },
+  {
+   "name": "Raichu offense",
+   "win": 0.583,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Milotic",
+      "Rillaboom"
+     ],
+     "games": 13,
+     "win": 0.615
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Metagross"
+     ],
+     "games": 9,
+     "win": 0.889
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 9,
+     "win": 0.667
+    }
+   ],
+   "note": "Rillaboom resists Electric and blocks Fake Out pressure with its own. Stomping Tantrum and Earth Power hit Raichu; watch Sneasler on their side."
+  },
+  {
+   "name": "Mega Latios / Latias",
+   "win": 0.583,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Heatran",
+      "Rillaboom"
+     ],
+     "games": 17,
+     "win": 0.412
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Hydreigon"
+     ],
+     "games": 12,
+     "win": 0.75
+    },
+    {
+     "pair": [
+      "Heatran",
+      "Milotic"
+     ],
+     "games": 7,
+     "win": 0.714
+    }
+   ],
+   "note": "Dark Pulse, Ice Beam and Draco Meteor are your super effective hits. Heatran resists both Dragon and Psychic, so lead it with Rillaboom or Hydreigon."
+  },
+  {
+   "name": "Rain",
+   "win": 0.542,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Hydreigon",
+      "Milotic"
+     ],
+     "games": 11,
+     "win": 0.727
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Sneasler"
+     ],
+     "games": 11,
+     "win": 0.545
+    },
+    {
+     "pair": [
+      "Hydreigon",
+      "Metagross"
+     ],
+     "games": 9,
+     "win": 0.778
+    }
+   ],
+   "note": "Keep Heatran in the back. Lead Hydreigon + Milotic or Metagross + Sneasler; Rillaboom's Grass moves hit the Water types."
+  },
+  {
+   "name": "Tailwind offense",
+   "win": 0.542,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Hydreigon",
+      "Metagross"
+     ],
+     "games": 8,
+     "win": 0.5
+    },
+    {
+     "pair": [
+      "Rillaboom",
+      "Sneasler"
+     ],
+     "games": 7,
+     "win": 0.286
+    },
+    {
+     "pair": [
+      "Metagross",
+      "Milotic"
+     ],
+     "games": 7,
+     "win": 0.571
+    }
+   ],
+   "note": "Set Tailwind back with Hydreigon or stall theirs with Protect. Grassy Glide priority finishes weakened fast attackers."
+  },
+  {
+   "name": "Snow / Aurora Veil",
+   "win": 0.5,
+   "games": 56,
+   "leads": [
+    {
+     "pair": [
+      "Metagross",
+      "Rillaboom"
+     ],
+     "games": 12,
+     "win": 0.75
+    },
+    {
+     "pair": [
+      "Milotic",
+      "Rillaboom"
+     ],
+     "games": 10,
+     "win": 0.4
+    },
+    {
+     "pair": [
+      "Milotic",
+      "Sneasler"
+     ],
+     "games": 6,
+     "win": 0.333
+    }
+   ],
+   "note": "The hardest group (50%). Break the veil setter (Ninetales-Alola, Froslass) first with Iron Head, Heat Wave or Sneasler, before Aurora Veil goes up."
+  }
+ ],
+ "hardest": [
+  {
+   "win": 0,
+   "team": [
+    "Salamence @ Salamencite",
+    "Gengar @ Gengarite",
+    "Sneasler @ Focus Sash",
+    "Farigiraf @ Sitrus Berry",
+    "Ceruledge @ Grassy Seed",
+    "Rillaboom @ Assault Vest"
+   ]
+  },
+  {
+   "win": 0,
+   "team": [
+    "Delphox @ Delphoxite",
+    "Farigiraf @ Colbur Berry",
+    "Kingambit @ Chople Berry",
+    "Salamence @ Salamencite",
+    "Sneasler @ Focus Sash",
+    "Milotic @ Leftovers"
+   ]
+  },
+  {
+   "win": 0,
+   "team": [
+    "Garchomp @ Choice Scarf",
+    "Floette-Eternal @ Floettite",
+    "Kingambit @ Life Orb",
+    "Incineroar @ Chople Berry",
+    "Sneasler @ Focus Sash",
+    "Archaludon @ Leftovers"
+   ]
+  },
+  {
+   "win": 0,
+   "team": [
+    "Archaludon @ Leftovers",
+    "Blastoise @ Blastoisinite",
+    "Sneasler @ White Herb",
+    "Regidrago @ Life Orb",
+    "Dragonite @ Dragoninite",
+    "Rillaboom @ Miracle Seed"
+   ]
+  },
+  {
+   "win": 0,
+   "team": [
+    "Heatran @ Heatranite",
+    "Armarouge @ Focus Sash",
+    "Kingambit @ Life Orb",
+    "Indeedee-F @ Rocky Helmet",
+    "Garchomp @ Garchompite Z",
+    "Rillaboom @ Miracle Seed"
+   ]
+  }
+ ],
+ "sample": {
+  "kind": "Sun",
+  "opponent": [
+   "Charizard",
+   "Venusaur",
+   "Sneasler",
+   "Gengar",
+   "Whimsicott",
+   "Farigiraf"
+  ],
+  "turns": [
+   {
+    "turn": 0,
+    "steps": [
+     "You: Heatran comes in",
+     "You: Hydreigon comes in",
+     "Opponent: Gengar comes in",
+     "Opponent: Whimsicott comes in"
+    ]
+   },
+   {
+    "turn": 1,
+    "steps": [
+     "Opponent: Sneasler comes in",
+     "You: Metagross comes in",
+     "Opponent: Gengar uses Shadow Ball on Metagross",
+     "You: Metagross faints",
+     "You: Heatran uses Flash Cannon on Gengar",
+     "You: Hydreigon comes in"
+    ]
+   },
+   {
+    "turn": 2,
+    "steps": [
+     "Opponent: Whimsicott comes in",
+     "Opponent: Sneasler uses Fake Out on Hydreigon",
+     "You: Hydreigon can't move (flinch)",
+     "You: Heatran uses Heat Wave on Sneasler",
+     "Opponent: Whimsicott faints",
+     "Opponent: Venusaur comes in"
+    ]
+   },
+   {
+    "turn": 3,
+    "steps": [
+     "Opponent: Venusaur uses Protect",
+     "Opponent: Sneasler uses Close Combat on Heatran",
+     "You: Hydreigon uses Tailwind",
+     "You: Heatran uses Earth Power on Sneasler",
+     "Opponent: Sneasler faints",
+     "Opponent: Gengar comes in"
+    ]
+   },
+   {
+    "turn": 4,
+    "steps": [
+     "Opponent: Venusaur uses Protect",
+     "You: Hydreigon uses Draco Meteor on Venusaur",
+     "You: Heatran uses Heat Wave on Gengar",
+     "Opponent: Gengar uses Shadow Ball on Heatran"
+    ]
+   },
+   {
+    "turn": 5,
+    "steps": [
+     "Opponent: Venusaur uses Protect",
+     "You: Hydreigon uses Draco Meteor on Venusaur",
+     "You: Heatran uses Heat Wave on Gengar",
+     "Opponent: Venusaur faints",
+     "Opponent: Gengar faints"
+    ]
+   }
+  ]
+ }
+}

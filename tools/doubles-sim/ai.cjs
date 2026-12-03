@@ -1,11 +1,8 @@
 // Doubles AI: abstract turn simulator + 1-turn joint search + greedy rollouts, driving Showdown's engine.
 const SD=require('path').join(__dirname,'../../vendor/pokemon-showdown/');
 const S=require(SD+'dist/sim');const {Battle,Teams,Dex}=S;
-const FMT='gen9championsvgc2026regmc';const dex=Dex.forFormat(Dex.formats.get(FMT));
-// MD=1: Reg M-D preview. The two announced Mega abilities are patched in memory (vendor/ is not changed).
-if(process.env.MD){dex.data.Pokedex.heatranmega.abilities={0:'Water Compaction'};
- dex.data.Abilities.mdspastart={name:'MD SpA Start',num:-1,flags:{},onStart(p){this.boost({spa:1},p);}};
- for(const f of ['tatsugiricurlymega','tatsugiridroopymega','tatsugiristretchymega'])if(dex.data.Pokedex[f])dex.data.Pokedex[f].abilities={0:'MD SpA Start'};}
+// Reg M-D (MC=1: Reg M-C, which is the same mod with the M-D additions banned).
+const FMT=process.env.MC?'gen9championsvgc2026regmc':'gen9championsvgc2026regmd';const dex=Dex.forFormat(Dex.formats.get(FMT));
 const PROT=new Set(['protect','detect','kingsshield','spikyshield','banefulbunker','silktrap','burningbulwark','obstruct']);
 const PIV=new Set(['uturn','voltswitch','flipturn']);const SLOW=new Set(['icywind','electroweb','bulldoze','rocktomb','lowsweep','mudshot','drumbeating']);
 const SETUP={nastyplot:[0,2],swordsdance:[2,0],quiverdance:[0,1],dragondance:[1,0],calmmind:[0,1],bulkup:[1,0],coil:[1,0],clangoroussoul:[1,1],tailglow:[0,3],howl:[1,0],growth:[1,1]};
@@ -52,7 +49,7 @@ function damage(G,a,d,m,ai,di){ // expected fraction of max HP (accuracy exclude
  let ba=phys?a.b.atk:a.b.spa,bd=phys||m.id==='psyshock'?d.b.def:d.b.spd;if(m.id==='bodypress')ba=a.b.def;if(m.id==='foulplay')ba=d.b.atk;
  if(db==='unaware')ba=0;if(ab==='unaware')bd=0;if(m.crit){ba=Math.max(0,ba);bd=Math.min(0,bd);}
  A*=BM(ba);D*=BM(bd);
- if(phys&&(ab==='hugepower'||ab==='purepower'))A*=2;if(phys&&a.status==='brn'&&ab!=='guts')mod*=.5;if(ab==='guts'&&a.status&&phys)A*=1.5;if(ab==='solarpower'&&G.w==='sun'&&!phys)A*=1.5;if(ab==='orichalcumpulse'&&G.w==='sun'&&phys)A*=1.33;
+ if(phys&&(ab==='hugepower'||ab==='purepower'))A*=2;if(phys&&a.item==='choiceband'||!phys&&a.item==='choicespecs')A*=1.5;if(!phys&&d.item==='assaultvest')D*=1.5;if(ab==='toxicboost'&&phys&&/psn|tox/.test(a.status))mod*=2;if(ab==='dragonsmaw'&&type==='Dragon')mod*=1.5;if(phys&&a.status==='brn'&&ab!=='guts')mod*=.5;if(ab==='guts'&&a.status&&phys)A*=1.5;if(ab==='solarpower'&&G.w==='sun'&&!phys)A*=1.5;if(ab==='orichalcumpulse'&&G.w==='sun'&&phys)A*=1.33;
  if(G.w==='sand'&&!phys&&d.types.includes('Rock'))D*=1.5;if(G.w==='snow'&&phys&&d.types.includes('Ice'))D*=1.5;if(db==='furcoat'&&phys)D*=2;
  if(a.types.includes(type))mod*=ab==='adaptability'?2:1.5;
  if(ab==='toughclaws'&&m.contact)mod*=1.3;if(ab==='ironfist'&&m.punch)mod*=1.2;if(ab==='strongjaw'&&m.bite)mod*=1.5;if(ab==='sharpness'&&m.slicing)mod*=1.5;if(ab==='megalauncher'&&m.pulse)mod*=1.5;if(ab==='technician'&&bp<=60)mod*=1.5;if(ab==='sheerforce'&&m.sheer)mod*=1.3;if(ab==='reckless'&&m.recoil)mod*=1.2;if(ab==='waterbubble'&&type==='Water')mod*=2;if(ab==='sandforce'&&G.w==='sand'&&/Ground|Rock|Steel/.test(type))mod*=1.3;if(ab==='supremeoverlord')mod*=1+.1*Math.min(5,a.lr);if(ab==='punkrock'&&m.sound)mod*=1.3;if(ab==='transistor'&&type==='Electric')mod*=1.3;if(ab==='fairyaura'&&type==='Fairy'||ab==='darkaura'&&type==='Dark')mod*=1.33;
@@ -191,6 +188,11 @@ function preview(teamA,teamB,rng,n){const b=new Battle({formatid:FMT,seed:[1,2,3
  const mkG=(pa,pb)=>{const G={w:'',t:'',tr:0,scr:[[0,0],[0,0]],tw:[0,0],M:[],act:[[0,1],[4,5]],bench:[[2,3],[6,7]],D:new Map()};[pa,pb].forEach((pp,si)=>{let pend=true;pp.forEach((x,i)=>{const c=cache[si][x];let y=c.base;if(c.mega&&pend){y=c.mega;pend=false;}G.M[si*4+i]=y;});});
   [[0,1,pa],[4,5,pb]].forEach(([i,j,pp],si)=>{const a=G.M[i],c=G.M[j];if(a.name==='Dondozo'&&/^Tatsugiri$/.test(c.name)&&c.ab==='commander'){G.M[i]={...a,b:{atk:2,def:2,spa:2,spd:2,spe:2,accuracy:0,evasion:0}};G.M[j]={...c,cmdg:true};G.act[si][1]=-1;G.cmd=G.cmd||[-1,-1];G.cmd[si]=1;}});
   for(const y of G.M){if(y.ab==='drought')G.w='sun';if(y.ab==='drizzle')G.w='rain';if(y.ab==='sandstream')G.w='sand';if(y.ab==='snowwarning')G.w='snow';}return G;};
+ const ALL=[];for(let i=0;i<6;i++)for(let j=i+1;j<6;j++)for(let k=0;k<6;k++)for(let l=k+1;l<6;l++)if(![i,j].includes(k)&&![i,j].includes(l))ALL.push([i,j,k,l]);
+ const pairOf=t=>t[0].species==='Dondozo'&&t[1].species==='Tatsugiri';
+ // Bo3: the best selection against one known selection of the other side (side 0 maximises, side 1 minimises).
+ const br=(si,opp)=>{const mine=ALL.filter(x=>!pairOf(si?teamB:teamA)||(x[0]===0&&x[1]===1));let best=null,bv=0;for(const x of mine){const v=si?-val(opp,x):val(x,opp);if(best===null||v>bv){bv=v;best=x;}}return best;};
+ const withBr=r=>{r.br=br;return r;};
  const val=(pa,pb)=>{const G=mkG(pa,pb);const s=S0(G);for(const [si,sl] of [[0,0],[0,1],[1,0],[1,1]])if(G.act[si][sl]>=0)enter(G,s,si,sl,G.act[si][sl]);return roll(G,s,7);};
  if(process.env.PREVIEW==='full'){ // every choice of leads and back: 90 per side, ranked against the other side's best
   const all=[];for(let i=0;i<6;i++)for(let j=i+1;j<6;j++)for(let k=0;k<6;k++)for(let l=k+1;l<6;l++)if(![i,j].includes(k)&&![i,j].includes(l))all.push([i,j,k,l]);
@@ -200,16 +202,16 @@ function preview(teamA,teamB,rng,n){const b=new Battle({formatid:FMT,seed:[1,2,3
   // Dondozo + Tatsugiri teams always lead the pair (first two slots).
   const pair=teamB[0].species==='Dondozo'&&teamB[1].species==='Tatsugiri';const allB=pair?all.filter(x=>x[0]===0&&x[1]===1):all;if(pair)sample.forEach((x,i)=>{sample[i]=allB[i%allB.length];});
   const topA=rank(all,sample,fa).slice(0,12),topB=rank(allB,topA,fb).slice(0,12),A2=rank(all,topB,fa).slice(0,5);
-  return [A2,topB.slice(0,5)];}
+  return withBr([A2,topB.slice(0,5)]);}
  let A=[],B=[];for(let i=0;i<n;i++){A.push(perm());B.push(perm());}
  const mat=A.map(a=>B.map(bb=>val(a,bb)));const sa=A.map((a,i)=>[mat[i].reduce((x,y)=>x+y,0)/n,a]).sort((x,y)=>y[0]-x[0]),sb=B.map((bb,j)=>[mat.reduce((x,r)=>x+r[j],0)/n,bb]).sort((x,y)=>x[0]-y[0]);
- return [sa.slice(0,5).map(x=>x[1]),sb.slice(0,5).map(x=>x[1])];}
+ return withBr([sa.slice(0,5).map(x=>x[1]),sb.slice(0,5).map(x=>x[1])]);}
 const rngOf=seed=>{let q=seed>>>0||1;return ()=>{q^=q<<13;q>>>=0;q^=q>>>17;q^=q<<5;q>>>=0;return q/4294967296;};};
 const CFG={K:3,N:14,R:2,noise:.06};
 const pvCache=new Map();
-function play(teamA,teamB,seed,cfg=CFG,log,stats){const rng=rngOf(seed*2654435761+17);for(let k=0;k<5;k++)rng();
+function play(teamA,teamB,seed,cfg=CFG,log,stats,force){const rng=rngOf(seed*2654435761+17);for(let k=0;k<5;k++)rng();
  const key=teamA._id+'|'+teamB._id;let pv=teamA._id&&teamB._id?pvCache.get(key):null;if(!pv){pv=preview(teamA,teamB,rngOf(99),22);if(teamA._id&&teamB._id)pvCache.set(key,pv);}
- const w=()=>{const r=rng();return r<.4?0:r<.65?1:r<.82?2:r<.93?3:4;};const pa=pv[0][Math.min(w(),pv[0].length-1)],pb=pv[1][Math.min(w(),pv[1].length-1)];
+ const w=()=>{const r=rng();return r<.4?0:r<.65?1:r<.82?2:r<.93?3:4;};const pa=force?.pa??pv[0][Math.min(w(),pv[0].length-1)],pb=force?.pb??pv[1][Math.min(w(),pv[1].length-1)];
  const b=new Battle({formatid:FMT,seed:[seed&65535,(seed*7)&65535,(seed*13)&65535,(seed*31)&65535]});
  b.setPlayer('p1',{name:'a',team:JSON.parse(JSON.stringify(teamA))});b.setPlayer('p2',{name:'b',team:JSON.parse(JSON.stringify(teamB))});
  b.makeChoices('team '+pa.map(x=>x+1).join(''),'team '+pb.map(x=>x+1).join(''));
@@ -221,5 +223,16 @@ function play(teamA,teamB,seed,cfg=CFG,log,stats){const rng=rngOf(seed*265443576
  let r;if(b.winner==='a')r=1;else if(b.winner==='b')r=0;else{const v=s=>s.pokemon.slice(0,4).reduce((x,p)=>x+(p.fainted?0:.45+.55*p.hp/p.maxhp),0);const d=v(b.sides[0])-v(b.sides[1]);r=d>0?1:d<0?0:.5;}
  if(stats){stats.turns=(stats.turns||0)+b.turn;}
  return {r,turns:b.turn,pa,pb,log:b.log};}
-module.exports={damage,info,build,play,Battle,Teams,Dex,dex,FMT,rngOf,CFG,preview};
+// Bo3 series with open team sheets. Game 1 uses the normal preview. After each game the loser picks the best
+// selection against the winner's last one; the winner keeps its selection 60% of the time, else picks again.
+// Returns {r: 1 if side A wins the series, games: [play results]}.
+function series(teamA,teamB,seed,cfg=CFG,stats){const rng=rngOf(seed*40503+11);const key=teamA._id+'|'+teamB._id;
+ let pv=teamA._id&&teamB._id?pvCache.get(key):null;if(!pv){pv=preview(teamA,teamB,rngOf(99),22);if(teamA._id&&teamB._id)pvCache.set(key,pv);}
+ let wa=0,wb=0,force=null;const games=[];
+ for(let g=0;g<3&&wa<2&&wb<2;g++){const r=play(teamA,teamB,seed+g*7919,cfg,false,stats,force);games.push(r);
+  const aWon=r.r>.5||(r.r===.5&&rng()<.5);if(aWon)wa++;else wb++;
+  const pick=(side,last)=>rng()<.6?last:pv[side][Math.floor(rng()*pv[side].length)];
+  force=aWon?{pa:pick(0,r.pa),pb:pv.br(1,r.pa)}:{pa:pv.br(0,r.pb),pb:pick(1,r.pb)};}
+ return {r:wa>wb?1:0,games};}
+module.exports={damage,info,build,play,series,Battle,Teams,Dex,dex,FMT,rngOf,CFG,preview};
 module.exports._clear=()=>pvCache.clear();

@@ -5,12 +5,25 @@ import fs from 'node:fs';
 const here = new URL('./', import.meta.url).pathname, root = new URL('../../', import.meta.url).pathname;
 const json = f => JSON.parse(fs.readFileSync(f));
 const { parseTeam } = await import(root + 'src/index.js');
-const [file, id, stateFile = `${here}results/gauntlet-state.json`] = process.argv.slice(2);
-const team = parseTeam(fs.readFileSync(`${here}gauntlet/${file}`, 'utf8'));
+// MD=1: the team is a paste path, and the results are md.mjs's validation games (results/md-state.json).
+const MD = !!process.env.MD;
+const [file, id, stateFile = `${here}results/${MD ? 'md' : 'gauntlet'}-state.json`] = process.argv.slice(2);
+const team = parseTeam(fs.readFileSync(MD ? file : `${here}gauntlet/${file}`, 'utf8'));
 const st = json(stateFile), tk = JSON.stringify(team);
-const usage = st[`Fresh usage | ${tk}`], arch = st[`Fresh archetypes | ${tk}`];
-if (!usage || !arch) throw new Error('This team has no fresh gauntlet results');
-const uOpp = json(`${here}data/oppI.json`), aOpp = json(`${here}data/oppArchNew.json`), names = json(`${here}data/oppArchNew-names.json`);
+let usage, arch, uOpp, aOpp, names;
+if (MD) {
+  uOpp = json(`${here}data/oppMDV.json`); aOpp = json(`${here}data/oppMDArchV.json`); names = json(`${here}data/oppMDArchV-names.json`);
+  const k = team.map(s => [s.species, s.item, s.nature, Object.values(s.evs).join('/'), s.moves.join('-')].join('|')).join(' + ');
+  const v = st.res[k]?.bo3; if (!v) throw new Error('This team has no md.mjs Bo3 validation results');
+  // Win rates are Bo3 series win rates; bring and lead counts are per game, so n counts games.
+  const nu = uOpp.length, per = n => Math.round((v.st.games || v.n) * n / v.per.length);
+  usage = { ...v, per: v.per.slice(0, nu), n: per(nu), sample: v.sample.slice(0, nu), oppLead: v.oppLead.slice(0, nu) };
+  arch = { per: v.per.slice(nu), n: per(v.per.length - nu), sample: v.sample.slice(nu), oppLead: v.oppLead.slice(nu), mv: {}, bring: {}, lead: {}, four: {}, t1: {} };
+} else {
+  usage = st[`Fresh usage | ${tk}`]; arch = st[`Fresh archetypes | ${tk}`];
+  if (!usage || !arch) throw new Error('This team has no fresh gauntlet results');
+  uOpp = json(`${here}data/oppI.json`); aOpp = json(`${here}data/oppArchNew.json`); names = json(`${here}data/oppArchNew-names.json`);
+}
 // Notes for one team live in guide-notes-<team id>.json; guide-notes.json is the Primarina team's.
 const notes = json(fs.existsSync(`${here}guide-notes-${id}.json`) ? `${here}guide-notes-${id}.json` : `${here}guide-notes.json`);
 
@@ -59,7 +72,7 @@ if (all.length) {
 }
 
 const guide = {
-  id, species: team.map(s => s.species), games: n, opponents: usage.per.length + arch.per.length,
+  id, regulation: MD ? 'M-D' : 'M-C', species: team.map(s => s.species), games: n, opponents: usage.per.length + arch.per.length,
   overall: { usage: { win: round(mean(usage.per)), se: round(se(usage.per)) }, archetypes: { win: round(mean(arch.per)), se: round(se(arch.per)) } },
   sets: team.map(s => ({ species: s.species, item: s.item, moves: s.moves })),
   plan: notes.plan, cautions: notes.cautions, mons,
